@@ -2,6 +2,30 @@
 
 All dates and times are UK time (GMT).
 
+## 30 November 2026, 09:45 GMT: run 5, Parallel deep research and monitor sweep
+
+Added (30 announcements, total now 189)
+- Azure Monitor (5): agent observability in Application Insights (external agents GA, fleet view public preview, per-agent cost private preview); protected tables, PII redaction and cross-agent debugging (public preview); OpenTelemetry onboarding and AKS control plane metrics GA; Azure Observability skills plugin for coding agents (public preview); pipeline additions and enhanced data transformations (public preview). Source: Azure Monitor Ignite post, 17 Nov 2026.
+- Microsoft Foundry (6): Foundry Dev Pack and CLI (azd ai) GA; Managed Compute GA; Insights, multi-turn evaluation and external-agent registration GA; Fleet, Operations and Compliance views (public preview); agent controls (public preview) and guardrails with custom rules (private preview); FinOps cost views and cost controls (public preview). Source: What's new in Microsoft Foundry, Ignite 2026, 24 Nov 2026.
+- Microsoft Purview (2): recurring classification refresh (public preview January 2027) and unified classification management (public preview); auto-labelling scalability improvements GA. Source: Purview data security post, 17 Nov 2026.
+- Windows 365 and Windows App (4): monitoring and reporting platform GA in Intune; Reserve licence stacking (private preview December 2026), Flex Shared snapshot reset and Cloud Apps publishing; Windows App in-session connection experience (public preview); Windows 365 Link and Logitech bundle and Webex and Zoom VDI plugins (preview December 2026). Source: Windows 365 Ignite post, 17 Nov 2026.
+- Azure Kubernetes Service and Fleet Manager (7): managed GPU node pools GA; confidential VM node pools with Azure Container Linux GA; node auto-provisioning, pod eviction on freeze and autorepair; managed StandardV2 NAT gateway GA; Fleet Manager cross-cluster networking and safe updates GA; Pod Snapshot and kata sandboxing (preview); AKS desktop previews. Source: AKS Ignite post, 17 Nov 2026.
+- Azure Container Apps (4): Sandboxes GA; Express GA; interactive debugging with Azure SRE Agent (preview); Azure Migrate target. Source: Azure Container Apps Ignite post, 17 Nov 2026.
+- Fabric Data Warehouse (2): metadata sync and custom SQL pools GA, on-demand billing preview; Warehouse Clones and Live Query Troubleshooting (limited preview). Source: Fabric Data Warehouse Ignite post, 17 Nov 2026.
+
+How the run went
+- Deep research ran at high effort (pro processor) through parallel-cli as an asynchronous task and completed in 5 minutes 16 seconds; no fallback was needed. Excluding the 64 source pages already cited, instead of pointing it at LLM.TXT, worked: it returned 6 official product posts not cited before, which gave 24 of the new rows.
+- The monitor sweep (Parallel web search, advanced mode, after 17 Nov 2026) returned 20 pages; 2 official pages were new (Azure Monitor and Foundry hosted agents). Verifying the Foundry items surfaced the Foundry "What's new" roundup of 24 November, which gave 6 rows.
+- Every new row was checked on its official page on 30 November 2026. Raw outputs are in research/parallel/2026-11-30/.
+
+Checked and unchanged
+- No status changes found for existing rows.
+- Purview DLP for Copilot and local agents, Windows 365 admin assistant and MAM, AKS Agent Sandbox and Foundry on AKS were already covered. Items with no release status on the official page were not added.
+
+Known gaps
+- Security Copilot and industry solutions beyond Dragon Copilot: still no official Ignite announcement found.
+- Teams (beyond the developer post), Power Automate, Power Pages and Copilot Studio: no further official Ignite posts found.
+
 ## 24 November 2026, 09:45 GMT: run 4, Parallel deep research and monitor sweep
 
 Added (15 announcements, total now 159)

@@ -7,7 +7,7 @@ from openpyxl import Workbook
 from openpyxl.styles import Font, PatternFill, Alignment
 from openpyxl.worksheet.table import Table, TableStyleInfo
 
-RUN_DATE = "2026-11-24"
+RUN_DATE = "2026-11-30"
 RUN_TIME = "09:45 GMT"
 REPO = "https://github.com/anorthernman-developer/ignite-2026-announcements"
 FAM_CODE = {data.F_COP:"COP",data.F_AG:"AGT",data.F_IQ:"IQ",data.F_AI:"AI",data.F_AZ:"AZ",data.F_DATA:"DATA",data.F_DEV:"DEV",
@@ -65,7 +65,8 @@ with open("data/announcements.csv", "w", newline="", encoding="utf-8") as f:
 json.dump({"generated": RUN_DATE, "count": len(rows), "announcements": rows}, open("data/announcements.json", "w"), indent=2, ensure_ascii=False)
 
 CHANGELOG = [
- (RUN_DATE, "Run 4 (Parallel)", "Added 15 announcements and 3 status updates from a Parallel deep research run (pro processor) and a monitor sweep: Frontier Tuning, Business Applications in Work IQ GA, Foundry Toolboxes and voice agents, Azure Managed Redis, SharePoint content governance, Microsoft 365 Backup, Entra Backup and information barriers."),
+ (RUN_DATE, "Run 5 (Parallel)", "Added 30 announcements from a Parallel deep research run (pro processor) and a monitor sweep: Azure Monitor, Microsoft Foundry (Dev Pack, Managed Compute, Insights, governance, safety and FinOps), Microsoft Purview, Windows 365, Azure Kubernetes Service and Fleet Manager, Azure Container Apps and Fabric Data Warehouse."),
+ ("2026-11-24", "Run 4 (Parallel)", "Added 15 announcements and 3 status updates from a Parallel deep research run (pro processor) and a monitor sweep: Frontier Tuning, Business Applications in Work IQ GA, Foundry Toolboxes and voice agents, Azure Managed Redis, SharePoint content governance, Microsoft 365 Backup, Entra Backup and information barriers."),
  ("2026-11-23", "Run 3 (Parallel)", "Added 13 announcements from a Parallel deep research run (medium effort after high timed out) and a monitor sweep: Foundry Agent Service, Azure AI Gateway, API Management, Azure Functions, Intune, SharePoint, Edge for Business and Sentinel."),
  ("2026-11-23", "Run 2", "Added 11 announcements: Teams agent capabilities, Viva Engage and Power Platform. Ids and first_seen are now kept stable between runs."),
  ("2026-11-18", "Run 1 (first build)", "Created repo. Captured 120 announcements from the live news blog, Book of News and official Microsoft blogs, cross-checked with 3 Parallel test runs and 1 Parallel deep research run."),
