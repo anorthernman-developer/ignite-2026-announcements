@@ -160,6 +160,15 @@ Use these as Parallel web_search queries (3 to 6 words each) or as Monitor keywo
 - Voice agents Foundry Agent Service GA
 - Azure Managed Redis Ignite 2026
 
+### Added 30 November 2026 (run 5)
+- What's new Azure Monitor Ignite 2026
+- What's new Microsoft Foundry Ignite 2026 devblogs
+- AKS Microsoft Ignite 2026 managed GPU node pools
+- Azure Container Apps Ignite 2026 Sandboxes Express
+- Windows 365 at Ignite 2026 Cloud PC
+- Purview classification refresh auto-labelling Ignite 2026
+- Fabric Data Warehouse at Ignite 2026
+
 ## 4. Objectives (for Parallel objective fields)
 
 - Find official Microsoft announcements from Ignite 2026 for <product>, with release status, availability date and source URL.
@@ -189,3 +198,8 @@ Use these as Parallel web_search queries (3 to 6 words each) or as Monitor keywo
 - The LLM.TXT exclusion line did not work well: the run said it could not complete the comparison with a 144-line file, and its candidates were all already in the data. It did help spot two items missing from summaries. Next time try asking it to list only items from product-level "What's new at Ignite 2026" posts on techcommunity.microsoft.com and devblogs.microsoft.com, rather than the Book of News.
 - The monitor sweep worked best with `--mode advanced`, `--after-date 2026-11-17` and 5 keyword queries alongside the monitor objective. It gave all 15 new rows. Single product posts such as the SharePoint content governance post can hold 10 or more announcements, so fetch them in full (`parallel-cli extract --full-content --full-content-max-chars 60000`); the default 15,000 characters cut the page off.
 
+30 November 2026 (run 5)
+- Deep research at pro through parallel-cli (asynchronous, bounded poll) completed in 5 minutes 16 seconds. Replacing the LLM.TXT exclusion line with an explicit list of the source URLs already cited in scripts/data.py (64 pages), and asking for product-level "What's new" posts rather than the Book of News, worked much better: it found 6 official posts not cited before, which gave 24 of the 30 new rows. Keep doing this: build the exclusion list with `grep -oE '"https?://[^"]+"' scripts/data.py | sort -u`.
+- Product-team roundups published after the event (for example the Foundry "What's new | Ignite 2026" post on 24 November) still appear. Search devblogs.microsoft.com and techcommunity.microsoft.com for "What's new ... Ignite 2026" each run.
+- When passing the monitor query to `parallel-cli search` from a script, extract the query line itself, not the code fence around it; an empty objective still runs the keyword queries but loses the monitor framing.
+- Security Copilot, Teams end-user features, Power Automate, Power Pages and Copilot Studio still return no official Ignite posts.
