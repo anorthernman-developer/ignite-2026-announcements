@@ -50,7 +50,7 @@ Models (MAI, OpenAI, Meta, Microsoft-Decision), Microsoft Foundry platform servi
 - Dragon Copilot: Clinical documentation
 - MAI models: Coding models, Image models, Model access, Productivity models, Security models, Speech models
 - Maia: AI silicon
-- Microsoft Foundry: Agent harness, Agent tools, Continuous improvement, Hosted agents, Model catalogue, Model routing, Voice agents
+- Microsoft Foundry: Agent harness, Agent tools, Continuous improvement, Developer tools, FinOps, Governance, Hosted agents, Model catalogue, Model hosting, Model routing, Runtime safety, Voice agents
 - Microsoft-Decision-1.1: Decision models
 
 ### Azure infrastructure and operations
@@ -62,10 +62,13 @@ Azure compute, operations, migration, AI infrastructure, Azure Local, sovereign 
 - Azure API Management: Agent governance, Regions
 - Azure Catalyst: Migration and modernisation
 - Azure Chaos Studio: Resilience
+- Azure Container Apps: Agent sandboxes, App hosting, Migration, Operations
 - Azure Copilot: Agentic operations
 - Azure Functions: Agentic functions, Connectors, Durable execution, Language runtimes
+- Azure Kubernetes Fleet Manager: Multi-cluster
+- Azure Kubernetes Service: Developer tools, GPU, Networking, Node lifecycle, Sandboxing, Security
 - Azure Local: Confidential computing, Sovereign and hybrid
-- Azure Monitor: Observability
+- Azure Monitor: AI-assisted operations, Agent observability, Cost efficiency, Monitoring coverage, Observability
 - Azure Resource Manager: Agentic operations
 - Azure SRE Agent: Agentic operations
 - Azure Virtual Machines: Compute
@@ -84,7 +87,7 @@ Microsoft Fabric, Power BI and Azure databases (HorizonDB, SQL, Cosmos DB, Docum
 - Azure HorizonDB: Databases
 - Azure Managed Redis: Databases
 - Azure SQL: Databases
-- Microsoft Fabric: App development, Database management, Databases
+- Microsoft Fabric: App development, Data warehouse, Database management, Databases
 - Power BI: Data apps
 
 ### Developer tools and GitHub
@@ -106,7 +109,7 @@ Microsoft Perception, Defender, Sentinel, Entra, Purview, Microsoft 365 Backup, 
 - Microsoft Defender: Agent security, Attack disruption, Endpoint security, On-premises security, Security operations
 - Microsoft Entra: Access control, Agent identity, Authentication, Platform, Resilience
 - Microsoft Perception: Agentic security
-- Microsoft Purview: Classification, Data security for AI, Information barriers, Network DLP
+- Microsoft Purview: Classification, Data security for AI, Information barriers, Labelling, Network DLP
 - Microsoft Sentinel: SIEM connectors, SIEM operations
 - Responsible AI: AI governance
 
@@ -116,7 +119,9 @@ Windows 11, Windows 365, Intune and endpoint management.
 
 - Microsoft Intune: Endpoint management, Vulnerability management
 - Windows 11: Agent containment, Copilot on Windows, Platform security
-- Windows 365: Cloud PC
+- Windows 365: Cloud PC, Management, Resilience and frontline
+- Windows 365 Link: Cloud PC devices
+- Windows App: Connection experience
 
 ### Microsoft Edge
 

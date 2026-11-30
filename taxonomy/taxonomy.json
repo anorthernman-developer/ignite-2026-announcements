@@ -208,9 +208,14 @@
                 "Agent harness",
                 "Agent tools",
                 "Continuous improvement",
+                "Developer tools",
+                "FinOps",
+                "Governance",
                 "Hosted agents",
                 "Model catalogue",
+                "Model hosting",
                 "Model routing",
+                "Runtime safety",
                 "Voice agents"
               ]
             },
@@ -258,6 +263,15 @@
               ]
             },
             {
+              "name": "Azure Container Apps",
+              "capability_areas": [
+                "Agent sandboxes",
+                "App hosting",
+                "Migration",
+                "Operations"
+              ]
+            },
+            {
               "name": "Azure Copilot",
               "capability_areas": [
                 "Agentic operations"
@@ -273,6 +287,23 @@
               ]
             },
             {
+              "name": "Azure Kubernetes Fleet Manager",
+              "capability_areas": [
+                "Multi-cluster"
+              ]
+            },
+            {
+              "name": "Azure Kubernetes Service",
+              "capability_areas": [
+                "Developer tools",
+                "GPU",
+                "Networking",
+                "Node lifecycle",
+                "Sandboxing",
+                "Security"
+              ]
+            },
+            {
               "name": "Azure Local",
               "capability_areas": [
                 "Confidential computing",
@@ -282,6 +313,10 @@
             {
               "name": "Azure Monitor",
               "capability_areas": [
+                "AI-assisted operations",
+                "Agent observability",
+                "Cost efficiency",
+                "Monitoring coverage",
                 "Observability"
               ]
             },
@@ -373,6 +408,7 @@
               "name": "Microsoft Fabric",
               "capability_areas": [
                 "App development",
+                "Data warehouse",
                 "Database management",
                 "Databases"
               ]
@@ -473,6 +509,7 @@
                 "Classification",
                 "Data security for AI",
                 "Information barriers",
+                "Labelling",
                 "Network DLP"
               ]
             },
@@ -513,7 +550,21 @@
             {
               "name": "Windows 365",
               "capability_areas": [
-                "Cloud PC"
+                "Cloud PC",
+                "Management",
+                "Resilience and frontline"
+              ]
+            },
+            {
+              "name": "Windows 365 Link",
+              "capability_areas": [
+                "Cloud PC devices"
+              ]
+            },
+            {
+              "name": "Windows App",
+              "capability_areas": [
+                "Connection experience"
               ]
             }
           ]
