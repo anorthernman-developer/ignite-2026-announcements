@@ -1,0 +1,339 @@
+{
+  "run_id": "trun_249f1a154b184817a8a4c7066ac2bda3",
+  "interaction_id": "trun_249f1a154b184817a8a4c7066ac2bda3",
+  "result_url": "https://platform.parallel.ai/play/deep-research/trun_249f1a154b184817a8a4c7066ac2bda3",
+  "status": "completed",
+  "output": {
+    "basis": [
+      {
+        "field": "answer",
+        "reasoning": "Assessment notes:\n- The user query asks for a thorough, de-duplicated catalogue of Ignite 2026 announcements (17\u201320 Nov 2026) not covered by the listed sources, including post-event status changes through Dec 1, 2026, with detailed fields per item. It also requires post-event roundups after the event and strict filtering to avoid items already covered in the Book of News lists.\n- The provided field_answer attempts to list some unlisted items (DocumentDB on Arc public preview, Copilot activity in Agent 365, Foundry tools, Defender/Sentinel, Windows 365, Purview, etc.) and mentions a couple of post-event notes. However, the answer is not a complete, de-duplicated catalogue and does not consistently provide all required fields (product family, product, capability, short description, status, availability date/regions, audience, licensing prerequisites, and exact official source URL/date) for each entry.\n- Some claims are echoed by excerpts (e.g., DocumentDB Ignite 2026: Whats New indicating Arc-enabled public preview; Copilot activity via changelog on Nov 17; Foundry GA/Preview notes; Defender/Sentinel updates; Windows 365 Ignite 26 post). But the field answer does not assemble a comprehensive, deduplicated list with explicitSourceURL and publicationDate for every entry, nor does it clearly flag items not verified beyond the excerpts provided.\n- Therefore, completeness should be false since it does not satisfy the full structured deliverable. Supported by excerpts: yes, several statements align with excerpts (DocumentDB, Copilot activity, Foundry announcements, Defender, Purview, Windows 365, etc.), so some aspects are supported, but the overall artefact is not complete or deduplicated.\n",
+        "citations": [
+          {
+            "url": "https://techcommunity.microsoft.com/blog/appsonazureblog/whats-new-in-azure-container-apps-at-ignite26/4573042",
+            "excerpts": [
+              "[Azure Container Apps Express](https://learn.microsoft.com/en-us/azure/container-apps/express-overview) , the fastest way to deploy a container image as an internet-reachable app, with no environment to provision.",
+              "agent platform, and [Azure Container Apps Express](https://techcommunity.microsoft.com/%22https://learn.microsoft.com/en-us/azure/container-apps/express-overview/%22) , the fastest way to deploy a container image as an internet-reachable app, with no environment to provision.",
+              "Both are now generally available, and this blog covers everything we are announcing at Ignite\u201926.",
+              "The agentic world is changing the workloads coming to ACA",
+              "Agents don\u2019t just answer questions anymore; they run code, call tools, deploy endpoints on demand, and work for hours on a task."
+            ],
+            "title": "What's new in Azure Container Apps at Ignite'26 | Microsoft Community Hub"
+          },
+          {
+            "url": "https://techcommunity.microsoft.com/blog/microsoft-security-blog/secure-the-data-that-fuels-ai-with-microsoft-purview/4573266",
+            "excerpts": [
+              "At Ignite, we're announcing enhanced classification and labeling at scale to help teams get to data protection faster, and new data loss prevention (DLP) controls that protect the data Microsoft Copilot and local agents use.",
+              "**Stay current with recurring classification refresh** _(public preview January 2027):_ Automatically re-classify data that hasn\u2019t been touched in years when classifiers are updated or improved.",
+              "Browse the [Microsoft Ignite 2026 guide to Microsoft Purview](https://aka.ms/PurviewIgniteGuide26) to discover sessions, hands-on learning, and one-on-one time with experts."
+            ],
+            "title": "Secure the data that fuels AI with Microsoft Purview | Microsoft Community Hub"
+          },
+          {
+            "url": "https://techcommunity.microsoft.com/blog/windows-itpro-blog/windows-365-at-ignite-2026-introducing-new-cloud-pc-capabilities-for-people-agen/4570006",
+            "excerpts": [
+              "We are excited to announce that **Windows 365 for Agents is now eligible for [Copilot Credits](https://learn.microsoft.com/microsoft-365/copilot/usage-based-billing-overview-copilot-credits)** , a common currency for",
+              "This enables organizations to dynamically allow or restrict clipboard, drive, printer, and USB capabilities based on the trust level of each connection,",
+              "Windows 365 Reserve provides secure, temporary Cloud PCs when employees' physical devices are unavailable,",
+              "For connecting securely from any device to Windows 365 Cloud PCs, Azure Virtual Desktops, and on-premises virtual machines using Azure Virtual Desktop Hybrid, [Windows"
+            ],
+            "title": "Windows 365 at Ignite 2026: Introducing new Cloud PC capabilities for people, agents and IT"
+          },
+          {
+            "url": "https://techcommunity.microsoft.com/blog/microsoft-copilot-blog/what%E2%80%99s-new-in-microsoft-copilot--november-2026/4576395",
+            "excerpts": [
+              "It\u2019s been an exciting month with a wave of announcements at Microsoft Ignite.",
+              "This feature [rolled out to GCC in November and is coming to GCC-High in December](https://www.microsoft.com/microsoft-365/roadmap?id=571637) .",
+              "Please note that the dates mentioned in this article are tentative and subject to change._",
+              "Welcome to the November 2026 edition of What's New in Microsoft Copilot!",
+              "Every month, we highlight new features and enhancements to keep Microsoft 365 customers up to date with Copilot features that help your users be more productive and efficient in the apps they use every day.",
+              "Published Nov 24, 2026",
+              "Version 1.0"
+            ],
+            "title": "What\u2019s New in Microsoft Copilot | November 2026 | Microsoft Community Hub"
+          },
+          {
+            "url": "https://techcommunity.microsoft.com/blog/microsoft_365blog/whats-new-in-work-iq-at-ignite-2026-agents-that-get-work-done/4572219",
+            "excerpts": [
+              "That\u2019s why we built Work IQ, the intelligence layer for work.",
+              "Context at the scale of your organization",
+              "Work moves fast.",
+              "Microsoft 365 contains 19.5 exabytes of data, with 15 billion chat and channel messages sent in Teams every week, 90 billion emails sent and received every week, and 10 billion files added to SharePoint and OneDrive every week.",
+              "Now, an agent can reason across your opportunities, emails, and meetings.",
+              "Teams real-time transcripts make meeting content available while the meeting is still happening.",
+              "Nov 17, 2026",
+              "Icon for Microsoft rank Microsoft"
+            ],
+            "title": "What's new in Work IQ at Ignite 2026: agents that get work done | Microsoft Community Hub"
+          },
+          {
+            "url": "https://techcommunity.microsoft.com/blog/Viva_Engage_Blog/from-conversations-to-intelligence-whats-new-for-viva-engage-at-microsoft-ignite/4572999",
+            "excerpts": [
+              "At Microsoft Ignite 2026, we\u2019re sharing how Viva Engage is bringing those conversations closer to the places people work and the decisions they make.",
+              "Watch LIVE on Friday!",
+              "That's why we're continuing to bring Engage communities and conversations closer to the places employees already collaborate, in Microsoft Teams and SharePoint.",
+              "hands and events at scale; Meeting, powered by Teams webinar, for interactive sessions; and Async for text-based AMAs, feedback and crowdsourcing.",
+              "**What knowledge is being created in your communities today that someone will need tomorrow?** I\u2019d love to hear what you\u2019re learning.",
+              "Updated Nov 18, 2026",
+              "Nov 17, 2026"
+            ],
+            "title": "From conversations to intelligence: What's new for Viva Engage at Microsoft Ignite 2026 | Microsoft Community Hub"
+          },
+          {
+            "url": "https://www.microsoft.com/en-us/power-platform/blog/power-apps/whats-new-in-power-platform-october-2026-feature-update",
+            "excerpts": [
+              "November 10 22 min read",
+              "What\u2019s new in Power Platform: October/November 2026 feature update",
+              "By [Tiffany Treacy , view all posts by this author](https://www.microsoft.com/en-us/power-platform/blog/author/tiffany-treacy/) , Vice President of Product for Power Platform at Microsoft",
+              "Get started with the latest updates today!",
+              "Jump into Power Apps, Power Automate, and Power Pages to try the latest updates, you can use an existing environment or get started for free using the Developer plan.",
+              "[Developer plan](https://make.powerapps.com/?utm_source=blog&utm_campaign=monthlyupdate0724)",
+              "[Power Apps](https://www.microsoft.com/en/power-platform/products/power-apps?msockid=326baddeb27e68271035bb30b3eb6925&market=af)"
+            ],
+            "title": "What\u2019s new in Power Platform: October/November 2026 feature update - Microsoft Power Platform Blog"
+          },
+          {
+            "url": "https://techcommunity.microsoft.com/blog/perception-blog/whats-new-with-microsoft-perception-at-ignite-2026/4571834",
+            "excerpts": [
+              "Both playbooks can optionally use code vulnerability scanning findings as input. **One source for those findings is Codename MDASH, which can guide the agent toward relevant vulnerabilities to determine whether they are exploitable in the running application.**",
+              "When we [introduced Codename MDASH](https://www.microsoft.com/en-us/security/blog/2026/05/12/defense-at-ai-speed-microsofts-new-multi-model-agentic-security-system-tops-leading-industry-benchmark/) earlier this year, we shared our approach to using a multi-model agentic system to uncover deep vulnerabilities in source code.",
+              "Teams can run MDASH where development already happens\u2014from the Microsoft Defender portal and command line to CI/CD workflows such as GitHub Actions and Azure DevOps.",
+              "What's new with Microsoft Perception at Ignite 2026"
+            ],
+            "title": "What's new with Microsoft Perception at Ignite 2026 | Microsoft Community Hub"
+          },
+          {
+            "url": "https://techcommunity.microsoft.com/blog/microsoftintuneblog/what%E2%80%99s-new-in-microsoft-intune-at-microsoft-ignite/4570003",
+            "excerpts": [
+              "AI is expanding both what IT can enable and what IT must protect.",
+              "With these announcements, Intune is helping IT govern agents and the environments where they run, reduce exposure through ongoing",
+              "That includes edge and branch servers and persistent virtual desktop sessions.",
+              "It extends proven tools for configuration, app deployment, and compliance to supported server scenarios.",
+              "With these announcements, Intune is helping IT govern agents and the environments where they",
+              "Check out the following Microsoft Ignite breakouts that connect these announcements to strategy, configuration, and demonstrations."
+            ],
+            "title": "What\u2019s New in Microsoft Intune at Microsoft Ignite"
+          },
+          {
+            "url": "https://www.microsoft.com/en-us/dynamics-365/blog/business-leader/2026/11/17/microsoft-ignite-2026-introducing-dynamics-365-in-copilot/",
+            "excerpts": [
+              "Today, we\u2019re announcing **Dynamics 365 in Copilot** , new ways to build with Microsoft Copilot Studio, Agent 365 cost management, and Dynamics 365 Activate to help you migrate from legacy customer relationship management (CRM) and enterprise resource planning (ERP) vendors.",
+              "And of course, this change also requires an agentic system of record that works natively with Copilot, Microsoft IQ, and Agent 365\u2014 **[Microsoft Dynamics 365](https://www.microsoft.com/dynamics-365)** .",
+              "Today, we\u2019re announcing the updated [**Sales plugin**](https://learn.microsoft.com/en-us/dynamics365/sales/use-copilot-cowork-sales-skills) (generally available) that brings new sales skills into",
+              "with-microsoft-copilot-studio/)** entering public preview in December 2026, plus memory and triggers, agents become persistent and proactive parts of shared business processes.",
+              "You can delegate tasks to them in a document, via email, or over Microsoft Teams, and they carry the work through to completion."
+            ],
+            "title": "Microsoft Ignite 2026: Introducing Dynamics 365 in Copilot - Microsoft Dynamics 365 Blog"
+          },
+          {
+            "url": "https://techcommunity.microsoft.com/blog/microsoftthreatprotectionblog/ignite-2026-whats-new-in-microsoft-defender--sentinel/4569975",
+            "excerpts": [
+              "At Microsoft Ignite 2026, we\u2019re announcing new innovations across Microsoft Defender and Microsoft Sentinel that bring security operations and threat protection closer together, help organizations get ahead of attacks, secure AI agents and strengthen protection across critical workloads.",
+              "Defender is extending security posture assessment to agents built on Amazon Bedrock, Google Gemini, Google Vertex AI, and Anthropic Claude.",
+              "Now in preview, they appear in the same AI agent inventory as your Microsoft Copilot Studio and Microsoft Foundry agents, with risk assessments and security recommendations,",
+              "agents-with-microsoft-defender/4568216) , runtime protection for local agents is now generally available\\* on Windows.",
+              "Nov 17, 2026"
+            ],
+            "title": "Ignite 2026: What's new in Microsoft Defender & Sentinel | Microsoft Community Hub"
+          },
+          {
+            "url": "https://techcommunity.microsoft.com/blog/microsoft_365blog/microsoft-ignite-2026-recap-celebrating-community-connection-and-the-power-of-le/4576748",
+            "excerpts": [
+              "Microsoft Ignite brought the global Microsoft community together in San Francisco, November 16\u201320, for a week of learning, collaboration, and connection.",
+              "While new technology and AI innovation were at the heart of Ignite, some of the most meaningful experiences happened when people came together to share ideas, exchange experiences, and learn from one another.",
+              "Across theater sessions, lightning talks, interactive table talks, and community meetups, Microsoft community"
+            ],
+            "title": "Microsoft Ignite 2026 Recap: Celebrating Community, Connection, and the Power of Learning Together | Microsoft Community Hub"
+          },
+          {
+            "url": "https://learn.microsoft.com/en-us/azure/virtual-desktop/whats-new",
+            "excerpts": [
+              "November 2026",
+              "October 2026",
+              "September 2026",
+              "August 2026",
+              "July 2026",
+              "6.",
+              "Here's what changed in November 2026:",
+              "Direct Stream: the cloud streaming technology powering Azure Virtual Desktop",
+              "For more information, see [Windows 365 at Ignite 2026: Introducing new Cloud PC capabilities for people, agents and IT](https://aka.ms/W365Ignite26Blog) .",
+              "App Attach support for Windows Server 2025 and 2022 in Azure Virtual Desktop is now available",
+              "Azure Virtual Desktop now officially supports App Attach on Windows Server 2025 and 2022.",
+              "Learn more at [our announcement page](https://azure.microsoft.com/updates/azure-virtual-desktop-is-now-available-in-the-azure-china-cloud-in-preview/) ."
+            ],
+            "title": "What's new in Azure Virtual Desktop? - Azure - Azure Virtual Desktop | Microsoft Learn"
+          },
+          {
+            "url": "https://news.microsoft.com/events/ignite/2026/live-news",
+            "excerpts": [
+              "Microsoft Perception: Security at every level of the cyber stack",
+              "The Microsoft cyber stack has three layers: signals, sensors and actuators; context; and agents, harnesses and models.",
+              "With the latest threats, innovation is required at every level.",
+              "That\u2019s where [**Microsoft Perception**](https://aka.ms/Securityblog_Ignite26) comes in, which Satya is now announcing as generally available.",
+              "With our Microsoft Ignite Live blog, you can follow along in real-time with other business leaders, security experts, IT pros, developers and partners as the Microsoft Ignite announcements unfold.",
+              "Satya is now announcing Copilotforce, new integrations of Salesforce across Microsoft Copilot, Microsoft Teams and Microsoft Fabric.",
+              "Bookmark this page and come back on November 17 at 1 pm Eastern/10 am Pacific for the start of Ignite and all the latest news."
+            ],
+            "title": "Microsoft Ignite 2026 | Live News"
+          },
+          {
+            "url": "https://devblogs.microsoft.com/cosmosdb/azure-cosmos-db-ai-agent-developer-tools/",
+            "excerpts": [
+              "**AI-assisted data modeler and account dashboard in the Azure Cosmos DB extension for VS Code, in preview**",
+              "**Azure Cosmos DB Shell, now generally available**",
+              "November 17th, 2026",
+              "Find more developer resources at the [Azure Cosmos DB developer hub](https://cosmosdb.microsoft.com/) .",
+              "At Microsoft Ignite, we are announcing updates that support each of these workflows:",
+              "[AI assisted data modeler](https://devblogs.microsoft.com/cosmosdb/wp-content/uploads/sites/52/2026/11/ai-data-modeler.png)",
+              "From AI-assisted design to terminal workflows and agent integration, these announcements give developers more ways to work with Azure Cosmos DB."
+            ],
+            "title": "Azure Cosmos DB Developer Tools and AI Agent Integration"
+          },
+          {
+            "url": "https://devblogs.microsoft.com/foundry/browser-automation-tool-ignite/",
+            "excerpts": [
+              "Browser Automation Tool in Microsoft Foundry : Ignite\u201926 Announcements",
+              "Enterprise-ready cloud browsers for every agent",
+              "The **Browser Automation tool in Foundry Agent Service** , powered by Azure Playwright Workspaces, is now generally available.",
+              "November 18th, 2026",
+              "Much of the work that keeps a business running still happens in a browser: internal portals, vendor consoles and legacy apps with no API."
+            ],
+            "title": "Browser Automation Tool in Microsoft Foundry : Ignite'26 Announcements | Microsoft Foundry Blog"
+          },
+          {
+            "url": "https://www.microsoft.com/en-us/copilot/blog/2026/11/17/copilot-at-microsoft-ignite-expanding-whats-possible-with-intelligence-built-for-work",
+            "excerpts": [
+              "Today, we\u2019re announcing **[Dynamics 365 in Copilot](https://aka.ms/D365Ignite2026)** with updated plugins for Dynamics 365 Sales, Dynamics 365 Service, and Dynamics 365 Finance and Operations.",
+              "These plugins bring more than 100 prebuilt skills into Copilot, enabling you to build account plans, create sales presentations in PowerPoint, prep for customer meetings, prioritize",
+              "So, we\u2019re excited to announce **[Salesforce in Copilot](https://aka.ms/AA1457n5)** , a new plugin with more than 38 prebuilt sales skills, bringing Salesforce context into the systems where people already work.",
+              "Copilot brings together account, opportunity, and pipeline data with conversations, commitment, and decisions, with",
+              "manage broader workflows, bringing in the full power of Excel and your ERP platform, using 30 prebuilt finance skills.",
+              "Studio, Microsoft 365, Dynamics 365, and Power Platform."
+            ],
+            "title": "Copilot at Microsoft Ignite: Expanding what\u2019s possible with intelligence built for work | Microsoft Copilot Blog"
+          },
+          {
+            "url": "https://devblogs.microsoft.com/foundry/hosted-agents-foundry-agent-service-ignite-2026/",
+            "excerpts": [
+              "Hosted agents in Foundry Agent Service at Ignite 2026: from pilot to production inside your enterprise boundaries",
+              "At Microsoft Ignite 2026, we\u2019re announcing a solution to each of these challenges for hosted agents in Foundry Agent Service.",
+              "|Shared subnet IPs |Run many more sessions from the same subnet; your session quota still applies |Generally available (GA) |",
+              "|Network egress controls |One place to decide where an agent can connect, enforced outside the agent |Generally available (GA) |",
+              "**Status:** Egress controls are generally available (GA).",
+              "Azure Policy governance is in public preview.",
+              "November 18th, 2026"
+            ],
+            "title": "Hosted agents in Foundry Agent Service at Ignite 2026: from pilot to production inside your enterprise boundaries | Microsoft Foundry Blog"
+          },
+          {
+            "url": "https://learn.microsoft.com/en-us/fabric/fundamentals/whats-new?pivots=fabric",
+            "excerpts": [
+              "The following table lists the features of Microsoft Fabric that are currently in preview.",
+              "Preview features are sorted alphabetically.",
+              "Note",
+              "Microsoft Fabric provides previews to give you a chance to evaluate and [share feedback with the product group](https://community.fabric.microsoft.com/t5/Fabric-Ideas/idb-p/fbc_ideas) on preview features before they become generally available (GA) .",
+              "(Preview)](https://community.fabric.microsoft.com/t5/Fabric-Updates-Blog/Capacity-Operation-Events-in-Real-Time-Hub-Preview/ba-p/5364092) provide operation-level telemetry for capacity consumption,",
+              "The following table lists the features of Microsoft Fabric that recently transitioned to general availability (GA).",
+              "Expand table",
+              "|**Month** |**Feature** |**Learn more** |",
+              "Microsoft Ignite",
+              "November 17\u201320, 2026",
+              "Interactive learning, certifications, and direct access to experts all in one place."
+            ],
+            "title": "What's New? - Microsoft Fabric | Microsoft Learn"
+          },
+          {
+            "url": "https://devblogs.microsoft.com/documentdb/whats-new-azure-documentdb-ignite-2026/",
+            "excerpts": [
+              "At Ignite, we\u2019re introducing two additional deployment options:",
+              "**DocumentDB enabled by Azure Arc (public preview):** Deploy open-source DocumentDB on supported Azure Arc-enabled Kubernetes",
+              "Keep document workloads close to applications and data to address latency, data-locality, and operational requirements in datacenters, retail locations, and industrial environments.",
+              "[Azure DocumentDB](https://azure.microsoft.com/en-us/products/documentdb) is Microsoft\u2019s fully managed, MongoDB-compatible database service, built on the [open-source DocumentDB",
+              "This year\u2019s announcements focus on four areas: **developer productivity, AI-powered search, scalability and security, and deployment flexibility.**",
+              "What\u2019s new in Azure DocumentDB at Microsoft Ignite 2026",
+              "November 17th, 2026",
+              "At Ignite, we\u2019re introducing two additional deployment options:\n\n* **DocumentDB enabled by Azure Arc (public preview):** Deploy open-source DocumentDB on supported Azure Arc-enabled Kubernetes"
+            ],
+            "title": "Azure DocumentDB at Microsoft Ignite 2026: What's New"
+          },
+          {
+            "url": "https://learn.microsoft.com/en-us/windows/apps/whats-new/whats-new-for-developers",
+            "excerpts": [
+              "Microsoft Ignite 2026 announcements",
+              "The November 17 announcements include the following updates for Windows developers.",
+              "Availability differs by feature.",
+              "**Windows endpoint security platform (generally available)** : Microsoft announced general availability of user-mode APIs that security providers can use to monitor system activity and apply",
+              "See [Create and refine MXC policies with Learning Mode](https://learn.microsoft.com/en-us/windows/apps/develop/mxc/learning-mode) and the [Ignite containment announcements](https://blogs.windows.com/windowsexperience/2026/11/17/microsoft-ignite-2026-building-windows-for-the-next-era-of-work/) .",
+              "This is a preview with hardware and model requirements, not general availability on all Windows PCs."
+            ],
+            "title": "What's new: SDK, WinUI, tools - Windows apps | Microsoft Learn"
+          },
+          {
+            "url": "https://devblogs.microsoft.com/foundry/whats-new-in-microsoft-foundry-ignite-2026",
+            "excerpts": [
+              "Use Microsoft-Decision-1 as a judge (preview)",
+              "Evaluate voice agents from the audio",
+              "Turn findings into fixes and optimize for cost (preview)",
+              "What\u2019s new in Microsoft Foundry | Ignite 2026",
+              "November 24th, 2026",
+              "Read next",
+              "November 21, 2026",
+              "Source: [Tina Schuchman\u2019s Ignite announcement](https://azure.microsoft.com/en-us/blog/continuous-improvement-comes-to-microsoft-foundry/) ._",
+              "Here\u2019s how the developer tasks map to the features announced at Ignite:",
+              "|Step |What\u2019s new |Status |",
+              "Optimization runs can execute your agent\u2019s tools, so use read-only permissions or isolated test resources even if you don\u2019t plan to promote a candidate.",
+              "Pablo Castro\u2019s [Ignite announcement](https://aka.ms/Ignite26FIQ) introduces two complementary ways to retrieve better evidence:",
+              "New preview capabilities connect Insights to Agent Optimizer, learn reusable skills from real conversations, and find cheaper configurations that still meet your quality bar.",
+              "Human annotation, rubric evaluators, and new Agent Optimizer capabilities are in preview.",
+              "**Agents :** Voice agents, external-agent registration, hosted-agent egress controls, and the A2A tool are GA.",
+              "**Training :** Programmed Training is in public preview. Write the loop and Foundry runs the GPUs.",
+              "At Ignite, we announced GA for Microsoft-Decision-1.1 and Managed Compute, Auto for model router in preview, and new Microsoft AI and fal models plus Baseten serving in preview.",
+              "After a one-time setup, start GitHub Copilot CLI on the router with `copilot --model foundry/model-router` ."
+            ],
+            "title": "What's new in Microsoft Foundry | Ignite 2026 | Microsoft Foundry Blog"
+          },
+          {
+            "url": "https://techcommunity.microsoft.com/blog/analyticsonazure/from-events-to-decisions-real-time-logistics-with-microsoft-fabric-and-microsoft/4574666",
+            "excerpts": [
+              "The notebook writes rule outcomes, model recommendations, and request statuses to separate Lakehouse Delta tables for reporting in Power BI.",
+              "The Decision-1.1 model, announced in Microsoft Ignite 2026, is Generally Available (GA) now and available on the Foundry platform for deployment basis a Requests-per-Minute (RPM) quota or a dedicated Provisioned Throughput Unit (PTU) quota.",
+              "Nov 19, 2026",
+              "In the world of logistics, carrier updates, route constraints, and customer priorities complicate delayed shipment recovery.",
+              "Bringing in Microsoft Decision-1.1: Foundry Deployment and Integration"
+            ],
+            "title": "From Events to Decisions: Real-Time Logistics with Microsoft Fabric and Microsoft-Decision-1.1 | Microsoft Community Hub"
+          },
+          {
+            "url": "https://github.blog/changelog/2026-11-17-monitor-github-copilot-activity-through-microsoft-agent-365/",
+            "excerpts": [
+              "Enterprises can now stream GitHub Copilot agent activity directly into [Microsoft Agent 365](https://learn.microsoft.com/microsoft-agent-365/overview) .",
+              "This lets you bring audit data from across GitHub Copilot clients into Microsoft\u2019s agent control plane, where you can review Copilot activity alongside other AI workloads.",
+              "Release",
+              "November 17, 2026 \u2022 1 minute read",
+              "With this release, administrators can:",
+              "See activity across Copilot clients, including cloud agents on GitHub.com, Copilot CLI, Visual Studio Code, Visual Studio, and partner IDEs such as JetBrains and Eclipse.",
+              "Review user sessions, including prompts, responses, and tool calls, and view usage trends in Agent 365.",
+              "Monitor GitHub Copilot activity through Microsoft Agent 365"
+            ],
+            "title": "Monitor GitHub Copilot activity through Microsoft Agent 365 - GitHub Changelog"
+          },
+          {
+            "url": "https://techcommunity.microsoft.com/blog/appsonazureblog/whats-new-in-azure-functions-and-durable-task-scheduler-at-microsoft-ignite-2026/4573933",
+            "excerpts": [
+              "At Microsoft Ignite 2026, we\u2019re announcing a significant set of updates across Azure Functions and Durable Task Framework.",
+              "|**Managed Connectors** |Managed Connectors in Azure Functions ( `ConnectorTrigger` with webhook + outbound polling modes, and outbound SDK) |**GA**",
+              "|**Language runtimes & workers** |**GA:** Golang on Flex Consumption, .NET 11 **Preview\\*:** Python 3.15 (Rust worker transport), Node.js 26 |**GA & Public",
+              "This post brings those announcements together, with a summary followed by a technical breakdown of each update."
+            ],
+            "title": "What's new in Azure Functions and Durable Task Scheduler at Microsoft Ignite 2026"
+          }
+        ],
+        "confidence": "low"
+      }
+    ],
+    "type": "text",
+    "beta_fields": null,
+    "mcp_tool_calls": null,
+    "content_file": "deep-research-pro.md"
+  }
+}

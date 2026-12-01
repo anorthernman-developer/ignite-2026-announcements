@@ -27,6 +27,8 @@ Build a complete, de-duplicated catalogue of product and service announcements m
 Exclude items already listed in https://github.com/anorthernman-developer/ignite-2026-announcements/blob/main/LLM.TXT and report only announcements or status changes not in that file.
 ```
 
+Runs 5 and 6 worked better when the last line was replaced with an explicit list of the source URLs already cited in scripts/data.py, plus a request for status changes since the previous run and for post-event "What's new" roundups; see research/parallel/2026-12-01/prompt.txt for the version used on 1 December 2026.
+
 Run it as an asynchronous task so high effort does not time out: `parallel-cli research run -f prompt.txt --processor pro --text --no-wait --json`, then `parallel-cli research poll <run_id> --timeout 1200 -o deep-research-pro`.
 
 ## 3. Keyword search terms by category
@@ -169,6 +171,16 @@ Use these as Parallel web_search queries (3 to 6 words each) or as Monitor keywo
 - Purview classification refresh auto-labelling Ignite 2026
 - Fabric Data Warehouse at Ignite 2026
 
+### Added 1 December 2026 (run 6)
+- What's New in Microsoft Copilot November 2026 (monthly roundup on techcommunity; gives rollout dates for Ignite features)
+- Copilot Cowork GCC generally available
+- GitHub changelog Agent 365 Copilot activity
+- What's new Azure DocumentDB Ignite 2026
+- What's new with Microsoft Perception at Ignite 2026
+- Foundry hosted agents egress controls GA
+- Teams intelligent call delegation consecutive interpretation
+- site:techcommunity.microsoft.com/blog/publicsectorblog Ignite 2026
+
 ## 4. Objectives (for Parallel objective fields)
 
 - Find official Microsoft announcements from Ignite 2026 for <product>, with release status, availability date and source URL.
@@ -203,3 +215,9 @@ Use these as Parallel web_search queries (3 to 6 words each) or as Monitor keywo
 - Product-team roundups published after the event (for example the Foundry "What's new | Ignite 2026" post on 24 November) still appear. Search devblogs.microsoft.com and techcommunity.microsoft.com for "What's new ... Ignite 2026" each run.
 - When passing the monitor query to `parallel-cli search` from a script, extract the query line itself, not the code fence around it; an empty objective still runs the keyword queries but loses the monitor framing.
 - Security Copilot, Teams end-user features, Power Automate, Power Pages and Copilot Studio still return no official Ignite posts.
+
+1 December 2026 (run 6)
+- Deep research at pro completed in 6 minutes 46 seconds with the cited-URL exclusion list (71 pages, built with the grep command above). It reported few new items, which suggests the product-level Ignite posts are now mostly covered; its most useful lead was the monthly "What's New in Microsoft Copilot" roundup, which gives rollout dates and status for Ignite features. Add a line asking for monthly product roundups and GCC or GCC High rollouts on each run.
+- The monitor sweep returned only pages already cited. Its value now is as a check for status changes; consider narrowing `--after-date` to the previous run date so older pages drop out.
+- GitHub changelog "Related posts" lists on a fetched changelog page are a quick way to find other Ignite-week changelog entries.
+- Some news.microsoft.com/source URLs redirect to blogs already cited; fetch before treating them as new.
