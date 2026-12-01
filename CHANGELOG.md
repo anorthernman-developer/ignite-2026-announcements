@@ -2,6 +2,29 @@
 
 All dates and times are UK time (GMT).
 
+## 1 December 2026, 09:45 GMT: run 6, Parallel deep research and monitor sweep
+
+Added (13 announcements, total now 202: 8 from Ignite and 5 adjacent)
+- Microsoft Agent 365 (1): stream GitHub Copilot activity into Agent 365 for review alongside other AI workloads (available now for GitHub Enterprise Cloud with Enterprise Managed Users). Source: GitHub changelog, 17 Nov 2026.
+- Azure DocumentDB (2): full-text search (public preview); query from any node GA and fine-grained role-based access control (public preview). Source: What's new in Azure DocumentDB at Microsoft Ignite 2026, 17 Nov 2026.
+- Microsoft Foundry (1): hosted agent network egress controls, resilient execution for long-running jobs and configurable idle timeout GA; Temporal integration planned for early 2027. Source: Foundry hosted agents post, 18 Nov 2026.
+- Microsoft Perception (2): SOC agent updates (Triage Agent coverage, Okta, AWS and Salesforce signals, threat intelligence to detections); web app pen testing, MDASH code scanning, AI Readiness Initiatives, APIs and MCP, and cost dashboards. Release stage per feature is not stated. Source: What's new with Microsoft Perception at Ignite 2026, 17 Nov 2026.
+- Copilot Cowork (1): generally available in GCC from 18 Nov 2026, GCC High to follow in December (tentative). Source: Public Sector Blog, 18 Nov 2026.
+- Copilot Workspaces (1): suggested Workspaces, recent activity and Work IQ memory, Frontier now and worldwide in December. Source: What's New in Microsoft Copilot, November 2026.
+- Adjacent, from the November Copilot feature roundup (5): Teams intelligent call delegation (public preview) and consecutive interpretation; admin-led Copilot onboarding (Frontier December, worldwide January 2027); Microsoft 365 Insights Agent; HR Documents and Policies plugin for Cowork and Word; Copilot in PowerPoint Brand Kit management, logos and new sources. These are marked adjacent because they were released in November rather than announced on the Ignite stage.
+
+How the run went
+- Deep research ran at high effort (pro processor) through parallel-cli as an asynchronous task and completed in 6 minutes 46 seconds; no fallback was needed. The prompt excluded the 71 source pages already cited in scripts/data.py. It returned 2 confirmed new items, 2 overlap-sensitive Foundry posts and a pointer to the November Copilot roundup.
+- The monitor sweep (Parallel web search, advanced mode, after 17 Nov 2026) returned 20 pages; none gave new announcements. One news.microsoft.com Windows security URL redirects to the Windows Ignite post already cited.
+- Every new row was checked on its official page on 1 December 2026. Raw outputs are in research/parallel/2026-12-01/.
+
+Checked and unchanged
+- No status changes found for existing rows. No official source confirmed a preview-to-GA move after 30 November.
+- Foundry browser automation, Azure DocumentDB on Azure Arc and Azure Local, Cosmos DB Shell and managed MCP server, Office in Copilot and Cowork Auto and proactive suggestions were already covered.
+
+Known gaps
+- Security Copilot, Power Automate, Power Pages, Copilot Studio, Exchange Online and industry solutions beyond Dragon Copilot: still no official Ignite post found.
+
 ## 30 November 2026, 09:45 GMT: run 5, Parallel deep research and monitor sweep
 
 Added (30 announcements, total now 189)
