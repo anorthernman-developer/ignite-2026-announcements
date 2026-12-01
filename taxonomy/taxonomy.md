@@ -12,15 +12,17 @@ Microsoft 365 Copilot, the Copilot app, Office in Copilot, Cowork, Code, Autopil
 
 - Autopilot: Autonomous agents
 - Copilot Code: App building
-- Copilot Cowork: Agentic work
+- Copilot Cowork: Agentic work, Government cloud, Plugins
 - Copilot Managed Runtime: Agent building, App hosting
 - Copilot Pages: Content creation
 - Copilot for Sales: Role skills
 - Copilot in OneDrive: Content
 - Copilot in OneNote: Content creation
+- Copilot in PowerPoint: Content creation
 - Copilot plugins: Extensibility
+- Microsoft 365 Copilot: Adoption, Analytics
 - Microsoft Copilot app: Collaboration, Copilot experience, Office apps, Proactive assistance
-- Microsoft Teams: Agent experiences, Agent identity, Meeting security
+- Microsoft Teams: Agent experiences, Agent identity, Calling and meetings, Meeting security
 - SharePoint: Agent governance, Content governance, Security and compliance, Storage and lifecycle, Work IQ
 - Viva Engage: Communities, Community Agent, Copilot and Cowork, Employee communications
 
@@ -83,7 +85,7 @@ Microsoft Fabric, Power BI and Azure databases (HorizonDB, SQL, Cosmos DB, Docum
 
 - Azure Cosmos DB: Databases
 - Azure Database for PostgreSQL: Databases
-- Azure DocumentDB: Databases
+- Azure DocumentDB: Databases, Scale and security, Search
 - Azure HorizonDB: Databases
 - Azure Managed Redis: Databases
 - Azure SQL: Databases
@@ -108,7 +110,7 @@ Microsoft Perception, Defender, Sentinel, Entra, Purview, Microsoft 365 Backup, 
 - Microsoft Baseline Security Mode: Secure by default
 - Microsoft Defender: Agent security, Attack disruption, Endpoint security, On-premises security, Security operations
 - Microsoft Entra: Access control, Agent identity, Authentication, Platform, Resilience
-- Microsoft Perception: Agentic security
+- Microsoft Perception: Agentic security, Exposure and red team, Security operations
 - Microsoft Purview: Classification, Data security for AI, Information barriers, Labelling, Network DLP
 - Microsoft Sentinel: SIEM connectors, SIEM operations
 - Responsible AI: AI governance

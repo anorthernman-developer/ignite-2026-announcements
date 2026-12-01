@@ -25,7 +25,9 @@
             {
               "name": "Copilot Cowork",
               "capability_areas": [
-                "Agentic work"
+                "Agentic work",
+                "Government cloud",
+                "Plugins"
               ]
             },
             {
@@ -60,9 +62,22 @@
               ]
             },
             {
+              "name": "Copilot in PowerPoint",
+              "capability_areas": [
+                "Content creation"
+              ]
+            },
+            {
               "name": "Copilot plugins",
               "capability_areas": [
                 "Extensibility"
+              ]
+            },
+            {
+              "name": "Microsoft 365 Copilot",
+              "capability_areas": [
+                "Adoption",
+                "Analytics"
               ]
             },
             {
@@ -79,6 +94,7 @@
               "capability_areas": [
                 "Agent experiences",
                 "Agent identity",
+                "Calling and meetings",
                 "Meeting security"
               ]
             },
@@ -383,7 +399,9 @@
             {
               "name": "Azure DocumentDB",
               "capability_areas": [
-                "Databases"
+                "Databases",
+                "Scale and security",
+                "Search"
               ]
             },
             {
@@ -500,7 +518,9 @@
             {
               "name": "Microsoft Perception",
               "capability_areas": [
-                "Agentic security"
+                "Agentic security",
+                "Exposure and red team",
+                "Security operations"
               ]
             },
             {
