@@ -64,18 +64,22 @@ Azure compute, operations, migration, AI infrastructure, Azure Local, sovereign 
 - Azure API Management: Agent governance, Regions
 - Azure Catalyst: Migration and modernisation
 - Azure Chaos Studio: Resilience
+- Azure Compute Fleet: Orchestration
 - Azure Container Apps: Agent sandboxes, App hosting, Migration, Operations
+- Azure Container Instances: Agent sandboxes
 - Azure Copilot: Agentic operations
 - Azure Functions: Agentic functions, Connectors, Durable execution, Language runtimes
 - Azure Kubernetes Fleet Manager: Multi-cluster
 - Azure Kubernetes Service: Developer tools, GPU, Networking, Node lifecycle, Sandboxing, Security
 - Azure Local: Confidential computing, Sovereign and hybrid
+- Azure Logic Apps: Automation
 - Azure Monitor: AI-assisted operations, Agent observability, Cost efficiency, Monitoring coverage, Observability
 - Azure Resource Manager: Agentic operations
 - Azure SRE Agent: Agentic operations
-- Azure Virtual Machines: Compute
+- Azure Virtual Machines: Compute, Cost optimisation, Deployment, Resilience, Security
 - Azure Workload Center: SAP and Oracle
 - Azure confidential computing: Confidential computing
+- Azure resiliency: Resilience
 - Microsoft Sovereign Cloud: Sovereignty
 - Windows Server: Server OS
 
@@ -96,7 +100,7 @@ Microsoft Fabric, Power BI and Azure databases (HorizonDB, SQL, Cosmos DB, Docum
 
 GitHub Copilot, GitHub Enterprise, Copilot SDK and developer tooling.
 
-- GitHub Copilot: Code review, Copilot app, Models, Modernisation, Quality
+- GitHub Copilot: Code review, Copilot app, IDE, Models, Modernisation, Quality
 - GitHub Enterprise: Licensing
 - Microsoft Copilot SDK: Agent runtime
 
@@ -108,7 +112,7 @@ Microsoft Perception, Defender, Sentinel, Entra, Purview, Microsoft 365 Backup, 
 - Microsoft 365 Backup: Resilience
 - Microsoft Agent 365: Security partnerships
 - Microsoft Baseline Security Mode: Secure by default
-- Microsoft Defender: Agent security, Attack disruption, Endpoint security, On-premises security, Security operations
+- Microsoft Defender: Agent security, Attack disruption, Endpoint security, On-premises security, Security operations, Threat intelligence
 - Microsoft Entra: Access control, Agent identity, Authentication, Platform, Resilience
 - Microsoft Perception: Agentic security, Exposure and red team, Security operations
 - Microsoft Purview: Classification, Data security for AI, Information barriers, Labelling, Network DLP
@@ -154,6 +158,7 @@ Licensing, pricing, billing, retirements and partner programme changes.
 - Business Central: Bundles
 - Copilot Business: Billing
 - Microsoft 365 Copilot: Licensing
+- Microsoft 365 E7: Offers
 - Microsoft AI Cloud Partner Program: Partner programme
 - Microsoft Purview: Retirement
 
@@ -238,6 +243,7 @@ Whether the item was announced at Ignite or is adjacent news from the same perio
 | Adjacent (November partner announcements) | Partner Center or licensing news published in November 2026. |
 | Adjacent (28 Oct 2026, pre-Ignite) | Published before Ignite but directly relevant. |
 | Ignite window (docs) | Documented in product docs during the Ignite window. |
+| Adjacent (November Copilot feature roundup) | Features from the monthly What's New in Microsoft Copilot roundup for November 2026, not announced on the Ignite stage. |
 
 ## Verification
 

@@ -279,12 +279,24 @@
               ]
             },
             {
+              "name": "Azure Compute Fleet",
+              "capability_areas": [
+                "Orchestration"
+              ]
+            },
+            {
               "name": "Azure Container Apps",
               "capability_areas": [
                 "Agent sandboxes",
                 "App hosting",
                 "Migration",
                 "Operations"
+              ]
+            },
+            {
+              "name": "Azure Container Instances",
+              "capability_areas": [
+                "Agent sandboxes"
               ]
             },
             {
@@ -327,6 +339,12 @@
               ]
             },
             {
+              "name": "Azure Logic Apps",
+              "capability_areas": [
+                "Automation"
+              ]
+            },
+            {
               "name": "Azure Monitor",
               "capability_areas": [
                 "AI-assisted operations",
@@ -351,7 +369,11 @@
             {
               "name": "Azure Virtual Machines",
               "capability_areas": [
-                "Compute"
+                "Compute",
+                "Cost optimisation",
+                "Deployment",
+                "Resilience",
+                "Security"
               ]
             },
             {
@@ -364,6 +386,12 @@
               "name": "Azure confidential computing",
               "capability_areas": [
                 "Confidential computing"
+              ]
+            },
+            {
+              "name": "Azure resiliency",
+              "capability_areas": [
+                "Resilience"
               ]
             },
             {
@@ -448,6 +476,7 @@
               "capability_areas": [
                 "Code review",
                 "Copilot app",
+                "IDE",
                 "Models",
                 "Modernisation",
                 "Quality"
@@ -502,7 +531,8 @@
                 "Attack disruption",
                 "Endpoint security",
                 "On-premises security",
-                "Security operations"
+                "Security operations",
+                "Threat intelligence"
               ]
             },
             {
@@ -675,6 +705,12 @@
               "name": "Microsoft 365 Copilot",
               "capability_areas": [
                 "Licensing"
+              ]
+            },
+            {
+              "name": "Microsoft 365 E7",
+              "capability_areas": [
+                "Offers"
               ]
             },
             {
@@ -888,6 +924,10 @@
         {
           "name": "Ignite window (docs)",
           "definition": "Documented in product docs during the Ignite window."
+        },
+        {
+          "name": "Adjacent (November Copilot feature roundup)",
+          "definition": "Features from the monthly What's New in Microsoft Copilot roundup for November 2026, not announced on the Ignite stage."
         }
       ]
     },

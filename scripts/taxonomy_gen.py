@@ -51,7 +51,8 @@ tax = {"name": "Microsoft Ignite 2026 announcement taxonomy", "version": "1.0", 
   "ignite_scope": {"definition": "Whether the item was announced at Ignite or is adjacent news from the same period.", "values": vals([
     ("Ignite 2026","Announced at Ignite 2026 (live news, Book of News or Ignite-dated official blogs)."),
     ("Adjacent (November partner announcements)","Partner Center or licensing news published in November 2026."),
-    ("Adjacent (28 Oct 2026, pre-Ignite)","Published before Ignite but directly relevant."),("Ignite window (docs)","Documented in product docs during the Ignite window.")])},
+    ("Adjacent (28 Oct 2026, pre-Ignite)","Published before Ignite but directly relevant."),("Ignite window (docs)","Documented in product docs during the Ignite window."),
+    ("Adjacent (November Copilot feature roundup)","Features from the monthly What's New in Microsoft Copilot roundup for November 2026, not announced on the Ignite stage.")])},
   "verification": {"definition": "Which kind of source the row rests on.", "values": vals([
     ("Book of News","Confirmed in the Ignite 2026 Book of News."),("Live news + official blog","Confirmed on the live news blog and an official blog."),
     ("Official blog","Confirmed on an official Microsoft, Azure, Windows, Dynamics 365 or Tech Community blog."),

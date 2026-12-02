@@ -2,6 +2,31 @@
 
 All dates and times are UK time (GMT).
 
+## 2 December 2026, 10:15 GMT: run 7, Parallel deep research and monitor sweep
+
+Added (15 announcements, total now 217: 14 from Ignite and 1 adjacent)
+- Azure Virtual Machines (6): VM adaptive placement (public preview); compute templates (limited preview); DHasv8, DHalsv8 and EHasv8 AMD Venice VMs (preview) and Ebsv6 and Ebdsv6 VMs (GA); Spot Plus and DT VMs (announced, DT VMs by sign-up); Metadata Security Protocol (GA) and Periodic Assessment for scale sets in Azure Update Manager (public preview); Azure Compute Gallery Soft Delete (GA) and Windows Remote Recovery for Azure VMs (public preview). Source: Azure Compute Ignite post, 20 Nov 2026, and the linked product posts.
+- Azure Compute Fleet, Azure Container Instances and Azure resiliency (3): IBM Spectrum integrations, Azure Bulk Actions and Direct Virtualization for OpenShift on Azure; serverless sandboxes in ACI (public preview) and Quick Attach/Detach (limited preview); Azure Infrastructure Resiliency Manager GA with resiliency agent and Azure Backup Region of Choice. Source: Azure Compute Ignite post.
+- Azure confidential computing (1): AMD Turin v7 confidential VMs (gated preview), confidential VM migration and large OS-disk encryption (GA), TDX Connect showcase and Project Nova demonstration. Source: What's new in Azure confidential computing, Ignite 2026, 17 Nov 2026.
+- Azure Logic Apps (1): Logic Apps Automation preview refresh with new built-in connectors, templates, a refreshed designer, Decision actions (public preview), VNet integration and new hosting, rolling out to most Azure public regions. Source: Azure Integration Services Blog, 17 Nov 2026.
+- GitHub Copilot (1): JetBrains Ignite releases with cloud sandbox, remote access, browser use and on-device voice dictation in public preview; support for JetBrains IDE 2025.2 ended. Source: GitHub changelog, 17 Nov 2026.
+- Microsoft Copilot Studio (1): customer conversation harness and agent sharing GA; command-line tools, Copilot Studio MCP and agent creation from Cowork and Code in public preview. Source: Copilot Studio blog, 18 Nov 2026.
+- Microsoft Defender (1): zero-day and emerging threats experience in threat intelligence (public preview). Source: Microsoft Security Community Blog, 17 Nov 2026.
+- Adjacent, partner offers (1): Microsoft 365 E7 AI Activation Offer and Copilot in 30 trial extension to 31 Mar 2027, with a new trial SKU required from 1 Dec 2026. Source: AI Business Solutions partner Ignite recap, 19 Nov 2026.
+
+How the run went
+- Deep research ran at high effort (ultra processor) through parallel-cli as an asynchronous task and completed in about 20 minutes. The prompt excluded the 77 source pages already cited in scripts/data.py and asked for status changes since 1 December, monthly product roundups and GCC or GCC High rollouts. It returned 5 official posts not cited before and 7 secondary-only date leads.
+- The monitor sweep (Parallel web search, advanced mode, after 30 Nov 2026) returned 20 pages, including 2 official sources not cited before; the Azure Compute Ignite post alone gave 10 rows.
+- Every new row was checked on its official page on 2 December 2026. Raw outputs are in research/parallel/2026-12-02/.
+- Schema fix: added "Adjacent (November Copilot feature roundup)", used since run 6, to the ignite_scope values in metadata/schema.json and the taxonomy.
+
+Checked and unchanged
+- No status changes found for existing rows. No official source confirmed a preview-to-GA move on 1 or 2 December.
+- Foundry human-in-the-loop evaluation, Business Central and Copilot Business bundles, Copilot Studio Agent Accounts, Maia 300, Cobalt 200, VR72 and Confidential Clean Rooms were already covered.
+
+Known gaps
+- Security Copilot, Power Automate, Power Pages, Exchange Online, Teams end-user features and industry solutions beyond Dragon Copilot: still no official Ignite post found.
+
 ## 1 December 2026, 09:45 GMT: run 6, Parallel deep research and monitor sweep
 
 Added (13 announcements, total now 202: 8 from Ignite and 5 adjacent)

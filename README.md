@@ -4,7 +4,7 @@ A public, sourced record of the product and service news from Microsoft Ignite 2
 
 Primary source: the [Ignite 2026 live news blog](https://news.microsoft.com/events/ignite/2026/live-news/), then the [Book of News](https://news.microsoft.com/events/ignite/2026/book-of-news/) and the official Microsoft blogs they link to. Every row cites an official page. Nothing is added without one.
 
-Last build: 1 December 2026, 09:45 GMT. Announcements captured: 202 (189 from Ignite itself, 13 adjacent licensing, partner and November Copilot feature items, marked as such).
+Last build: 2 December 2026, 10:15 GMT. Announcements captured: 217 (203 from Ignite itself, 14 adjacent licensing, partner and November Copilot feature items, marked as such).
 
 ## Start here
 
@@ -34,7 +34,8 @@ Last build: 1 December 2026, 09:45 GMT. Announcements captured: 202 (189 from Ig
 | [metadata/schema.json](metadata/schema.json) | JSON Schema used to validate each row |
 | [search-terms/parallel-search-terms.md](search-terms/parallel-search-terms.md) | Monitor queries, a deep research prompt and keyword lists by category |
 | [research/parallel/2026-11-18/](research/parallel/2026-11-18/README.md) | Raw output of the 3 Parallel test runs and the deep research run, with the review notes |
-| [research/parallel/2026-12-01/](research/parallel/2026-12-01/summary.md) | Latest run (run 6): deep research, monitor sweep, verification fetches and summary |
+| [research/parallel/2026-12-02/](research/parallel/2026-12-02/summary.md) | Latest run (run 7): deep research, monitor sweep, verification fetches and summary |
+| [research/parallel/2026-12-01/](research/parallel/2026-12-01/summary.md) | Run 6: deep research, monitor sweep, verification fetches and summary |
 | [research/parallel/2026-11-30/](research/parallel/2026-11-30/summary.md) | Run 5: deep research, monitor sweep, verification fetches and summary |
 | [scripts/data.py](scripts/data.py) | The source list of announcements |
 | [scripts/build.py](scripts/build.py) | Rebuilds the spreadsheet, CSV, JSON and LLM.TXT from data.py |
@@ -50,16 +51,16 @@ Status is kept twice: Microsoft's own wording in `status`, and a normalised `sta
 
 | Product family | Count |
 | --- | --- |
+| Azure infrastructure and operations | 49 |
 | Microsoft Copilot | 39 |
-| Azure infrastructure and operations | 38 |
-| Security, identity and compliance | 28 |
+| Security, identity and compliance | 29 |
 | AI models and Microsoft Foundry | 24 |
-| Agents and agent governance | 16 |
+| Agents and agent governance | 17 |
 | Data and databases | 15 |
 | Windows, Windows 365 and endpoint management | 11 |
+| Developer tools and GitHub | 8 |
 | Business applications | 8 |
-| Developer tools and GitHub | 7 |
-| Licensing, pricing and partner programme | 7 |
+| Licensing, pricing and partner programme | 8 |
 | Microsoft IQ | 5 |
 | Microsoft Edge | 3 |
 | Partnerships and ecosystem | 1 |
@@ -68,16 +69,16 @@ Status is kept twice: Microsoft's own wording in `status`, and a normalised `sta
 
 | Status category | Count |
 | --- | --- |
-| Mixed | 57 |
+| Mixed | 64 |
 | GA | 53 |
-| Public preview | 31 |
+| Public preview | 35 |
 | Preview (stage not stated) | 21 |
-| Announced | 11 |
+| Announced | 13 |
 | Frontier | 10 |
-| Private or limited preview | 9 |
+| Private or limited preview | 10 |
+| Licensing change | 4 |
 | Coming soon | 3 |
 | Retirement | 3 |
-| Licensing change | 3 |
 | Milestone | 1 |
 
 ## Update cadence
@@ -96,6 +97,6 @@ python scripts/build.py
 
 - Microsoft's Book of News notes its instant summaries are AI-generated. Rows are written from the full item text and product blogs.
 - Rows marked with a verification value other than Book of News or an official blog are re-read on the next run.
-- Known gaps: Security Copilot (no Ignite-dated official post found yet), Power Automate, Power Pages and Copilot Studio (only covered through the Power Platform and Copilot Ignite posts), the Teams Ignite what's-new post for end users (some Teams calling and meeting features are now covered from the November Copilot roundup) and most industry news. See [research/parallel/2026-12-01/summary.md](research/parallel/2026-12-01/summary.md) for the latest run.
+- Known gaps: Security Copilot (no Ignite-dated official post found yet), Power Automate and Power Pages (only covered through the Power Platform and Copilot Ignite posts), the Teams Ignite what's-new post for end users (some Teams calling and meeting features are now covered from the November Copilot roundup) and most industry news. See [research/parallel/2026-12-02/summary.md](research/parallel/2026-12-02/summary.md) for the latest run.
 
 Maintained for Craig Stanley. Not affiliated with Microsoft.
