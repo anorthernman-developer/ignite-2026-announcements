@@ -27,7 +27,7 @@ Build a complete, de-duplicated catalogue of product and service announcements m
 Exclude items already listed in https://github.com/anorthernman-developer/ignite-2026-announcements/blob/main/LLM.TXT and report only announcements or status changes not in that file.
 ```
 
-Runs 5 and 6 worked better when the last line was replaced with an explicit list of the source URLs already cited in scripts/data.py, plus a request for status changes since the previous run and for post-event "What's new" roundups; see research/parallel/2026-12-01/prompt.txt for the version used on 1 December 2026.
+Runs 5 to 7 worked better when the last line was replaced with an explicit list of the source URLs already cited in scripts/data.py, plus a request for status changes since the previous run and for post-event "What's new" roundups; run 7 also asked for monthly product roundups and GCC or GCC High rollouts. See research/parallel/2026-12-02/prompt.txt for the version used on 2 December 2026.
 
 Run it as an asynchronous task so high effort does not time out: `parallel-cli research run -f prompt.txt --processor pro --text --no-wait --json`, then `parallel-cli research poll <run_id> --timeout 1200 -o deep-research-pro`.
 
@@ -181,6 +181,17 @@ Use these as Parallel web_search queries (3 to 6 words each) or as Monitor keywo
 - Teams intelligent call delegation consecutive interpretation
 - site:techcommunity.microsoft.com/blog/publicsectorblog Ignite 2026
 
+### Added 2 December 2026 (run 7)
+- Azure Compute Ignite 2026 infrastructure (techcommunity azurecompute; one executive post links to many single-feature posts)
+- VM adaptive placement compute templates
+- Azure confidential computing Ignite 2026 what's new
+- Azure Infrastructure Resiliency Manager GA
+- GitHub Copilot JetBrains Ignite releases
+- Copilot Studio Ignite 2026 business processes
+- Logic Apps Automation Ignite 2026
+- Defender threat intelligence zero-day Ignite 2026
+- AI Business Solutions partners Ignite recap
+
 ## 4. Objectives (for Parallel objective fields)
 
 - Find official Microsoft announcements from Ignite 2026 for <product>, with release status, availability date and source URL.
@@ -221,3 +232,10 @@ Use these as Parallel web_search queries (3 to 6 words each) or as Monitor keywo
 - The monitor sweep returned only pages already cited. Its value now is as a check for status changes; consider narrowing `--after-date` to the previous run date so older pages drop out.
 - GitHub changelog "Related posts" lists on a fetched changelog page are a quick way to find other Ignite-week changelog entries.
 - Some news.microsoft.com/source URLs redirect to blogs already cited; fetch before treating them as new.
+
+2 December 2026 (run 7)
+- Deep research at ultra (instead of pro) through parallel-cli completed in about 20 minutes, against 5 to 7 minutes for pro. Poll with `--timeout 1500` or run two bounded polls; a 600-second poll times out locally while the task keeps running. Ultra found 5 official posts that the pro run on 1 December had not reported (Copilot Studio, JetBrains, Logic Apps Automation, Defender threat intelligence, the AI Business Solutions partner recap), so it was worth the extra time while the product-level posts are mostly covered.
+- Narrowing the monitor sweep to `--after-date 2026-11-30` still returned Ignite-week pages, because the index returned no publish dates. It did surface the Azure Compute Ignite post (updated 30 Nov), which gave 10 rows. Keep the narrowed date and swap in fresh keyword queries each run.
+- Executive "Ignite 2026" posts on product-group blogs (for example techcommunity azurecompute) link to many single-feature posts. Fetch the executive post in full, then fetch the linked posts with an objective about release status; several links are Outlook safelinks, so take the techcommunity URL from inside the safelink before fetching.
+- The deep research flagged secondary-only December dates (Copilot Studio Python code node, document generation, Dataverse agent users, Power Pages MCP server, GCC High roadmap items). Check these against official pages on the next run.
+
