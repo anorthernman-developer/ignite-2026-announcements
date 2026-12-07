@@ -27,7 +27,7 @@ Build a complete, de-duplicated catalogue of product and service announcements m
 Exclude items already listed in https://github.com/anorthernman-developer/ignite-2026-announcements/blob/main/LLM.TXT and report only announcements or status changes not in that file.
 ```
 
-Runs 5 to 7 worked better when the last line was replaced with an explicit list of the source URLs already cited in scripts/data.py, plus a request for status changes since the previous run and for post-event "What's new" roundups; run 7 also asked for monthly product roundups and GCC or GCC High rollouts. See research/parallel/2026-12-02/prompt.txt for the version used on 2 December 2026.
+Runs 5 to 7 worked better when the last line was replaced with an explicit list of the source URLs already cited in scripts/data.py, plus a request for status changes since the previous run and for post-event "What's new" roundups; run 7 also asked for monthly product roundups and GCC or GCC High rollouts. See research/parallel/2026-12-07/prompt.txt for the version used on 7 December 2026, which also asks for December GA of Ignite previews, Learn "What's new" pages and roadmap or Message center posts.
 
 Run it as an asynchronous task so high effort does not time out: `parallel-cli research run -f prompt.txt --processor pro --text --no-wait --json`, then `parallel-cli research poll <run_id> --timeout 1200 -o deep-research-pro`.
 
@@ -192,6 +192,17 @@ Use these as Parallel web_search queries (3 to 6 words each) or as Monitor keywo
 - Defender threat intelligence zero-day Ignite 2026
 - AI Business Solutions partners Ignite recap
 
+### Added 7 December 2026 (run 8)
+- What's new in Microsoft Entra December 2026 (monthly roundup; organised around the Ignite Entra session, gives GA and preview labels)
+- What's new in Microsoft Security December 2026 (In the Loop series on the Security blog)
+- Azure on your terms Ignite 2026 (Azure blog recap of 2 Dec: IoT, Azure Local, sovereign)
+- Azure Arc portal updates Ignite 2026
+- Azure SRE Agent Ignite 2026 Grafana
+- Fabric November 2026 feature summary
+- Microsoft Marketplace Ignite 2026 private offers
+- MCP firewall Global Secure Access
+- Conditional Access policy plans
+
 ## 4. Objectives (for Parallel objective fields)
 
 - Find official Microsoft announcements from Ignite 2026 for <product>, with release status, availability date and source URL.
@@ -238,4 +249,10 @@ Use these as Parallel web_search queries (3 to 6 words each) or as Monitor keywo
 - Narrowing the monitor sweep to `--after-date 2026-11-30` still returned Ignite-week pages, because the index returned no publish dates. It did surface the Azure Compute Ignite post (updated 30 Nov), which gave 10 rows. Keep the narrowed date and swap in fresh keyword queries each run.
 - Executive "Ignite 2026" posts on product-group blogs (for example techcommunity azurecompute) link to many single-feature posts. Fetch the executive post in full, then fetch the linked posts with an objective about release status; several links are Outlook safelinks, so take the techcommunity URL from inside the safelink before fetching.
 - The deep research flagged secondary-only December dates (Copilot Studio Python code node, document generation, Dataverse agent users, Power Pages MCP server, GCC High roadmap items). Check these against official pages on the next run.
+
+7 December 2026 (run 8)
+- Deep research at ultra through parallel-cli completed in about 15 minutes; one poll with `--timeout 1500` was enough. With 87 cited pages excluded it found 3 official posts with Ignite links (Fabric November feature summary, Marketplace Ignite post, Azure recap of 2 Dec), but it is now conservative: it declines to count monthly roundups as Ignite items unless the page links them to Ignite. Keep it for coverage checks, not as the main source of rows.
+- A second Parallel web search aimed at December status changes (`--after-date` set to the day before the previous run, keyword queries such as "now generally available December 2026 Microsoft" and "What's new Microsoft Intune December 2026") worked better than the monitor query: it returned dated pages (1 to 4 December) and gave 4 of the 7 new sources. The monitor query still returns mostly undated Ignite-week pages. Run both each time.
+- Monthly roundups published in early December (Entra, Security "In the Loop", Windows 365) are the best place to confirm status. Where a roundup item matches an Ignite post already cited (for example the Entra Ignite post), cite the Ignite post as source and the roundup as secondary_source; use an Adjacent scope only when the roundup gives no Ignite link.
+- Results can carry WAF token query strings (`?afd_azwaf_tok=...`) on techcommunity URLs. Strip them before saving or comparing URLs.
 
