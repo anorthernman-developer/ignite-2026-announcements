@@ -2,6 +2,30 @@
 
 All dates and times are UK time (GMT).
 
+## 7 December 2026, 10:00 GMT: run 8, Parallel deep research and monitor sweep
+
+Added (14 announcements, total now 231: 10 from Ignite and 4 adjacent)
+- Azure SRE Agent (1): Grafana, Azure CLI and connector triggers (public preview) and Slack (private preview). Source: What's new in Azure SRE Agent at Ignite 2026, 17 Nov 2026.
+- Azure Arc (1): portal updates including the Configuration Manager connector, Machine Inventory, VM Applications (public preview), Azure File Sync setup and Security Baselines (preview), ESU enrolment through the multicloud connector, Upgrade Insights and Quick Machine Recovery. Source: Azure Arc Blog, 1 Dec 2026.
+- Azure IoT and Azure Local (2): physical AI updates for IoT Operations and IoT Hub, with an MCP server and gateway and an inference connector in preview; Azure Local multitenancy (coming soon), multi-GPU inference and confidential GPUs (coming soon to public preview). Source: Azure blog, 2 Dec 2026.
+- Microsoft Entra (4): MCP firewall and agentic traffic controls in Global Secure Access (public preview); Agent ID lifecycle policies and Conditional Access for Windows 365 for Agents (GA); Privileged Identity Management expansion (public preview, custom extensions GA); Conditional Access policy plans (public preview). Source: Entra Ignite post, 17 Nov 2026, and the December Entra roundup, 3 Dec 2026.
+- Microsoft Perception (1): Identity Risk Reduction Agent and Reduce exposure risk playbook (public preview). Source: December Entra and security roundups, 3 Dec 2026.
+- Microsoft Marketplace (1): private offer requests, one-step purchase, future-dated agreements and two new markets (available), 16-currency pricing (coming soon) and multi-vendor offers (early 2027). Source: Microsoft Partner blog, 19 Nov 2026.
+- Adjacent (4): Intune CIS audit for Windows devices (preview), from the December security roundup; Dataflow Gen2 updates, Fabric data agents and Fabric Data Engineering previews, from the Fabric November 2026 feature summary.
+
+How the run went
+- Deep research ran at high effort (ultra processor) through parallel-cli as an asynchronous task and completed in about 15 minutes. The prompt excluded the 87 source pages already cited in scripts/data.py and asked for status changes since 2 December, December GA of Ignite previews, Learn "What's new" pages and roadmap or Message center posts. It returned 3 official posts with Ignite links that had not been cited and confirmed no preview-to-GA change dated 3 to 7 December.
+- The monitor sweep (Parallel web search, advanced mode, after 2 Dec 2026) returned 20 pages, 2 of them official sources not cited before. A second status sweep (after 1 Dec 2026) found 4 more official posts dated 1 to 4 December.
+- Every new row was checked on its official page on 7 December 2026. Raw outputs are in research/parallel/2026-12-07/.
+- Schema: added "Adjacent (Fabric November 2026 feature summary)" and "Adjacent (December 2026 security roundup)" to the ignite_scope values in metadata/schema.json and the taxonomy.
+
+Checked and unchanged
+- No status changes for existing rows. The Foundry bring-your-own AKS Learn page (updated 3 Dec) says preview, in line with the existing row.
+- Windows 365 November recap, Azure AI Gateway GA, Azure Monitor agent observability and the SRE Agent Container Apps post were already covered.
+
+Known gaps
+- Security Copilot, Power Automate, Exchange Online, Visual Studio and .NET, and most industry solutions: still no official Ignite post found.
+
 ## 2 December 2026, 10:15 GMT: run 7, Parallel deep research and monitor sweep
 
 Added (15 announcements, total now 217: 14 from Ignite and 1 adjacent)
