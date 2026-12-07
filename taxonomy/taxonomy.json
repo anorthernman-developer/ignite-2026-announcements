@@ -267,6 +267,12 @@
               ]
             },
             {
+              "name": "Azure Arc",
+              "capability_areas": [
+                "Hybrid and multicloud management"
+              ]
+            },
+            {
               "name": "Azure Catalyst",
               "capability_areas": [
                 "Migration and modernisation"
@@ -312,6 +318,12 @@
                 "Connectors",
                 "Durable execution",
                 "Language runtimes"
+              ]
+            },
+            {
+              "name": "Azure IoT",
+              "capability_areas": [
+                "Industrial AI"
               ]
             },
             {
@@ -454,9 +466,12 @@
               "name": "Microsoft Fabric",
               "capability_areas": [
                 "App development",
+                "Data agents",
+                "Data engineering",
                 "Data warehouse",
                 "Database management",
-                "Databases"
+                "Databases",
+                "Dataflow Gen2"
               ]
             },
             {
@@ -720,6 +735,12 @@
               ]
             },
             {
+              "name": "Microsoft Marketplace",
+              "capability_areas": [
+                "Commercial marketplace"
+              ]
+            },
+            {
               "name": "Microsoft Purview",
               "capability_areas": [
                 "Retirement"
@@ -928,6 +949,14 @@
         {
           "name": "Adjacent (November Copilot feature roundup)",
           "definition": "Features from the monthly What's New in Microsoft Copilot roundup for November 2026, not announced on the Ignite stage."
+        },
+        {
+          "name": "Adjacent (Fabric November 2026 feature summary)",
+          "definition": "Features from the Fabric November 2026 feature summary, published 17 November 2026 alongside Ignite but not individually announced on the Ignite stage."
+        },
+        {
+          "name": "Adjacent (December 2026 security roundup)",
+          "definition": "Features from the December 2026 What's new in Microsoft Security roundup whose Ignite attribution is not stated."
         }
       ]
     },

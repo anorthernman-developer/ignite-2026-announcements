@@ -62,6 +62,7 @@ Azure compute, operations, migration, AI infrastructure, Azure Local, sovereign 
 - Azure AI Gateway: AI gateway
 - Azure AI infrastructure: AI infrastructure
 - Azure API Management: Agent governance, Regions
+- Azure Arc: Hybrid and multicloud management
 - Azure Catalyst: Migration and modernisation
 - Azure Chaos Studio: Resilience
 - Azure Compute Fleet: Orchestration
@@ -69,6 +70,7 @@ Azure compute, operations, migration, AI infrastructure, Azure Local, sovereign 
 - Azure Container Instances: Agent sandboxes
 - Azure Copilot: Agentic operations
 - Azure Functions: Agentic functions, Connectors, Durable execution, Language runtimes
+- Azure IoT: Industrial AI
 - Azure Kubernetes Fleet Manager: Multi-cluster
 - Azure Kubernetes Service: Developer tools, GPU, Networking, Node lifecycle, Sandboxing, Security
 - Azure Local: Confidential computing, Sovereign and hybrid
@@ -93,7 +95,7 @@ Microsoft Fabric, Power BI and Azure databases (HorizonDB, SQL, Cosmos DB, Docum
 - Azure HorizonDB: Databases
 - Azure Managed Redis: Databases
 - Azure SQL: Databases
-- Microsoft Fabric: App development, Data warehouse, Database management, Databases
+- Microsoft Fabric: App development, Data agents, Data engineering, Data warehouse, Database management, Databases, Dataflow Gen2
 - Power BI: Data apps
 
 ### Developer tools and GitHub
@@ -160,6 +162,7 @@ Licensing, pricing, billing, retirements and partner programme changes.
 - Microsoft 365 Copilot: Licensing
 - Microsoft 365 E7: Offers
 - Microsoft AI Cloud Partner Program: Partner programme
+- Microsoft Marketplace: Commercial marketplace
 - Microsoft Purview: Retirement
 
 ### Industry solutions
@@ -244,6 +247,8 @@ Whether the item was announced at Ignite or is adjacent news from the same perio
 | Adjacent (28 Oct 2026, pre-Ignite) | Published before Ignite but directly relevant. |
 | Ignite window (docs) | Documented in product docs during the Ignite window. |
 | Adjacent (November Copilot feature roundup) | Features from the monthly What's New in Microsoft Copilot roundup for November 2026, not announced on the Ignite stage. |
+| Adjacent (Fabric November 2026 feature summary) | Features from the Fabric November 2026 feature summary, published 17 November 2026 alongside Ignite but not individually announced on the Ignite stage. |
+| Adjacent (December 2026 security roundup) | Features from the December 2026 What's new in Microsoft Security roundup whose Ignite attribution is not stated. |
 
 ## Verification
 
