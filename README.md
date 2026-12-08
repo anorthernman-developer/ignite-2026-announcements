@@ -4,7 +4,7 @@ A public, sourced record of the product and service news from Microsoft Ignite 2
 
 Primary source: the [Ignite 2026 live news blog](https://news.microsoft.com/events/ignite/2026/live-news/), then the [Book of News](https://news.microsoft.com/events/ignite/2026/book-of-news/) and the official Microsoft blogs they link to. Every row cites an official page. Nothing is added without one.
 
-Last build: 7 December 2026, 10:00 GMT. Announcements captured: 231 (213 from Ignite itself, 18 adjacent licensing, partner, November Copilot, Fabric feature summary and December security roundup items, marked as such).
+Last build: 8 December 2026, 10:15 GMT. Announcements captured: 241 (223 from Ignite itself, 18 adjacent licensing, partner, November Copilot, Fabric feature summary and December security roundup items, marked as such).
 
 ## Start here
 

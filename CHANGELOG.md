@@ -2,6 +2,32 @@
 
 All dates and times are UK time (GMT).
 
+## 8 December 2026, 10:15 GMT: run 9, Parallel deep research and monitor sweep
+
+Added (10 announcements, total now 241, all from Ignite)
+- Microsoft Foundry (1): hosted agents on your own AKS cluster in public preview (status change). Source: Microsoft Foundry Blog, 7 Dec 2026.
+- Copilot Code (1): preview for Windows Insiders in the United States and Canada (status change). Source: Windows Insider Blog, 4 Dec 2026.
+- Work IQ (1): people and org context, Workforce Intelligence plugin for Cowork and Workforce Insights Agent (Frontier). Source: Microsoft Copilot Blog, 16 Nov 2026.
+- Azure Database for PostgreSQL (2): Ultra Disk, SSD v2 autogrow, Chaos Studio zone-down and private endpoint migration (GA), immutable and long-term backups (preview); PostgreSQL 19 and Citus CDC (preview), diskless SKUs and v7 SKUs (coming soon). Source: Microsoft Blog for PostgreSQL, 17 Nov 2026.
+- Azure Virtual Machines (1): Mv4 Medium Memory (GA), Mbv4 (public preview) and Mv4 with CXL (private preview). Source: SAP on Microsoft blog, 17 Nov 2026.
+- Microsoft and SAP (1): Sentinel for SAP SuccessFactors, ISOC SAP pricing, Azure Backup for SAP HANA scale-out (preview) and ABAP in VS Code. Source: SAP on Microsoft blog, 17 Nov 2026.
+- Azure governance (2): Machine Configuration hub and baseline remediation (public preview); Azure Resource Manager MCP server write, deployment and cost tools with experimental Skills. Source: Azure Governance and Management Blog, 13 and 16 Nov 2026.
+- Azure App Service (1): geo-redundancy, Markdown for Agents and plan start and stop (public preview), .NET 11 and Python 3.15 GA. Source: Apps on Azure Blog, 17 Nov 2026.
+
+Updated
+- Azure Workload Center for Oracle and SAP: status set to limited preview, with the 11 SAP preview regions and no product fee during the preview.
+
+How the run went
+- Deep research ran at high effort (ultra processor) through parallel-cli and completed in about 15 minutes. The prompt excluded the 94 source pages already cited in scripts/data.py, asked for status changes since 7 December and named the areas still marked as gaps. It found 7 official product-team Ignite posts not cited before and confirmed no status change after 7 December on an official page.
+- The monitor sweep (after 5 Dec 2026) returned 20 pages, 1 of them an official Ignite post not cited before. The status sweep (after 4 Dec 2026) found the two dated status changes.
+- Every new row was checked on its official page on 8 December 2026. Raw outputs are in research/parallel/2026-12-08/.
+
+Checked and unchanged
+- HorizonDB native Terraform GA (third-party claim only), the Teams October to December roundup, Viva Glint, Intune and financial services follow-ups: no separately dated Ignite announcement.
+
+Known gaps
+- Security Copilot, Power Automate, Exchange Online, Visual Studio and .NET, Teams and most industry solutions: still no official Ignite post found.
+
 ## 7 December 2026, 10:00 GMT: run 8, Parallel deep research and monitor sweep
 
 Added (14 announcements, total now 231: 10 from Ignite and 4 adjacent)
