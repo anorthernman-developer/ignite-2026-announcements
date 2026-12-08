@@ -43,7 +43,7 @@ Enterprise context layer: Microsoft IQ, Work IQ, Fabric IQ, Foundry IQ, Web IQ.
 - Foundry IQ: Knowledge retrieval
 - Microsoft IQ: Enterprise context
 - Web IQ: Web grounding
-- Work IQ: Context and actions
+- Work IQ: Context and actions, People and org context
 
 ### AI models and Microsoft Foundry
 
@@ -62,6 +62,7 @@ Azure compute, operations, migration, AI infrastructure, Azure Local, sovereign 
 - Azure AI Gateway: AI gateway
 - Azure AI infrastructure: AI infrastructure
 - Azure API Management: Agent governance, Regions
+- Azure App Service: App hosting
 - Azure Arc: Hybrid and multicloud management
 - Azure Catalyst: Migration and modernisation
 - Azure Chaos Studio: Resilience
@@ -75,10 +76,11 @@ Azure compute, operations, migration, AI infrastructure, Azure Local, sovereign 
 - Azure Kubernetes Service: Developer tools, GPU, Networking, Node lifecycle, Sandboxing, Security
 - Azure Local: Confidential computing, Sovereign and hybrid
 - Azure Logic Apps: Automation
+- Azure Machine Configuration: Governance
 - Azure Monitor: AI-assisted operations, Agent observability, Cost efficiency, Monitoring coverage, Observability
 - Azure Resource Manager: Agentic operations
 - Azure SRE Agent: Agentic operations
-- Azure Virtual Machines: Compute, Cost optimisation, Deployment, Resilience, Security
+- Azure Virtual Machines: Compute, Cost optimisation, Deployment, Resilience, SAP and memory-intensive workloads, Security
 - Azure Workload Center: SAP and Oracle
 - Azure confidential computing: Confidential computing
 - Azure resiliency: Resilience
@@ -90,7 +92,7 @@ Azure compute, operations, migration, AI infrastructure, Azure Local, sovereign 
 Microsoft Fabric, Power BI and Azure databases (HorizonDB, SQL, Cosmos DB, DocumentDB, PostgreSQL, Redis).
 
 - Azure Cosmos DB: Databases
-- Azure Database for PostgreSQL: Databases
+- Azure Database for PostgreSQL: Databases, Engine and compute, Storage and resilience
 - Azure DocumentDB: Databases, Scale and security, Search
 - Azure HorizonDB: Databases
 - Azure Managed Redis: Databases
@@ -150,6 +152,7 @@ Dynamics 365, Power Apps, Power Platform and contact centre.
 
 Strategic partnerships announced at Ignite (for example Salesforce).
 
+- Microsoft and SAP: Security and integration
 - Salesforce: Partnership
 
 ### Licensing, pricing and partner programme

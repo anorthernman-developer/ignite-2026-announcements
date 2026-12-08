@@ -186,7 +186,8 @@
             {
               "name": "Work IQ",
               "capability_areas": [
-                "Context and actions"
+                "Context and actions",
+                "People and org context"
               ]
             }
           ]
@@ -264,6 +265,12 @@
               "capability_areas": [
                 "Agent governance",
                 "Regions"
+              ]
+            },
+            {
+              "name": "Azure App Service",
+              "capability_areas": [
+                "App hosting"
               ]
             },
             {
@@ -357,6 +364,12 @@
               ]
             },
             {
+              "name": "Azure Machine Configuration",
+              "capability_areas": [
+                "Governance"
+              ]
+            },
+            {
               "name": "Azure Monitor",
               "capability_areas": [
                 "AI-assisted operations",
@@ -385,6 +398,7 @@
                 "Cost optimisation",
                 "Deployment",
                 "Resilience",
+                "SAP and memory-intensive workloads",
                 "Security"
               ]
             },
@@ -433,7 +447,9 @@
             {
               "name": "Azure Database for PostgreSQL",
               "capability_areas": [
-                "Databases"
+                "Databases",
+                "Engine and compute",
+                "Storage and resilience"
               ]
             },
             {
@@ -686,6 +702,12 @@
           "name": "Partnerships and ecosystem",
           "definition": "Strategic partnerships announced at Ignite (for example Salesforce).",
           "products": [
+            {
+              "name": "Microsoft and SAP",
+              "capability_areas": [
+                "Security and integration"
+              ]
+            },
             {
               "name": "Salesforce",
               "capability_areas": [
