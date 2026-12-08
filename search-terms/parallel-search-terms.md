@@ -27,7 +27,7 @@ Build a complete, de-duplicated catalogue of product and service announcements m
 Exclude items already listed in https://github.com/anorthernman-developer/ignite-2026-announcements/blob/main/LLM.TXT and report only announcements or status changes not in that file.
 ```
 
-Runs 5 to 7 worked better when the last line was replaced with an explicit list of the source URLs already cited in scripts/data.py, plus a request for status changes since the previous run and for post-event "What's new" roundups; run 7 also asked for monthly product roundups and GCC or GCC High rollouts. See research/parallel/2026-12-07/prompt.txt for the version used on 7 December 2026, which also asks for December GA of Ignite previews, Learn "What's new" pages and roadmap or Message center posts.
+Runs 5 to 7 worked better when the last line was replaced with an explicit list of the source URLs already cited in scripts/data.py, plus a request for status changes since the previous run and for post-event "What's new" roundups; run 7 also asked for monthly product roundups and GCC or GCC High rollouts. See research/parallel/2026-12-08/prompt.txt for the version used on 8 December 2026, which also asks for December GA of Ignite previews, Learn "What's new" pages, roadmap or Message center posts, and Ignite follow-up posts for the areas still marked as gaps.
 
 Run it as an asynchronous task so high effort does not time out: `parallel-cli research run -f prompt.txt --processor pro --text --no-wait --json`, then `parallel-cli research poll <run_id> --timeout 1200 -o deep-research-pro`.
 
@@ -203,6 +203,18 @@ Use these as Parallel web_search queries (3 to 6 words each) or as Monitor keywo
 - MCP firewall Global Secure Access
 - Conditional Access policy plans
 
+### Added 8 December 2026 (run 9)
+- Azure Database for PostgreSQL Ignite 2026 (adforpostgresql blog; product-team post with GA and preview labels)
+- Azure Mv4 Mbv4 CXL Ignite 2026 (sapapplications blog)
+- Microsoft and SAP at Ignite 2026 (SAP on Azure roundup: Sentinel for SAP, ISOC pricing, Azure Backup, ABAP)
+- Azure Workload Center for SAP limited preview
+- Machine Configuration Ignite 2026 baseline remediation (azuregovernanceandmanagementblog)
+- Azure Resource Manager MCP server Ignite 2026
+- App Service Ignite 2026 updates geo-redundancy (appsonazureblog)
+- People and org context Work IQ (microsoft-copilot-blog)
+- Hosted agents on your own AKS public preview (Foundry devblog)
+- Copilot Code preview Windows Insiders
+
 ## 4. Objectives (for Parallel objective fields)
 
 - Find official Microsoft announcements from Ignite 2026 for <product>, with release status, availability date and source URL.
@@ -255,4 +267,9 @@ Use these as Parallel web_search queries (3 to 6 words each) or as Monitor keywo
 - A second Parallel web search aimed at December status changes (`--after-date` set to the day before the previous run, keyword queries such as "now generally available December 2026 Microsoft" and "What's new Microsoft Intune December 2026") worked better than the monitor query: it returned dated pages (1 to 4 December) and gave 4 of the 7 new sources. The monitor query still returns mostly undated Ignite-week pages. Run both each time.
 - Monthly roundups published in early December (Entra, Security "In the Loop", Windows 365) are the best place to confirm status. Where a roundup item matches an Ignite post already cited (for example the Entra Ignite post), cite the Ignite post as source and the roundup as secondary_source; use an Adjacent scope only when the roundup gives no Ignite link.
 - Results can carry WAF token query strings (`?afd_azwaf_tok=...`) on techcommunity URLs. Strip them before saving or comparing URLs.
+
+8 December 2026 (run 9)
+- Deep research at ultra through parallel-cli (blocking run with `--timeout 3000`) completed in about 15 minutes. The exclusion list was built from every source_url and secondary_source in scripts/data.py (94 pages). Adding a line naming the gap areas led it to product-group blogs not covered before (Azure governance, PostgreSQL, SAP on Azure, App Service), which gave 7 of the 10 rows. Asking for "product-team blogs on product-group boards" (azuregovernanceandmanagementblog, adforpostgresql, sapapplications, appsonazureblog) is worth keeping.
+- The status sweep again beat the monitor query for dated items: with `--after-date 2026-12-04` it returned the Foundry bring-your-own AKS public preview (7 Dec) and the Copilot Code Windows Insider preview (4 Dec). The monitor query still returns mostly undated Ignite-week pages.
+- Status-change posts (preview arrives, GA arrives) for items announced as "coming soon" at Ignite are now the main source of new rows. Keep a watch list of rows with "coming soon", "early December" or "GA December 2026" in availability and search for each by name.
 
