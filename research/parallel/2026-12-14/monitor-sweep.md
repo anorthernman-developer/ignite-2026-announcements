@@ -1,0 +1,55 @@
+# Monitor and status sweeps, 14 December 2026
+
+Monitor sweep: `parallel-cli search`, mode advanced, `--after-date 2026-12-08`, 20 results, using the monitor query from search-terms section 1 as the objective plus 5 keyword queries: Ignite 2026 now generally available; What's new Ignite 2026 techcommunity; Ignite 2026 preview December 2026; Microsoft December 2026 what's new; Ignite 2026 follow-up announcement.
+
+Status sweep: `parallel-cli search`, mode advanced, `--after-date 2026-12-08`, 20 results, objective on December 2026 status changes to Ignite 2026 announcements plus 5 keyword queries: now generally available December 2026 Microsoft; Copilot Code generally available; announced at Ignite now available; public preview December 2026 Azure; Microsoft 365 Copilot December 2026 update.
+
+## Monitor sweep
+
+| # | Published | Title | URL | Already cited in data? |
+| --- | --- | --- | --- | --- |
+| 1 | n/a | Microsoft Ignite 2026 - Book of News | https://news.microsoft.com/events/ignite/2026/book-of-news | Yes |
+| 2 | n/a | Seven new world-class models at scalable price-performance - Microsoft AI | https://microsoft.ai/news/microsoft-ignite-2026 | Yes |
+| 3 | n/a | Azure Cobalt 200 VMs: Faster compute for modern agentic workloads - Microsoft Azure Blog | https://azure.microsoft.com/en-us/blog/azure-cobalt-200-vms-now-available-proven-on-real-workloads-and-built-for-the-agentic-era | Yes |
+| 4 | n/a | Announcing Public Preview of VM adaptive placement - Microsoft Community Hub | https://techcommunity.microsoft.com/blog/azurecompute/announcing-public-preview-of-vm-adaptive-placement/4572196 | Yes |
+| 5 | 2026-12-08 | Secure and govern Microsoft Copilot and Cowork: Ignite 2026 updates - Microsoft Community Hub | https://techcommunity.microsoft.com/blog/microsoft-copilot-blog/secure-and-govern-microsoft-copilot-and-cowork-ignite-2026-updates/4580096 | No: new source (8 Dec 2026, Ignite follow-up), gave compliant web search, Agent 365 tool governance and Purview Copilot memory rows |
+| 6 | 2026-12-08 | Secure and govern Microsoft Copilot and Cowork: Ignite 2026 updates - Microsoft Community Hub | https://techcommunity.microsoft.com/t5/microsoft-copilot-blog/secure-and-govern-microsoft-copilot-and-cowork-ignite-2026/ba-p/4580096 | No: new source (8 Dec 2026, Ignite follow-up), gave compliant web search, Agent 365 tool governance and Purview Copilot memory rows |
+| 7 | n/a | Microsoft Ignite 2026: What's new in Azure, the platform purpose-built for AI - Microsoft Azure Blog | https://azure.microsoft.com/en-us/blog/microsoft-ignite-2026-whats-new-in-azure-the-platform-purpose-built-for-ai | Yes |
+| 8 | n/a | Microsoft Ignite 2026: Empowering human ambition, intelligence and trust - Source | https://news.microsoft.com/source/2026/11/17/microsoft-ignite-2026-empowering-human-ambition-intelligence-and-trust | Yes |
+| 9 | n/a | Microsoft Ignite 2026 - Live News | https://news.microsoft.com/events/ignite/2026/live-news | Yes |
+| 10 | n/a | GitHub Copilot in JetBrains, Ignite releases - GitHub Changelog | https://github.blog/changelog/2026-11-17-github-copilot-in-jetbrains-ignite-releases | Yes |
+| 11 | n/a | 11172026_Nadella_TRANSCRIPT_Ignite  | https://news.microsoft.com/events/wp-content/uploads/2026/11/Nadella_TRANSCRIPT_Ignite-Keynote_Nov-2026.pdf | No: index, feed or transcript page |
+| 12 | n/a | Microsoft Ignite 2026: MAI keynote transcript - Microsoft AI | https://microsoft.ai/news/microsoft-ignite-2026-mai-keynote | No: index, feed or transcript page |
+| 13 | 2026-12-09 | Agent memory, MCP apps, and more - What's new in Copilot Studio - Microsoft Copilot Blog | https://www.microsoft.com/en-us/copilot/blog/copilot-studio/new-and-improved-mcp-apps-msagent-cli-and-other-powerful-agent-capabilities-in-microsoft-copilot-studio | No: new source (9 Dec 2026), gave the Copilot Studio status-change row |
+| 14 | 2026-12-10 | Microsoft Copilot Connectors Update: November 2026 - Microsoft Community Hub | https://techcommunity.microsoft.com/blog/microsoft-copilot-blog/microsoft-copilot-connectors-update-november-2026/4580344 | No: new source (10 Dec 2026), gave the adjacent Copilot connectors row |
+| 15 | n/a | Deploy AI on your terms with capabilities announced at Ignite | https://azure.microsoft.com/en-us/blog/from-sovereign-datacenters-to-the-factory-floor-azure-on-your-terms-at-microsoft-ignite-2026 | Yes |
+| 16 | n/a | Microsoft Ignite 2026 - Explore More | https://news.microsoft.com/events/ignite/2026 | Yes |
+| 17 | n/a | Azure Elastic SAN Next Generation public preview: Mission-critical performance & cloud-native scale - Microsoft Community Hub | https://techcommunity.microsoft.com/blog/azurestorageblog/azure-elastic-san-next-generation-public-preview-mission-critical-performance--c/4573949 | No: new source (17 Nov 2026, msignite tag), gave the Elastic SAN Next Generation row |
+| 18 | n/a | GitHub Copilot app, Microsoft Ignite releases - GitHub Changelog | https://github.blog/changelog/2026-11-17-github-copilot-app-microsoft-ignite-releases | Yes |
+| 19 | n/a | Microsoft Ignite 2026: Empowering Human Ambition, Intelligence, and Trust - Source EMEA | https://news.microsoft.com/source/emea/2026/11/microsoft-ignite-2026-empowering-human-ambition-intelligence-and-trust | Yes (cited in another form) |
+| 20 | 2026-12-09 | Web IQ Commerce: Great AI shopping. Yours to build. - Web IQ Blog | https://blogs.bing.com/webiq/2026/12/web-iq-commerce-ground-your-ai-shopping-agents-in-richer-structured-product-data/ | No: Web IQ Commerce APIs (9 Dec), not tied to Ignite; not added |
+
+## Status sweep
+
+| # | Published | Title | URL | Already cited in data? |
+| --- | --- | --- | --- | --- |
+| 1 | 2026-12-08 | Secure and govern Microsoft Copilot and Cowork: Ignite 2026 updates - Microsoft Community Hub | https://techcommunity.microsoft.com/blog/microsoft-copilot-blog/secure-and-govern-microsoft-copilot-and-cowork-ignite-2026-updates/4580096 | No: new source (8 Dec 2026, Ignite follow-up), gave compliant web search, Agent 365 tool governance and Purview Copilot memory rows |
+| 2 | 2026-12-10 | Microsoft Copilot Connectors Update: November 2026 - Microsoft Community Hub | https://techcommunity.microsoft.com/blog/microsoft-copilot-blog/microsoft-copilot-connectors-update-november-2026/4580344 | No: new source (10 Dec 2026), gave the adjacent Copilot connectors row |
+| 3 | 2026-12-09 | Agent memory, MCP apps, and more - What's new in Copilot Studio - Microsoft Copilot Blog | https://www.microsoft.com/en-us/copilot/blog/copilot-studio/new-and-improved-mcp-apps-msagent-cli-and-other-powerful-agent-capabilities-in-microsoft-copilot-studio | No: new source (9 Dec 2026), gave the Copilot Studio status-change row |
+| 4 | 2026-12-10 | MC1587361 - Microsoft Copilot Code is now rolling out - Microsoft 365 Message Center Archive | https://mc.merill.net/message/MC1587361 | No: third-party Message center mirror; Copilot Code GA lead not added (no public official page) |
+| 5 | 2026-12-10 | Image generation in GitHub Copilot is generally available - GitHub Changelog | https://blog.github.com/changelog/2026-12-10-image-generation-in-copilot-ga/ | No: GitHub changelog item dated December 2026 with no stated Ignite link; not added |
+| 6 | 2026-12-10 | Programmatic tool calling in GitHub Copilot - GitHub Changelog | https://blog.github.com/changelog/2026-12-10-programmatic-tool-calling-in-github-copilot/ | No: GitHub changelog item dated December 2026 with no stated Ignite link; not added |
+| 7 | 2026-12-12 | Decision models in GitHub Copilot - GitHub Changelog | https://blog.github.com/changelog/2026-12-12-decision-models-in-github-copilot-cli-and-sdk/ | No: GitHub changelog item dated December 2026 with no stated Ignite link; not added |
+| 8 | 2026-12-10 | GitHub Desktop 4.0: Copilot-assisted and per-account commits - GitHub Changelog | https://blog.github.com/changelog/2026-12-10-github-desktop-4-0-account-aware-authorship-and-copilot-assisted-commits-ga-ga/ | No: GitHub changelog item dated December 2026 with no stated Ignite link; not added |
+| 9 | n/a | Copilot Code overview  (Frontier) - Microsoft Learn | https://learn.microsoft.com/en-us/copilot/code/overview | No: Learn page still says Frontier preview |
+| 10 | 2026-12-11 | GPT-6.3 Astra in GitHub Copilot - GitHub Changelog | https://blog.github.com/changelog/2026-12-11-gpt-6-3-astra-in-github-copilot/ | No: GitHub changelog item dated December 2026 with no stated Ignite link; not added |
+| 11 | n/a | Announcing Public Preview of VM adaptive placement - Microsoft Community Hub | https://techcommunity.microsoft.com/blog/azurecompute/announcing-public-preview-of-vm-adaptive-placement/4572196 | Yes |
+| 12 | 2026-12-08 | Fabric Just Became an App Platform: Getting Started with Fabric Apps and Rayfin - Microsoft Fabric Community | https://community.fabric.microsoft.com/blog/fbc_comm_blog/fabric-just-became-an-app-platform-getting-started-with-fabric-apps-and-rayfin/5460675 | No: community blog, not an official source |
+| 13 | 2026-12-08 | Microsoft Sentinel connector builder agent in VS Code is now generally available - Microsoft Community Hub | https://techcommunity.microsoft.com/blog/microsoft-security-blog/microsoft-sentinel-connector-builder-agent-in-vs-code-is-now-generally-available/4578134 | No: new source (8 Dec 2026), gave the Sentinel connector builder GA status-change row |
+| 14 | 2026-12-09 | Work with Word, Excel and PowerPoint files in the GitHub Copilot app - GitHub Changelog | https://blog.github.com/changelog/2026-12-09-create-and-edit-word-excel-and-powerpoint-files-in-the-github-copilot-app | No: GitHub changelog item dated December 2026 with no stated Ignite link; not added |
+| 15 | 2026-12-08 | Microsoft Ignite 2026 Recap for IT Leaders: What's GA, What's Preview, What to Do Next | https://www.cloudservus.com/blog/what-changed-at-microsoft-ignite-2026-for-it-leaders | No: third-party page, not used as a source |
+| 16 | n/a | Microsoft Ignite 2026: AI Models, Agents and Azure Hardware — Data Phoenix | https://dataphoenix.info/articles/microsoft-ignite-2026-new-ai-models-agents-developer-tools-and-azure-hardware | No: third-party page, not used as a source |
+| 17 | n/a | Microsoft Ignite 2026: short news for Microsoft 365 admins - Tenant Recipes | https://tenantrecipes.com/ignite/ | No: third-party page, not used as a source |
+| 18 | 2026-12-08 | Microsoft Ignite 2026: Windows AI Agents, Security & Governance | https://www.it-connect.tech/microsoft-ignite-2026-ai-agents-are-coming-to-windows-pcs | No: third-party page, not used as a source |
+| 19 | n/a | Microsoft Ignite 2026 Copilot: What Is Live and What Is Not | https://promptwises.com/news/microsoft-ignite-2026-copilot | No: third-party page, not used as a source |
+| 20 | n/a | Microsoft Ignite 2026 New End User Features Recap: Microsoft 365 Copilot Changes Impacting Your Users | https://empowering.cloud/microsoft-ignite-2026-new-end-user-features-recap-microsoft-365-copilot-changes-impacting-your-users | No: third-party page, not used as a source |

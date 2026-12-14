@@ -2,6 +2,32 @@
 
 All dates and times are UK time (GMT).
 
+## 14 December 2026, 09:35 GMT: run 10, Parallel deep research and monitor sweep
+
+Added (10 announcements, total now 251: 9 from Ignite and 1 adjacent)
+- Microsoft 365 Copilot (2): compliant web search, GA Q1 2027 for commercial and Q2 2027 for GCC and GCC High; Copilot for government, with Edit with Copilot shipped to GCC, GCC High and DoD, updated models and Auto, and Cowork coming soon to GCC High. Sources: Microsoft Copilot Blog, 8 Dec 2026, and Public Sector Blog, 19 Nov 2026.
+- Microsoft Agent 365 (1): tool governance for Copilot and Cowork, now GA (status change). Source: Microsoft Copilot Blog, 8 Dec 2026.
+- Microsoft Purview (1): retention and deletion for Copilot memory (GA), built-in sensitive information type accuracy (January 2027), DLP policy tips with URLs (public preview January 2027) and excluding external-sender email from grounding (public preview). Source: Microsoft Copilot Blog, 8 Dec 2026.
+- Microsoft Copilot Studio (1): memory GA, agent accounts in Frontier preview, MCP apps, msagent CLI and the Power Platform Admin plugin in Cowork in preview (status change). Source: Microsoft Copilot Blog, 9 Dec 2026.
+- Microsoft Sentinel (1): connector builder agent in VS Code GA (status change). Source: Microsoft Security Community Blog, 8 Dec 2026.
+- Azure Elastic SAN (1): Elastic SAN Next Generation in public preview. Source: Azure Storage Blog, 17 Nov 2026.
+- Power BI (1): semantic views on Apache Ossie and Power BI Desktop for Apps (public preview). Source: Power BI Updates Blog, 17 Nov 2026.
+- GitHub Copilot (1): Copilot Fusion on github.com, Visual Studio and GitHub Mobile beta, with new models. Source: GitHub changelog, 17 Nov 2026.
+- Adjacent (1): Copilot connector write actions GA, connectors in Work IQ and the ServiceNow connector. Source: Copilot Connectors Update November 2026, 10 Dec 2026.
+
+How the run went
+- Deep research ran at high effort (ultra processor) through parallel-cli as an asynchronous task and completed in about 13 minutes. The prompt excluded the 104 source pages already cited in scripts/data.py (the CLI cut the prompt at 15,000 characters, dropping the last one or two URLs), asked for status changes since 8 December and named Copilot Code GA as an example. It found 6 official follow-up posts not cited before and no officially confirmed preview-to-GA change dated after 8 December.
+- The monitor sweep (after 8 Dec 2026) returned 20 pages, 4 of them official posts not cited before. The status sweep (after 8 Dec 2026) found the Sentinel connector builder GA and the Copilot Code GA Message center lead.
+- Every new row was checked on its official page on 14 December 2026. Raw outputs are in research/parallel/2026-12-14/.
+- Schema: added "Adjacent (November 2026 Copilot Connectors update)" to the ignite_scope values in metadata/schema.json and the taxonomy.
+
+Checked and not added
+- Copilot Code GA: Message center MC1587361 (10 Dec) describes a phased rollout from mid-December 2026 (Standard Release) and mid-January 2027 (Deferred Release), but the only public copy is a third-party archive. Roadmap 571887 still shows GA December 2026 and In development, and the Learn overview still says Frontier. To be added once a public official page confirms it.
+- Dynamics 365 ERP deep dive (overlaps an existing row), Web IQ Commerce, December GitHub changelog items, Azure Monitor ingestion ID GA, Fabric data agent topics and Visual Studio 18.13: no stated Ignite link or already covered.
+
+Known gaps
+- Security Copilot, Power Automate, Exchange Online, Visual Studio and .NET, Teams and most industry solutions: still no official Ignite post found.
+
 ## 8 December 2026, 10:15 GMT: run 9, Parallel deep research and monitor sweep
 
 Added (10 announcements, total now 241, all from Ignite)

@@ -27,7 +27,7 @@ Build a complete, de-duplicated catalogue of product and service announcements m
 Exclude items already listed in https://github.com/anorthernman-developer/ignite-2026-announcements/blob/main/LLM.TXT and report only announcements or status changes not in that file.
 ```
 
-Runs 5 to 7 worked better when the last line was replaced with an explicit list of the source URLs already cited in scripts/data.py, plus a request for status changes since the previous run and for post-event "What's new" roundups; run 7 also asked for monthly product roundups and GCC or GCC High rollouts. See research/parallel/2026-12-08/prompt.txt for the version used on 8 December 2026, which also asks for December GA of Ignite previews, Learn "What's new" pages, roadmap or Message center posts, and Ignite follow-up posts for the areas still marked as gaps.
+Runs 5 to 7 worked better when the last line was replaced with an explicit list of the source URLs already cited in scripts/data.py, plus a request for status changes since the previous run and for post-event "What's new" roundups; run 7 also asked for monthly product roundups and GCC or GCC High rollouts. See research/parallel/2026-12-14/prompt.txt for the version used on 14 December 2026 (and research/parallel/2026-12-08/prompt.txt for 8 December), which also asks for December GA of Ignite previews, Learn "What's new" pages, roadmap or Message center posts, and Ignite follow-up posts for the areas still marked as gaps.
 
 Run it as an asynchronous task so high effort does not time out: `parallel-cli research run -f prompt.txt --processor pro --text --no-wait --json`, then `parallel-cli research poll <run_id> --timeout 1200 -o deep-research-pro`.
 
@@ -215,6 +215,18 @@ Use these as Parallel web_search queries (3 to 6 words each) or as Monitor keywo
 - Hosted agents on your own AKS public preview (Foundry devblog)
 - Copilot Code preview Windows Insiders
 
+### Added 14 December 2026 (run 10)
+- Secure and govern Microsoft Copilot and Cowork Ignite 2026 updates (microsoft-copilot-blog, 8 Dec; follow-up with GA and 2027 dates)
+- Copilot compliant web search
+- What's new in Copilot Studio December 2026 (monthly update on the Copilot Studio blog)
+- Microsoft Copilot Connectors Update November 2026 (monthly series, published early the following month)
+- Mission Forward Copilot for Government (publicsectorblog; GCC, GCC High and DoD availability)
+- Sentinel connector builder agent generally available
+- Azure Elastic SAN Next Generation (azurestorageblog, msignite tag)
+- Power BI at Ignite semantic views (Power BI Updates Blog)
+- GitHub Copilot Fusion updates
+- MC1587361 Copilot Code (Message center; check for a public official page)
+
 ## 4. Objectives (for Parallel objective fields)
 
 - Find official Microsoft announcements from Ignite 2026 for <product>, with release status, availability date and source URL.
@@ -273,3 +285,8 @@ Use these as Parallel web_search queries (3 to 6 words each) or as Monitor keywo
 - The status sweep again beat the monitor query for dated items: with `--after-date 2026-12-04` it returned the Foundry bring-your-own AKS public preview (7 Dec) and the Copilot Code Windows Insider preview (4 Dec). The monitor query still returns mostly undated Ignite-week pages.
 - Status-change posts (preview arrives, GA arrives) for items announced as "coming soon" at Ignite are now the main source of new rows. Keep a watch list of rows with "coming soon", "early December" or "GA December 2026" in availability and search for each by name.
 
+14 December 2026 (run 10)
+- Deep research at ultra through parallel-cli (`--no-wait --json`, then `research poll <run_id> --timeout 3000 -o deep-research-ultra`) completed in about 13 minutes. Note that `research poll` has no `--text` flag; the text schema is set at creation. With 104 cited pages the prompt reached 15,103 characters and the CLI truncates at 15,000, cutting the last URLs. Next run, shorten the URL list (for example drop the techcommunity URL slugs and keep only the board and numeric post id, or drop pages with no remaining leads) or move the instructions after the list so truncation only removes URLs.
+- Naming a specific December GA (Copilot Code) in the prompt made the run look for it, but it correctly rated the only public evidence, a third-party Message center mirror, as unverified. For Message center items, check the Microsoft 365 roadmap through the Microsoft Release Communications connector (get_m365_roadmap_by_id) and the Learn page, and treat the mirror as a lead only.
+- With `--after-date 2026-12-08` both sweeps returned dated December pages for the first time in several runs: the monitor query gave 4 official posts not cited before and the status sweep gave the Sentinel GA. Monthly product updates published in the second week of December (Copilot Studio, Copilot connectors) carry status changes for Ignite items; search for "What's new in Copilot Studio" and "Copilot Connectors Update" each month.
+- Ignite session follow-up posts on industry boards (publicsectorblog) gave the government cloud row; search "<industry> blog Ignite 2026 session" for the remaining industry gaps.

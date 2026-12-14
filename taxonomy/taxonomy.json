@@ -44,6 +44,12 @@
               ]
             },
             {
+              "name": "Copilot connectors",
+              "capability_areas": [
+                "Extensibility"
+              ]
+            },
+            {
               "name": "Copilot for Sales",
               "capability_areas": [
                 "Role skills"
@@ -77,7 +83,9 @@
               "name": "Microsoft 365 Copilot",
               "capability_areas": [
                 "Adoption",
-                "Analytics"
+                "Analytics",
+                "Government cloud",
+                "Web grounding"
               ]
             },
             {
@@ -319,6 +327,12 @@
               ]
             },
             {
+              "name": "Azure Elastic SAN",
+              "capability_areas": [
+                "Block storage"
+              ]
+            },
+            {
               "name": "Azure Functions",
               "capability_areas": [
                 "Agentic functions",
@@ -493,7 +507,8 @@
             {
               "name": "Power BI",
               "capability_areas": [
-                "Data apps"
+                "Data apps",
+                "Semantic layer"
               ]
             }
           ]
@@ -597,6 +612,7 @@
             {
               "name": "Microsoft Sentinel",
               "capability_areas": [
+                "Data connectors",
                 "SIEM connectors",
                 "SIEM operations"
               ]
@@ -979,6 +995,10 @@
         {
           "name": "Adjacent (December 2026 security roundup)",
           "definition": "Features from the December 2026 What's new in Microsoft Security roundup whose Ignite attribution is not stated."
+        },
+        {
+          "name": "Adjacent (November 2026 Copilot Connectors update)",
+          "definition": "Features from the Microsoft Copilot Connectors Update for November 2026 (published 10 December 2026) whose Ignite attribution is not stated."
         }
       ]
     },

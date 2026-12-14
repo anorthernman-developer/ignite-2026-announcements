@@ -15,12 +15,13 @@ Microsoft 365 Copilot, the Copilot app, Office in Copilot, Cowork, Code, Autopil
 - Copilot Cowork: Agentic work, Government cloud, Plugins
 - Copilot Managed Runtime: Agent building, App hosting
 - Copilot Pages: Content creation
+- Copilot connectors: Extensibility
 - Copilot for Sales: Role skills
 - Copilot in OneDrive: Content
 - Copilot in OneNote: Content creation
 - Copilot in PowerPoint: Content creation
 - Copilot plugins: Extensibility
-- Microsoft 365 Copilot: Adoption, Analytics
+- Microsoft 365 Copilot: Adoption, Analytics, Government cloud, Web grounding
 - Microsoft Copilot app: Collaboration, Copilot experience, Office apps, Proactive assistance
 - Microsoft Teams: Agent experiences, Agent identity, Calling and meetings, Meeting security
 - SharePoint: Agent governance, Content governance, Security and compliance, Storage and lifecycle, Work IQ
@@ -70,6 +71,7 @@ Azure compute, operations, migration, AI infrastructure, Azure Local, sovereign 
 - Azure Container Apps: Agent sandboxes, App hosting, Migration, Operations
 - Azure Container Instances: Agent sandboxes
 - Azure Copilot: Agentic operations
+- Azure Elastic SAN: Block storage
 - Azure Functions: Agentic functions, Connectors, Durable execution, Language runtimes
 - Azure IoT: Industrial AI
 - Azure Kubernetes Fleet Manager: Multi-cluster
@@ -98,7 +100,7 @@ Microsoft Fabric, Power BI and Azure databases (HorizonDB, SQL, Cosmos DB, Docum
 - Azure Managed Redis: Databases
 - Azure SQL: Databases
 - Microsoft Fabric: App development, Data agents, Data engineering, Data warehouse, Database management, Databases, Dataflow Gen2
-- Power BI: Data apps
+- Power BI: Data apps, Semantic layer
 
 ### Developer tools and GitHub
 
@@ -120,7 +122,7 @@ Microsoft Perception, Defender, Sentinel, Entra, Purview, Microsoft 365 Backup, 
 - Microsoft Entra: Access control, Agent identity, Authentication, Platform, Resilience
 - Microsoft Perception: Agentic security, Exposure and red team, Security operations
 - Microsoft Purview: Classification, Data security for AI, Information barriers, Labelling, Network DLP
-- Microsoft Sentinel: SIEM connectors, SIEM operations
+- Microsoft Sentinel: Data connectors, SIEM connectors, SIEM operations
 - Responsible AI: AI governance
 
 ### Windows, Windows 365 and endpoint management
@@ -252,6 +254,7 @@ Whether the item was announced at Ignite or is adjacent news from the same perio
 | Adjacent (November Copilot feature roundup) | Features from the monthly What's New in Microsoft Copilot roundup for November 2026, not announced on the Ignite stage. |
 | Adjacent (Fabric November 2026 feature summary) | Features from the Fabric November 2026 feature summary, published 17 November 2026 alongside Ignite but not individually announced on the Ignite stage. |
 | Adjacent (December 2026 security roundup) | Features from the December 2026 What's new in Microsoft Security roundup whose Ignite attribution is not stated. |
+| Adjacent (November 2026 Copilot Connectors update) | Features from the Microsoft Copilot Connectors Update for November 2026 (published 10 December 2026) whose Ignite attribution is not stated. |
 
 ## Verification
 
