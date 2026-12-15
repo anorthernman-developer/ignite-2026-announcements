@@ -288,8 +288,15 @@
               ]
             },
             {
+              "name": "Azure Blob Storage",
+              "capability_areas": [
+                "Object storage"
+              ]
+            },
+            {
               "name": "Azure Catalyst",
               "capability_areas": [
+                "Migration",
                 "Migration and modernisation"
               ]
             },
@@ -327,9 +334,27 @@
               ]
             },
             {
+              "name": "Azure Data Lake Storage",
+              "capability_areas": [
+                "Analytics storage"
+              ]
+            },
+            {
+              "name": "Azure Disk Storage",
+              "capability_areas": [
+                "Block storage resilience"
+              ]
+            },
+            {
               "name": "Azure Elastic SAN",
               "capability_areas": [
                 "Block storage"
+              ]
+            },
+            {
+              "name": "Azure Files",
+              "capability_areas": [
+                "File storage"
               ]
             },
             {
@@ -384,6 +409,12 @@
               ]
             },
             {
+              "name": "Azure Managed Lustre",
+              "capability_areas": [
+                "HPC and AI file system"
+              ]
+            },
+            {
               "name": "Azure Monitor",
               "capability_areas": [
                 "AI-assisted operations",
@@ -391,6 +422,12 @@
                 "Cost efficiency",
                 "Monitoring coverage",
                 "Observability"
+              ]
+            },
+            {
+              "name": "Azure NetApp Files",
+              "capability_areas": [
+                "File storage"
               ]
             },
             {
@@ -403,6 +440,18 @@
               "name": "Azure SRE Agent",
               "capability_areas": [
                 "Agentic operations"
+              ]
+            },
+            {
+              "name": "Azure Storage",
+              "capability_areas": [
+                "AI inference and agent state"
+              ]
+            },
+            {
+              "name": "Azure Storage Discovery and Storage Actions",
+              "capability_areas": [
+                "Storage management"
               ]
             },
             {

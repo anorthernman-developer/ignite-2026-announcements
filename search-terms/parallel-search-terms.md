@@ -27,7 +27,7 @@ Build a complete, de-duplicated catalogue of product and service announcements m
 Exclude items already listed in https://github.com/anorthernman-developer/ignite-2026-announcements/blob/main/LLM.TXT and report only announcements or status changes not in that file.
 ```
 
-Runs 5 to 7 worked better when the last line was replaced with an explicit list of the source URLs already cited in scripts/data.py, plus a request for status changes since the previous run and for post-event "What's new" roundups; run 7 also asked for monthly product roundups and GCC or GCC High rollouts. See research/parallel/2026-12-14/prompt.txt for the version used on 14 December 2026 (and research/parallel/2026-12-08/prompt.txt for 8 December), which also asks for December GA of Ignite previews, Learn "What's new" pages, roadmap or Message center posts, and Ignite follow-up posts for the areas still marked as gaps.
+Runs 5 to 7 worked better when the last line was replaced with an explicit list of the source URLs already cited in scripts/data.py, plus a request for status changes since the previous run and for post-event "What's new" roundups; run 7 also asked for monthly product roundups and GCC or GCC High rollouts. See research/parallel/2026-12-15/prompt.txt for the version used on 15 December 2026, which lists the cited URLs in a shortened form (https://, www. and /en-us/ dropped, techcommunity slugs cut to the board and numeric post id) so the prompt stays under the 15,000-character limit; research/parallel/2026-12-14/prompt.txt for 14 December 2026 (and research/parallel/2026-12-08/prompt.txt for 8 December), which also asks for December GA of Ignite previews, Learn "What's new" pages, roadmap or Message center posts, and Ignite follow-up posts for the areas still marked as gaps.
 
 Run it as an asynchronous task so high effort does not time out: `parallel-cli research run -f prompt.txt --processor pro --text --no-wait --json`, then `parallel-cli research poll <run_id> --timeout 1200 -o deep-research-pro`.
 
@@ -227,6 +227,19 @@ Use these as Parallel web_search queries (3 to 6 words each) or as Monitor keywo
 - GitHub Copilot Fusion updates
 - MC1587361 Copilot Code (Message center; check for a public official page)
 
+### Added 15 December 2026 (run 11)
+- Azure Storage innovations Ignite 2026 (Azure Blog, 9 Dec; storage roundup)
+- Azure Blob Storage Turbo tier
+- Blob over RDMA GPU Direct Storage
+- Distributed Accelerator for Cloud Storage
+- Azure Managed Lustre 120 PiB online expansion
+- Azure Files Scale Performance
+- Azure NetApp Files large-volume breakthrough mode
+- Azure Disks instant access VM restore points
+- NAS assessment Azure Catalyst
+- Plugin for Microsoft Foundry GitHub Copilot app generally available (check for an Ignite link)
+- What's new in Copilot Cowork (Learn, monthly)
+
 ## 4. Objectives (for Parallel objective fields)
 
 - Find official Microsoft announcements from Ignite 2026 for <product>, with release status, availability date and source URL.
@@ -290,3 +303,8 @@ Use these as Parallel web_search queries (3 to 6 words each) or as Monitor keywo
 - Naming a specific December GA (Copilot Code) in the prompt made the run look for it, but it correctly rated the only public evidence, a third-party Message center mirror, as unverified. For Message center items, check the Microsoft 365 roadmap through the Microsoft Release Communications connector (get_m365_roadmap_by_id) and the Learn page, and treat the mirror as a lead only.
 - With `--after-date 2026-12-08` both sweeps returned dated December pages for the first time in several runs: the monitor query gave 4 official posts not cited before and the status sweep gave the Sentinel GA. Monthly product updates published in the second week of December (Copilot Studio, Copilot connectors) carry status changes for Ignite items; search for "What's new in Copilot Studio" and "Copilot Connectors Update" each month.
 - Ignite session follow-up posts on industry boards (publicsectorblog) gave the government cloud row; search "<industry> blog Ignite 2026 session" for the remaining industry gaps.
+
+15 December 2026 (run 11)
+- Shortening the exclusion list (drop https://, www. and /en-us/, cut techcommunity slugs to the board and numeric post id) brought 114 URLs into an 11,943-character prompt with no truncation. Keep this format.
+- Deep research at pro finished in 3 minutes but returned only posts that overlap existing rows. With the catalogue at 251 rows, the sweeps now matter more than the deep research run.
+- The status sweep returned mostly third-party pages, but one (a write-up of Azure Storage Ignite updates) led to an official Azure Blog roundup published on 9 Dec that no earlier run had found. Treat dated third-party write-ups as leads, open the official post they cite, and search product-area roundups on azure.microsoft.com/blog by name (storage, networking, compute, databases) for the weeks after Ignite.

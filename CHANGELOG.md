@@ -2,6 +2,25 @@
 
 All dates and times are UK time (GMT).
 
+## 15 December 2026, 09:35 GMT: run 11, Parallel deep research and monitor sweep
+
+Added (9 announcements, total now 260, all from Ignite)
+- Azure Storage (9): Azure Blob Storage Turbo tier, Blob over RDMA, accelerated listing and session-based authentication; Distributed Accelerator for Cloud Storage, AzureBlobBackend for LangChain Deep Agents and Blob mounts in Container Apps sandboxes; Storage Discovery capacity insights and Storage Actions Mock Run; Azure Managed Lustre at 120 PiB with online expansion GA; Azure Data Lake Storage vectored read; Azure Disks fault domains, instant restore and immutable snapshots; Azure Files Scale Performance, NFS on Standard HDD and SMB metadata caching; Azure NetApp Files breakthrough mode GA and extra-large volumes; NAS assessment in Azure Catalyst. Source: Azure Blog, Azure Storage Ignite 2026 roundup, 9 Dec 2026.
+
+How the run went
+- Deep research ran at high effort (pro processor) through parallel-cli and completed in 3 minutes. The prompt excluded all 114 source pages cited in scripts/data.py; shortening the URL list kept it to 11,943 characters, so nothing was truncated this time. It found 4 official posts not cited before, all overlapping existing rows, and no officially confirmed status change after 14 December.
+- The monitor sweep (after 14 Dec 2026) returned 20 pages with no new Ignite-linked items. The status sweep (after 14 Dec 2026) was mostly third-party, but one write-up led to the official Azure Storage roundup that gave all 9 rows.
+- Every new row was checked on its official page on 15 December 2026. Raw outputs are in research/parallel/2026-12-15/.
+- Search terms: added storage and status-change terms, and noted that the shortened URL list worked and that third-party write-ups in the status sweep are useful leads to official posts.
+
+Checked and not added
+- Copilot Code GA: still no public official confirmation; roadmap 571887 unchanged (In development, GA December 2026).
+- Plugin for Microsoft Foundry GA in the GitHub Copilot app (14 Dec) and the December Copilot Cowork Learn items: no stated Ignite link.
+- Intune local AI agent guide, enhanced Copilot in Viva Engage, the Teams quarterly roundup, Windows 365 Direct Stream and Decision-1.1 image input: already covered by existing rows.
+
+Known gaps
+- Security Copilot, Power Automate, Exchange Online, Visual Studio and .NET, and most industry solutions: still no official Ignite post found.
+
 ## 14 December 2026, 09:35 GMT: run 10, Parallel deep research and monitor sweep
 
 Added (10 announcements, total now 251: 9 from Ignite and 1 adjacent)

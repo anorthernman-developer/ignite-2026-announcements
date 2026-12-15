@@ -65,13 +65,17 @@ Azure compute, operations, migration, AI infrastructure, Azure Local, sovereign 
 - Azure API Management: Agent governance, Regions
 - Azure App Service: App hosting
 - Azure Arc: Hybrid and multicloud management
-- Azure Catalyst: Migration and modernisation
+- Azure Blob Storage: Object storage
+- Azure Catalyst: Migration, Migration and modernisation
 - Azure Chaos Studio: Resilience
 - Azure Compute Fleet: Orchestration
 - Azure Container Apps: Agent sandboxes, App hosting, Migration, Operations
 - Azure Container Instances: Agent sandboxes
 - Azure Copilot: Agentic operations
+- Azure Data Lake Storage: Analytics storage
+- Azure Disk Storage: Block storage resilience
 - Azure Elastic SAN: Block storage
+- Azure Files: File storage
 - Azure Functions: Agentic functions, Connectors, Durable execution, Language runtimes
 - Azure IoT: Industrial AI
 - Azure Kubernetes Fleet Manager: Multi-cluster
@@ -79,9 +83,13 @@ Azure compute, operations, migration, AI infrastructure, Azure Local, sovereign 
 - Azure Local: Confidential computing, Sovereign and hybrid
 - Azure Logic Apps: Automation
 - Azure Machine Configuration: Governance
+- Azure Managed Lustre: HPC and AI file system
 - Azure Monitor: AI-assisted operations, Agent observability, Cost efficiency, Monitoring coverage, Observability
+- Azure NetApp Files: File storage
 - Azure Resource Manager: Agentic operations
 - Azure SRE Agent: Agentic operations
+- Azure Storage: AI inference and agent state
+- Azure Storage Discovery and Storage Actions: Storage management
 - Azure Virtual Machines: Compute, Cost optimisation, Deployment, Resilience, SAP and memory-intensive workloads, Security
 - Azure Workload Center: SAP and Oracle
 - Azure confidential computing: Confidential computing
