@@ -50,6 +50,7 @@ Enterprise context layer: Microsoft IQ, Work IQ, Fabric IQ, Foundry IQ, Web IQ.
 
 Models (MAI, OpenAI, Meta, Microsoft-Decision), Microsoft Foundry platform services and AI silicon.
 
+- Azure Document Intelligence and Content Understanding: Document processing
 - Dragon Copilot: Clinical documentation
 - MAI models: Coding models, Image models, Model access, Productivity models, Security models, Speech models
 - Maia: AI silicon
@@ -66,6 +67,7 @@ Azure compute, operations, migration, AI infrastructure, Azure Local, sovereign 
 - Azure App Service: App hosting
 - Azure Arc: Hybrid and multicloud management
 - Azure Blob Storage: Object storage
+- Azure Boost: Networking and storage acceleration, Storage acceleration and confidential computing, VM networking
 - Azure Catalyst: Migration, Migration and modernisation
 - Azure Chaos Studio: Resilience
 - Azure Compute Fleet: Orchestration
@@ -80,6 +82,7 @@ Azure compute, operations, migration, AI infrastructure, Azure Local, sovereign 
 - Azure IoT: Industrial AI
 - Azure Kubernetes Fleet Manager: Multi-cluster
 - Azure Kubernetes Service: Developer tools, GPU, Networking, Node lifecycle, Sandboxing, Security
+- Azure Linux: Operating system
 - Azure Local: Confidential computing, Sovereign and hybrid
 - Azure Logic Apps: Automation
 - Azure Machine Configuration: Governance
@@ -103,6 +106,7 @@ Microsoft Fabric, Power BI and Azure databases (HorizonDB, SQL, Cosmos DB, Docum
 
 - Azure Cosmos DB: Databases
 - Azure Database for PostgreSQL: Databases, Engine and compute, Storage and resilience
+- Azure Databricks: Business context and agent governance, Copilot integration
 - Azure DocumentDB: Databases, Scale and security, Search
 - Azure HorizonDB: Databases
 - Azure Managed Redis: Databases

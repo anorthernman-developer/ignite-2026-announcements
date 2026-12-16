@@ -240,6 +240,16 @@ Use these as Parallel web_search queries (3 to 6 words each) or as Monitor keywo
 - Plugin for Microsoft Foundry GitHub Copilot app generally available (check for an Ignite link)
 - What's new in Copilot Cowork (Learn, monthly)
 
+### Added 16 December 2026 (run 12)
+- What's new in Azure Boost Ignite 2026 (techcommunity azurecompute, 15 Dec)
+- Guest RDMA public preview Azure Boost
+- Dnsv6 network-optimized VMs connections per second
+- What's new Azure Document Intelligence Content Understanding Ignite 2026 (Foundry devblog, 11 Dec)
+- Azure Linux 4 generally available
+- Azure Databricks Ignite 2026 Genie Copilot
+- GitHub Copilot code review generally available December 2026
+- Partner Blog what Microsoft Ignite 2026 means for you (partnernews board; recaps that name Ignite GA items)
+
 ## 4. Objectives (for Parallel objective fields)
 
 - Find official Microsoft announcements from Ignite 2026 for <product>, with release status, availability date and source URL.
@@ -308,3 +318,10 @@ Use these as Parallel web_search queries (3 to 6 words each) or as Monitor keywo
 - Shortening the exclusion list (drop https://, www. and /en-us/, cut techcommunity slugs to the board and numeric post id) brought 114 URLs into an 11,943-character prompt with no truncation. Keep this format.
 - Deep research at pro finished in 3 minutes but returned only posts that overlap existing rows. With the catalogue at 251 rows, the sweeps now matter more than the deep research run.
 - The status sweep returned mostly third-party pages, but one (a write-up of Azure Storage Ignite updates) led to an official Azure Blog roundup published on 9 Dec that no earlier run had found. Treat dated third-party write-ups as leads, open the official post they cite, and search product-area roundups on azure.microsoft.com/blog by name (storage, networking, compute, databases) for the weeks after Ignite.
+
+16 December 2026 (run 12)
+- Deep research at pro finished in about 2 minutes with 115 cited pages excluded (12,264 characters). It found one Ignite-day post not cited before (Azure Databricks), so it still finds occasional gaps from the event itself; keep it.
+- A third sweep limited to official domains (`--include-domains microsoft.com,github.blog,microsoft.ai,fabric.microsoft.com`, `--after-date` about a week back) cut out third-party recaps and gave two official follow-up posts in one pass. Run it each time alongside the monitor and status sweeps.
+- Product-group "What's new in <product> - Ignite 2026" posts are still appearing four weeks after the event (Azure Boost on 15 Dec). Partner Blog recaps on the partnernews board name Ignite GA items and are a good way to spot day-one posts missed earlier (Azure Linux 4).
+- The Microsoft 365 roadmap check through the Microsoft Release Communications connector caught the Copilot Code move to Rolling out before any blog post. Check roadmap items for every row marked "GA December 2026" on each run.
+- When pulling the monitor query out of this file in a script, use `grep -m1 '^New or updated Microsoft product'`; a line-offset sed after "Query:" picked up the code fence instead.

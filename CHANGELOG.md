@@ -2,6 +2,32 @@
 
 All dates and times are UK time (GMT).
 
+## 16 December 2026, 09:25 GMT: run 12, Parallel deep research and monitor sweep
+
+Added (10 announcements, total now 270, all from Ignite)
+- Azure Boost (3): Boost on every new VM series, 400 Gbps on Esv7 and Edsv7 and Dnsv6 network-optimized VMs in preview; Guest RDMA on general-purpose VMs in public preview; Compute Disk Cache with Automatic Cache Bypass (private preview Q1 2027) and the protected I/O showcase. Source: Azure Compute Blog, What's New in Azure Boost, Ignite 2026, 15 Dec 2026.
+- Azure Document Intelligence and Content Understanding (2): one product in Foundry with a Content Understanding CLI in preview; data zone and global processing and newer GPT models GA, with Advanced Contextualization updates in preview. Source: Microsoft Foundry Blog, 11 Dec 2026.
+- GitHub Copilot (1): code review Adaptive and Max effort, Secret Protection AI Scan, dependency and licence scans GA (status change). Source: GitHub changelog, 15 Dec 2026.
+- Azure Linux (1): Azure Linux 4 GA for VMs and container images. Sources: Linux and Open Source Blog, 17 Nov 2026, and Partner Blog, 10 Dec 2026.
+- Azure Databricks (2): Genie One plugin for Copilot and Cowork and the Genie app in Teams; Genie Ontology with Microsoft IQ and Genie agents in the Microsoft 365 agent registry (status not stated). Source: Azure Databricks blog, 17 Nov 2026.
+- Copilot Code (1): Microsoft 365 roadmap 571887 moved from In development to Rolling out, GA ring December 2026 (status change). Source: Microsoft 365 roadmap, 16 Dec 2026.
+
+How the run went
+- Deep research ran at high effort (pro processor) through parallel-cli and completed in about 2 minutes. The prompt excluded all 115 source pages cited in scripts/data.py (12,264 characters, no truncation) and added a line asking for Azure Blog product-area roundups and product-group boards. It found the Azure Databricks Ignite post, not cited before.
+- The monitor sweep (after 15 Dec 2026) found the Azure Boost Ignite post. The status sweep (after 15 Dec 2026) found the GitHub code review GA. A third, follow-up sweep limited to Microsoft and GitHub domains (after 10 Dec 2026) found the Document Intelligence and Content Understanding post and the partner blog that led to Azure Linux 4.
+- The Copilot Code roadmap check through the Microsoft Release Communications connector showed the status change to Rolling out.
+- Every new row was checked on its official page on 16 December 2026. Raw outputs are in research/parallel/2026-12-16/.
+- Search terms: added Azure Boost, Document Intelligence, Azure Linux, Databricks and code review terms, and noted that a domain-limited follow-up sweep worked well.
+
+Checked and not added
+- Defender attack surface graph for AI agents (15 Dec, public preview): no stated Ignite link.
+- Entra PIM post (15 Dec), Foundry observability walkthrough (15 Dec), Azure Blog FinOps recap (14 Dec) and the App Service standup recap (10 Dec): already covered by existing rows.
+- Power BI December feature summary, GitHub Copilot computer use in cloud sessions and GitHub data residency in India and Brazil: no Ignite link.
+
+Known gaps
+- Security Copilot, Power Automate, Exchange Online, Visual Studio and .NET, and most industry solutions: still no official Ignite post found.
+- Copilot Code: roadmap shows Rolling out, but no blog or Learn page announcing GA yet.
+
 ## 15 December 2026, 09:35 GMT: run 11, Parallel deep research and monitor sweep
 
 Added (9 announcements, total now 260, all from Ignite)

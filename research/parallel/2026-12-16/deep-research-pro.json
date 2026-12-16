@@ -1,0 +1,142 @@
+{
+  "run_id": "trun_249f1a154b184817baeda160e6c0e0c8",
+  "interaction_id": "trun_249f1a154b184817baeda160e6c0e0c8",
+  "result_url": "https://platform.parallel.ai/play/deep-research/trun_249f1a154b184817baeda160e6c0e0c8",
+  "status": "completed",
+  "output": {
+    "basis": [
+      {
+        "field": "answer",
+        "reasoning": "The official Azure Databricks announcement explicitly ties the named integrations to Ignite and describes their functions and audiences, while not specifying individual release stages, dates, regions, or licensing. The Viva roundup describes the same enhancement as the separate Viva announcement, supporting its exclusion. The App Service recap identifies an Ignite follow-up and labels geo-redundancy a preview, but does not establish that it is new to the requested exclusion set. The official roadmap records the Copilot Code rollout target and development status, and the documentation has a December 15 update timestamp. The Windows 365 recap identifies the government alerting rollout but is among the excluded sources. Completeness and cross-source overlap remain material unresolved risks.",
+        "citations": [
+          {
+            "url": "https://techcommunity.microsoft.com/blog/azure-databricks/azure-databricks-delivers-new-integrations-for-enterprise-intelligence-to-use-bu/4574157",
+            "excerpts": [
+              "# Azure Databricks delivers new integrations for enterprise intelligence to use, build, and govern AI",
+              "[AnaviNahar's avatar](https://techcommunity.microsoft.com/users/anavinahar/803999)",
+              "[AnaviNahar](https://techcommunity.microsoft.com/users/anavinahar/803999)",
+              "Icon for Microsoft rank Microsoft",
+              "Nov 17, 2026",
+              "At Microsoft Ignite 2026, we are announcing new integrations that bring Azure Databricks intelligence into Microsoft 365 Copilot and Copilot Cowork, connect business meaning through Genie Ontology alongside Microsoft IQ, and bring Genie agents into enterprise agent oversight. The goal is to help customers put enterprise data to work through AI, with the business context and governance that data requires.",
+              "For business users, that means asking questions in familiar Microsoft tools. For data teams, it means extending the reach of the data and business definitions they manage. For agent builders and IT teams, it means connecting those experiences to enterprise intelligence and oversight.",
+              "These updates build on [Azure Databricks](https://learn.microsoft.com/en-us/azure/databricks/introduction/) , the jointly engineered Microsoft and Databricks service that brings data engineering, analytics, and AI together. They extend that foundation across a Microsoft ecosystem that includes Foundry, Fabric, and Copilot.",
+              "## Bring enterprise data into the task at hand",
+              "A business question rarely ends with a query result. A sales leader investigating a change in performance needs an answer they can use in a review, a discussion, or a decision.",
+              "The Genie One plugin , built on Model Context Protocol (MCP), lets Microsoft 365 Copilot and Copilot Cowork call Genie for Databricks data questions as part of a broader task. Copilot plans the work, selects tools, and composes the final response. Genie contributes the intelligence needed for the data question.",
+              "Copilot sends Genie a scoped question, not the entire user prompt. The user can keep working in Copilot while Genie handles the relevant part of the request.",
+              "For people who want to explore their data directly, the Genie app in Teams and Microsoft 365 Copilot provides a conversational experience with Genie. Whether the starting point is a direct data question or a larger Copilot task, Azure Databricks intelligence becomes accessible within the tools people already use.",
+              "## Put business meaning to work beyond the Lakehouse",
+              "Data teams invest in more than pipelines and tables. They establish what a metric means, which sources are authoritative, and who can access the underlying information. Those decisions need to remain relevant when AI becomes another consumer of enterprise data.",
+              "Genie Ontology contributes the business meaning of Azure Databricks data, including metrics, semantics, and usage, with access gated by Unity Catalog permissions.",
+              "That intelligence complements Microsoft IQ . Work IQ, Fabric IQ, Foundry IQ, and Web IQ provide shared context about how people work, how the business runs, what the organization knows, and what is happening on the web. Genie Ontology adds the meaning of the organization's Databricks data.",
+              "For a question about revenue, the intended metric matters as much as the result. Connecting work context with business meaning helps bring the data team's definitions into the AI experience, while Unity Catalog permissions continue to gate access to Azure Databricks data.",
+              "The benefit is a wider role for the governed data foundation: the work data teams do can support conversations and tasks beyond a traditional analytics interface.",
+              "## Connect agents to governed Databricks intelligence",
+              "An agent that coordinates work needs a way to ask the right system the right question. The Genie One MCP integration gives Copilot a defined path to Genie for Databricks data questions, rather than treating every request as a generic prompt.",
+              "For teams building custom agents, these updates build on the [previously announced workspace-wide MCP endpoint for Copilot Studio](https://techcommunity.microsoft.com/blog/analyticsonazure/building-ai-apps-and-agents-with-azure-databricks-copilot-studio-and-github-copi/4524065) . That endpoint lets an agent work across connected Genie spaces and Unity Catalog datasets through one workspace connection, preserving the curated context in Genie spaces and enforcing data permissions at query time.",
+              "The distinction matters: the Genie One plugin brings Databricks intelligence into Copilot-coordinated work, while the Copilot Studio integration supports teams authoring their own agents. Both extend the usefulness of the governed Azure Databricks foundation.",
+              "Microsoft and Databricks are also working to extend agent registry integration to Agent Bricks agents and tools . That is a direction for the joint work, distinct from the Genie agent registry synchronization described below.",
+              "## Bring Genie agents into enterprise IT observability and security",
+              "As agents become part of everyday work, IT teams need visibility into the agent estate as well as controls over the data those agents use.",
+              "Genie agents sync into the Microsoft 365 agent registry , helping bring them into the organization's agent inventory. Agent 365 provides capabilities to register, observe, and govern agents across platforms, working with Microsoft Entra, Microsoft Purview, and Microsoft Defender.",
+              "Enterprise agent oversight complements Databricks governance in Unity Catalog and Unity Gateway . These layers address different responsibilities: understanding and managing agents across platforms, and governing data and AI assets within Databricks.",
+              "Microsoft Entra provides a shared identity foundation for the Azure Databricks experience. Together, these capabilities connect the user-facing AI experience with the identity, data permissions, and oversight that enterprise teams need to manage.",
+              "## A shared foundation, useful across roles",
+              "Consider a business review supported by Copilot. A business user asks about performance. The data team's metric definitions give the question meaning. Copilot calls Genie for the relevant Databricks answer. Data permissions govern what can be accessed, while agent inventory and oversight help IT manage the agents involved.",
+              "That is the unified Azure Databricks story behind these announcements: make governed enterprise intelligence useful to more people, through the Microsoft experiences where their work happens."
+            ],
+            "title": "Azure Databricks delivers new integrations for enterprise intelligence to use, build, and govern AI | Microsoft Community Hub"
+          },
+          {
+            "url": "https://techcommunity.microsoft.com/blog/viva_engage_blog/introducing-the-enhanced-microsoft-copilot-in-viva-engage/4574225",
+            "excerpts": [
+              "# What this means for you",
+              "|**If you are** |**Here's what changes** |",
+              "| --- | --- |",
+              "|**An employee** |Catch up faster, find what matters across Engage, connect it to your own work and draft posts in your own voice. |",
+              "|**A community manager** |Get a dynamic health report on your community, spot unanswered questions and emerging themes, and decide what to act on this week. |",
+              "|**A leader or communicator** |Understand how people are responding to your posts, turn feedback into a shareable deck and plan your next month of posts in minutes. |",
+              "|**An admin** |Nothing to set up. The update uses the same Microsoft 365 Copilot license and is on by default. |",
+              "# Availability and licensing",
+              "The enhanced experience begins rolling out globally in mid-November 2026, and we expect to complete the rollout by mid-December 2026. Licensing hasn't changed. You need a Microsoft 365 Copilot license. The update is on by default: anyone who already has Copilot in Engage gets the new capabilities automatically, with no admin action needed. Billing for agents used in Engage works exactly as it does in Microsoft Copilot."
+            ],
+            "title": "Introducing the enhanced Microsoft Copilot in Viva Engage | Microsoft Community Hub"
+          },
+          {
+            "url": "https://techcommunity.microsoft.com/blog/viva_engage_blog/from-conversations-to-intelligence-whats-new-for-viva-engage-at-microsoft-ignite/4572999",
+            "excerpts": [
+              "##### **Get deeper insight into your Engage network with enhanced Copilot in Engage**",
+              "The enhanced Microsoft 365 Copilot in Viva Engage is designed to understand where you are and help you go beyond finding information. Powered by the Engage plugin for Work IQ, it can synthesize conversations from a community, storyline, campaign, or post, connect those insights to your work across Microsoft 365, and help turn them into something useful, such as a leadership presentation or communications plan.",
+              "Copilot also brings your Microsoft 365 agents and Cowork into the Engage experience. That means you can move from catching up on conversations to handling more complex, multi-step work, like analyzing themes and feedback to creating content and taking the next step, all from the Copilot pane in Engage.",
+              "[Introducing the enhanced Microsoft Copilot in Viva Engage](https://techcommunity.microsoft.com/blog/Viva_Engage_Blog/introducing-the-enhanced-microsoft-copilot-in-viva-engage/4574225)"
+            ],
+            "title": "From conversations to intelligence: What's new for Viva Engage at Microsoft Ignite 2026 | Microsoft Community Hub"
+          },
+          {
+            "url": "https://azure.github.io/AppService/2026/12/10/app-service-ignite-2026-standup-recap.html",
+            "excerpts": [
+              "# Azure App Service Community Standup: Ignite 2026 Recap",
+              "6 minute read",
+              "\u2022 By Byron Tardif, Andrew Westgarth, and Jordan Selig",
+              "\u2022 December 10, 2026",
+              "Getting an app online is one job; keeping it secure and available is another. In the December [Azure App Service Community Standup: Azure App Service Ignite 2026 Recap](https://www.youtube.com/watch?v=VSzszTz3A38) , the team showed how App Service can take on more of both, from hosting a component for end-to-end testing to managing platform updates and regional replicas.",
+              "The session covered:",
+              "* Introducing App Service Builder: [App Service Builder](https://builder.appservice.azure.com/)",
+              "* TLS 1.3 and [hybrid post-quantum TLS support on Azure App Service](https://azure.github.io/AppService/2026/11/09/post-quantum-tls-app-service-azure-functions.html) .",
+              "* More from Ignite: modernizing Windows Server apps with [BRK449](https://ignite.microsoft.com/en-US/sessions/BRK449) , **Geo-redundancy (public preview)** , Linux developer experience improvements, and the refreshed portal.",
+              "## Watch the Session",
+              "[Watch Azure App Service Community Standup: Azure App Service Ignite 2026 Recap](https://www.youtube.com/watch?v=VSzszTz3A38)",
+              "[Watch on YouTube](https://www.youtube.com/watch?v=VSzszTz3A38)",
+              "## Introducing App Service Builder",
+              "[App Service Builder](https://builder.appservice.azure.com/) is a new way to build and host apps on Azure. You describe your app in a `builder.yaml` manifest that defines its components, runtime, build, and startup behavior. Builder then builds a version from a connected GitHub repository or ZIP archive, deploys it, and serves the running app at an HTTPS URL. Builder\u2019s documentation and optional agent skill can help an AI coding agent prepare the manifest, but the same source-defined workflow works without one.",
+              "Microsoft MVP Ko Ko demonstrated the workflow with his conference project. He used Builder\u2019s documentation and optional agent skill to prepare a `builder.yaml` manifest, then built and deployed one component while keeping the rest of his setup local. His experience showed how Builder can take a project from source to a hosted endpoint within minutes and allow for rapid iterative development and e2e validation for agentic workflows.",
+              "Builder is a separate option alongside existing App Service experiences, not a migration requirement. The public preview is open to all Azure subscribers for development and test workloads. It supports static sites, web apps, and HTTP APIs within the documented preview limits.",
+              "## TLS 1.3 and hybrid post-quantum TLS support",
+              "App Service is strengthening TLS on both parts of the request path. For connections from clients to the App Service front end, [hybrid post-quantum TLS key exchange](https://azure.github.io/AppService/2026/11/09/post-quantum-tls-app-service-azure-functions.html) has completed its rollout to Windows and Linux web apps in public Azure. For traffic from the front end to the workers running your app, [end-to-end TLS is now available on Basic and Standard plans](https://azure.github.io/AppService/2026/12/02/app-service-end-to-end-tls-basic-tier.html) , as well as Premium and Isolated. The front-end-to-worker connection negotiates TLS independently, so hybrid key exchange does not extend to it.",
+              "The TLS 1.3 group `X25519MLKEM768` combines classical X25519 with post-quantum ML-KEM-768, helping protect traffic against harvest-now, decrypt-later threats. It is a key exchange group, not a cipher suite. Compatible TLS 1.3 clients negotiate it automatically, and you do not need to redeploy your app or replace its certificate. Customers who [apply App Service Environment v3 upgrades manually](https://learn.microsoft.com/azure/app-service/environment/how-to-upgrade-preference) should check for pending platform updates.",
+              "In the demo, Byron used a .NET 11 probe app running on Linux to identify the app that answered an HTTPS request. He then used OpenSSL to offer only `X25519MLKEM768` . The client reported a successful TLS 1.3 handshake with that group, confirming that the App Service front end serving this connection supported hybrid key exchange. Offering only the hybrid group is a test: it deliberately prevents the classical fallback that normal clients can use.",
+              "This is the value of running on a managed platform. Adopting post-quantum cryptography, updating TLS stacks, and patching operating systems and language runtimes are ongoing efforts that every team would otherwise have to plan, test, and roll out on its own. On App Service, the platform team does that work across the fleet, so your apps pick up stronger key exchange and security fixes without changes to your code, certificates, or deployment pipeline. Your team can spend that time building features instead of tracking cryptography standards and runtime advisories.",
+              "The session also explained what App Service patching does and where your team still needs to act. Azure manages the underlying OS and supported built-in runtimes. You remain responsible for your application dependencies and any runtimes or images you package yourself. On App Service for Linux, [Platform Release Channel](https://azure.github.io/AppService/2026/05/06/platform-release-channel.html) lets you control how quickly your app moves to new built-in runtime patches. A new patch rolls out first through **Latest** , where it is validated by early adopters. It then reaches **Standard** , the default and recommended option for most production apps, after it has progressed further through validation and rollout. **Extended** typically stays one release behind Standard for apps that need more validation time. You can change the channel in the portal under **Stack settings** or with `az webapp update --platform-release-channel` .",
+              "## More from Ignite: modernize, stay resilient, and work faster",
+              "Many enterprises still run revenue-critical .NET and Windows Server applications on virtual machines that are expensive to maintain and risky to move. The Ignite breakout [Modernize Windows Server apps with no code rewrite to App Service (BRK449)](https://ignite.microsoft.com/en-US/sessions/BRK449) shows a faster path to land those applications on Azure with **App Service Managed Instance** and **GitHub Copilot app modernization** , including real customer migrations that finished in weeks rather than quarters. The session covers an assessment approach, a landing pattern, and how to decide what stays as is and what gets modernized.",
+              "Once an app is on App Service, the platform can take on more of the work of keeping it available. Andrew explained how [Geo-redundancy (public preview)](https://azure.github.io/AppService/2026/11/17/geo-redundancy-in-azure-appservice-preview.html) brings managed regional replicas, application content and configuration synchronization, and health-based routing into one App Service experience. Deploy to the primary web app, then use **Active** mode to serve traffic across healthy regions or **Passive** mode to prioritize a primary region with standby failover. You can validate synchronized revisions and, where supported, keep a replica on a last-known-good revision. The preview targets eligible Windows web apps on Premium v3 and Premium v4 plans in supported multitenant regions. It uses DNS-based Azure Traffic Manager routing, so existing connections are not preserved during failover, and it does not replicate databases or other backing services. Test failover end to end, including those dependencies.",
+              "On Linux, [six months of developer experience improvements](https://azure.github.io/AppService/2026/11/23/linux-developer-experience-roundup.html) follow one goal: you should not need to know how App Service works internally to get your app running, understand what it is doing, and keep it healthy. Highlights include Quick Deploy from a ZIP file in the portal, automatic FastAPI detection, Python deployments about 30% faster, enriched deployment errors in the Azure CLI, Site Status, startup log commands, and built-in network capture and Node.js profiling analysis.",
+              "Everyday management is getting easier, too. The [refreshed App Service portal experience](https://azure.github.io/AppService/2026/11/16/app-service-portal-refresh.html) adds a deployment slot selector, Global search across settings and troubleshooting tools, Log stream alongside your current task, and a simplified app creation experience. The refresh is rolling out in phases, so you may not see it yet.",
+              "For the full list of announcements, including new runtimes, App Service plan start/stop (public preview), and Markdown for Agents, see [App Service Ignite 2026 Updates](https://azure.github.io/AppService/2026/11/17/app-service-update-rollup.html) ."
+            ],
+            "title": "Azure App Service Community Standup: Ignite 2026 Recap - Azure App Service"
+          },
+          {
+            "url": "https://www.microsoft.com/en-us/microsoft-365/roadmap?id=571887",
+            "excerpts": [
+              "## Microsoft Copilot (Microsoft 365): Copilot Code Microsoft Copilot (Microsoft 365) IN DEVELOPMENT PREVIEW AVAILABLE October 2026 ROLLOUT START December 2026 IN DEVELOPMENT PREVIEW AVAILABLE October 2026 ROLLOUT START December 2026 Copilot Code is a new AI-powered coding experience in Microsoft Copilot that helps people turn ideas into working software, starting from the work they already do and building through natural language, grounded in their work by Work IQ. Projects can be published as managed apps on Copilot Managed Runtime with IT in control, and can optionally extend when connected to GitHub repositories and pull requests for review and further development.",
+              "## Microsoft Copilot (Microsoft 365): Copilot Code"
+            ],
+            "title": "Microsoft Copilot Roadmap | Microsoft 365"
+          },
+          {
+            "url": "https://learn.microsoft.com/en-us/copilot/code/use-code",
+            "excerpts": [
+              "updated_at: 2026-12-15T01:03:00.0000000Z platformId: 51f357d9-c94a-73ad-7df1-3b3584dbbd0b --- Use Copilot Code Copilot Code builds working software from your description. This article covers the main tasks: describing what to build, previewing and iterating on the result, working with your files and data, running locally or in the cloud, and sharing what you build. ... You can build: Apps and interactive tools, such as trackers, forms, and calculators. Dashboards and data views. Static websites and landing pages. ... Copilot Code can read the files there to work with them. **Use your work context** (work accounts): When the applicable policies allow it, Copilot Code can use your Microsoft 365 data\u2014documents, emails, meetings, and calendar\u2014as context. ... You can reference your Microsoft 365 data, such as documents, spreadsheets, meetings, and messages. Enter your prompt. For example, *Build an app to run my daily standup with my team.*",
+              "updated_at: 2026-12-15T01:03:00.0000000Z platformId: 51f357d9-c94a-73ad-7df1-3b3584dbbd0b ---"
+            ],
+            "title": "Use Copilot Code | Microsoft Learn"
+          },
+          {
+            "url": "https://techcommunity.microsoft.com/blog/windows-itpro-blog/what%E2%80%99s-new-in-windows-365-november-2026-recap/4558779",
+            "excerpts": [
+              "For government environments, [Windows 365 admin alerting](https://learn.microsoft.com/windows-365/enterprise/alerts) is now generally available in GCC and GCC High. Admins can monitor Cloud PC conditions and receive notifications when configured alert conditions are triggered. Built-in alert rules can be customized with conditions, severity levels, and console or email notifications.",
+              "For government environments, [Windows 365 admin alerting](https://learn.microsoft.com/windows-365/enterprise/alerts) is now generally available in GCC and GCC High."
+            ],
+            "title": "What's new in Windows 365: November 2026 recap"
+          }
+        ],
+        "confidence": "low"
+      }
+    ],
+    "type": "text",
+    "beta_fields": null,
+    "mcp_tool_calls": null,
+    "content_file": "deep-research-pro.md"
+  }
+}
