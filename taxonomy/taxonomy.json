@@ -717,6 +717,9 @@
               "capability_areas": [
                 "Agent containment",
                 "Copilot on Windows",
+                "Cryptography",
+                "Device protection",
+                "Identity and sign-in",
                 "Platform security"
               ]
             },

@@ -2,6 +2,30 @@
 
 All dates and times are UK time (GMT).
 
+## 17 December 2026, 09:40 GMT: run 13, Parallel deep research and monitor sweep
+
+Added (6 announcements, total now 276, all from Ignite)
+- Microsoft Perception (1): Perception MCP server generally available for GitHub Copilot CLI, VS Code, Microsoft Foundry, Logic Apps, ChatGPT and Claude (status change). Source: Microsoft Perception blog, 15 Dec 2026.
+- Microsoft Agent 365 (1): Entra Agent ID for agents synced from 11 connected platforms, rolling out and completing in December 2026, with the guided setup in preview. Source: Agent 365 blog, 16 Dec 2026.
+- Microsoft Intune (1): software compliance policy for Windows in public preview and Enterprise App Management automatic updates GA (status change). Source: Microsoft Intune blog, What's new in Microsoft Intune, December, 15 Dec 2026.
+- Windows 11 (3): pure post-quantum key exchange and authentication in the Windows TLS stack; Windows passwordless sign-in updates (Windows Hello, web sign-in for hybrid joined devices, security key management); IAKerb, remote lock, BitLocker TPM and PIN for standard users and the Pluton Key Storage Provider, both in Windows Insider preview. Sources: Windows Experience Blog, Windows security at Ignite 2026, 17 Nov 2026, and the linked Windows IT Pro and Microsoft Security Community Blog posts.
+
+How the run went
+- Deep research ran at high effort (pro processor) through parallel-cli and completed in about 2 minutes. The prompt excluded all 122 source pages cited in scripts/data.py (12,824 characters, no truncation). It found the Windows security Ignite post, not cited before, which led to the post-quantum TLS and passwordless posts.
+- The monitor sweep (after 16 Dec 2026) found the Intune December update. The status sweep (after 16 Dec 2026) returned GitHub changelog items with no Ignite link. The follow-up sweep limited to Microsoft and GitHub domains (after 11 Dec 2026) found the Perception MCP server GA and Agent 365 connected platforms posts.
+- The Copilot Code roadmap check (571887) showed no change since 16 December.
+- Every new row was checked on its official page on 17 December 2026. Raw outputs are in research/parallel/2026-12-17/.
+- Search terms: added Perception MCP, connected platforms, Intune compliance and Windows security terms, and noted that following the aka.ms links in a product-area Ignite post finds detailed follow-up posts.
+
+Checked and not added
+- GitHub Copilot in Xcode GA, MCP Apps in the GitHub Copilot app and on-demand secret scanning in VS Code Chat (15 and 16 Dec): no stated Ignite link.
+- Teams developer recap (16 Dec) and the Command Line post on Foundry continuous improvement (11 Dec): already covered by existing rows.
+- Windows 365 admin alerting in GCC and GCC High, Mistral Large in Cowork and Learning Agent personalisation: no stated Ignite link.
+
+Known gaps
+- Security Copilot, Power Automate, Exchange Online, Visual Studio and .NET, and most industry solutions: still no official Ignite post found.
+- Copilot Code: roadmap shows Rolling out, but no blog or Learn page announcing GA yet.
+
 ## 16 December 2026, 09:25 GMT: run 12, Parallel deep research and monitor sweep
 
 Added (10 announcements, total now 270, all from Ignite)

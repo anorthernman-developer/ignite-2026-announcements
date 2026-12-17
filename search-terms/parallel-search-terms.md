@@ -27,7 +27,7 @@ Build a complete, de-duplicated catalogue of product and service announcements m
 Exclude items already listed in https://github.com/anorthernman-developer/ignite-2026-announcements/blob/main/LLM.TXT and report only announcements or status changes not in that file.
 ```
 
-Runs 5 to 7 worked better when the last line was replaced with an explicit list of the source URLs already cited in scripts/data.py, plus a request for status changes since the previous run and for post-event "What's new" roundups; run 7 also asked for monthly product roundups and GCC or GCC High rollouts. See research/parallel/2026-12-15/prompt.txt for the version used on 15 December 2026, which lists the cited URLs in a shortened form (https://, www. and /en-us/ dropped, techcommunity slugs cut to the board and numeric post id) so the prompt stays under the 15,000-character limit; research/parallel/2026-12-14/prompt.txt for 14 December 2026 (and research/parallel/2026-12-08/prompt.txt for 8 December), which also asks for December GA of Ignite previews, Learn "What's new" pages, roadmap or Message center posts, and Ignite follow-up posts for the areas still marked as gaps.
+Runs 5 to 7 worked better when the last line was replaced with an explicit list of the source URLs already cited in scripts/data.py, plus a request for status changes since the previous run and for post-event "What's new" roundups; run 7 also asked for monthly product roundups and GCC or GCC High rollouts. See research/parallel/2026-12-17/prompt.txt for the latest version (17 December 2026; the URL list is regenerated from scripts/data.py with the same shortening each run) and research/parallel/2026-12-15/prompt.txt for 15 December 2026, which lists the cited URLs in a shortened form (https://, www. and /en-us/ dropped, techcommunity slugs cut to the board and numeric post id) so the prompt stays under the 15,000-character limit; research/parallel/2026-12-14/prompt.txt for 14 December 2026 (and research/parallel/2026-12-08/prompt.txt for 8 December), which also asks for December GA of Ignite previews, Learn "What's new" pages, roadmap or Message center posts, and Ignite follow-up posts for the areas still marked as gaps.
 
 Run it as an asynchronous task so high effort does not time out: `parallel-cli research run -f prompt.txt --processor pro --text --no-wait --json`, then `parallel-cli research poll <run_id> --timeout 1200 -o deep-research-pro`.
 
@@ -250,6 +250,15 @@ Use these as Parallel web_search queries (3 to 6 words each) or as Monitor keywo
 - GitHub Copilot code review generally available December 2026
 - Partner Blog what Microsoft Ignite 2026 means for you (partnernews board; recaps that name Ignite GA items)
 
+### Added 17 December 2026 (run 13)
+- Microsoft Perception MCP server generally available (perception-blog, 15 Dec)
+- Agent 365 connected platforms Entra Agent ID third-party agents (agent-365-blog, 16 Dec)
+- What's new in Microsoft Intune December 2026 software compliance policy
+- Windows security at Ignite 2026 (Windows Experience Blog, 17 Nov)
+- post-quantum TLS Windows ML-KEM ML-DSA
+- Windows Hello passwordless web sign-in hybrid joined Ignite 2026
+- IAKerb remote lock BitLocker TPM PIN Pluton Key Storage Provider
+
 ## 4. Objectives (for Parallel objective fields)
 
 - Find official Microsoft announcements from Ignite 2026 for <product>, with release status, availability date and source URL.
@@ -325,3 +334,9 @@ Use these as Parallel web_search queries (3 to 6 words each) or as Monitor keywo
 - Product-group "What's new in <product> - Ignite 2026" posts are still appearing four weeks after the event (Azure Boost on 15 Dec). Partner Blog recaps on the partnernews board name Ignite GA items and are a good way to spot day-one posts missed earlier (Azure Linux 4).
 - The Microsoft 365 roadmap check through the Microsoft Release Communications connector caught the Copilot Code move to Rolling out before any blog post. Check roadmap items for every row marked "GA December 2026" on each run.
 - When pulling the monitor query out of this file in a script, use `grep -m1 '^New or updated Microsoft product'`; a line-offset sed after "Query:" picked up the code fence instead.
+
+17 December 2026 (run 13)
+- Deep research at pro finished in about 2 minutes with 122 cited pages excluded (12,824 characters). Its one useful lead was a product-area Ignite post (Windows security) whose own aka.ms links pointed to detailed follow-up posts not cited before. When a new Ignite post turns up, resolve its aka.ms "learn more" links (`curl -sI <aka.ms link>` shows the target) and read each linked post; that gave 2 of the 6 rows.
+- The domain-limited follow-up sweep again gave the most official posts (Perception MCP server GA, Agent 365 connected platforms). Keep it each run. Monthly "What's new in Microsoft Intune" posts flag items "announced at Microsoft Ignite" that move to preview or GA; search for the month's post by name.
+- The status sweep after 16 December returned mostly GitHub changelog items with no Ignite link and third-party mirrors; it found nothing new this time. Consider narrowing it with `--include-domains` as well.
+- Run each `parallel-cli` command with its own `-o` path inside the run folder; when several commands are chained with `&` after a single `cd`, only the first runs in that folder.

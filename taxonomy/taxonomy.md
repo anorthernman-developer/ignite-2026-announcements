@@ -142,7 +142,7 @@ Microsoft Perception, Defender, Sentinel, Entra, Purview, Microsoft 365 Backup, 
 Windows 11, Windows 365, Intune and endpoint management.
 
 - Microsoft Intune: Endpoint management, Vulnerability management
-- Windows 11: Agent containment, Copilot on Windows, Platform security
+- Windows 11: Agent containment, Copilot on Windows, Cryptography, Device protection, Identity and sign-in, Platform security
 - Windows 365: Cloud PC, Management, Resilience and frontline
 - Windows 365 Link: Cloud PC devices
 - Windows App: Connection experience
