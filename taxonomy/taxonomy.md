@@ -89,6 +89,7 @@ Azure compute, operations, migration, AI infrastructure, Azure Local, sovereign 
 - Azure Managed Lustre: HPC and AI file system
 - Azure Monitor: AI-assisted operations, Agent observability, Cost efficiency, Monitoring coverage, Observability
 - Azure NetApp Files: File storage
+- Azure Networking: Network infrastructure
 - Azure Resource Manager: Agentic operations
 - Azure SRE Agent: Agentic operations
 - Azure Storage: AI inference and agent state

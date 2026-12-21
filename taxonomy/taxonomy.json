@@ -451,6 +451,12 @@
               ]
             },
             {
+              "name": "Azure Networking",
+              "capability_areas": [
+                "Network infrastructure"
+              ]
+            },
+            {
               "name": "Azure Resource Manager",
               "capability_areas": [
                 "Agentic operations"
