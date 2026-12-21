@@ -2,6 +2,26 @@
 
 All dates and times are UK time (GMT).
 
+## 21 December 2026, 09:30 GMT: run 14, Parallel deep research and monitor sweep
+
+Added (4 announcements, total now 280, all from Ignite)
+- Azure Networking (1): first long-haul Hollow Core Fiber (HCF) route in the US connecting East US and East US 2 in Virginia (installation underway), alongside completion of the 15,000 km European HCF deployment and bidirectional transmission doubling route capacity. Source: Azure Networking Blog, 15 Dec 2026.
+- Microsoft Entra (1): Entra PIM just-in-time sign-in to Azure VMs and Azure Arc-enabled Linux servers from My Access via Azure Bastion, RDP or SSH with Bastion session monitoring and disconnect (public preview, citing Ignite session BRK343), plus redesigned multi-role PIM policies at management group, subscription or resource group scope (limited preview). Source: Microsoft Entra Blog, 15 Dec 2026.
+- Copilot Cowork (2): Accounting in Copilot Cowork generally available with new skills (status change); local browser actions in Microsoft Edge with admin site and user controls, projects in Cowork and Chat, and GPT 6.2 Sol in GCC hosted in Azure Government. Source: Microsoft Learn, What's new in Copilot Cowork, December 2026.
+
+How the run went
+- Deep research ran at high effort (pro processor) through parallel-cli (`trun_249f1a154b184817ab26bd18856e2cb8`) and completed in about 2 minutes 16 seconds. The prompt excluded all 128 source pages cited in scripts/data.py (12,880 characters, no truncation).
+- Five sweeps ran in parallel: three Parallel MCP web searches (monitor, official follow-up, and gap-area/monthly roundups) plus two dated domain-limited parallel-cli sweeps (after 17 Dec and after 15 Dec 2026). The domain-limited follow-up sweep surfaced the Hollow Core Fiber post and the Copilot Cowork Learn what's-new page; the monitor sweep surfaced the Entra PIM deep dive.
+- The Copilot Code roadmap check (571887) showed no change since 16 December (status remains Rolling out).
+- Every new row was verified on its official Microsoft page on 21 December 2026. Raw outputs are in research/parallel/2026-12-21/.
+- Search terms: added Hollow Core Fiber, Entra PIM Azure/Arc VM sign-in, redesigned PIM policies, Accounting in Cowork and Copilot Cowork local browser actions, and noted that Microsoft Learn product what's-new pages (such as learn.microsoft.com/en-us/copilot/cowork/whats-new) catch December GA transitions before blog posts appear.
+
+Checked and not added
+- Mistral Large 4 in Copilot Cowork (Frontier) and Grok generally available across Microsoft Copilot (Microsoft Copilot Blog, 15 Dec 2026): post-Ignite model release with no explicit Ignite 2026 link.
+- Disable Preview Features on the Foundry Project API (Microsoft Foundry Blog, 18 Dec 2026) and Azure Monitor Trace Analytics (Azure Observability Blog, 17 Dec 2026): no Ignite 2026 link.
+- Microsoft Ignite 2026: New Sentinel Connectors Announcement (App Assure, 17 Dec 2026): repost of the November 2026 Sentinel blog already covered.
+- What's new in Azure Monitor at Ignite 2026 and What's new for Viva Engage at Microsoft Ignite 2026 (17 Nov 2026): capabilities already covered in existing rows.
+
 ## 17 December 2026, 09:40 GMT: run 13, Parallel deep research and monitor sweep
 
 Added (6 announcements, total now 276, all from Ignite)
