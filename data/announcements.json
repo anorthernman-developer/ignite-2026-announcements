@@ -1,6 +1,6 @@
 {
   "generated": "2026-12-17",
-  "count": 280,
+  "count": 283,
   "announcements": [
     {
       "id": "IGN26-COP-001",
@@ -2156,7 +2156,7 @@
       "source_url": "https://devblogs.microsoft.com/foundry/whats-new-in-microsoft-foundry-ignite-2026/",
       "secondary_source": "",
       "verification": "Official blog",
-      "related": "IGN26-AI-009;IGN26-AI-019;IGN26-AI-014;IGN26-AI-020;IGN26-AI-021;IGN26-AI-022;IGN26-AI-016;IGN26-AI-024;IGN26-AI-025;IGN26-AI-015;IGN26-AI-023;IGN26-AI-010;IGN26-AI-011;IGN26-AI-012;IGN26-AI-017",
+      "related": "IGN26-AI-009;IGN26-AI-019;IGN26-AI-014;IGN26-AI-028;IGN26-AI-020;IGN26-AI-021;IGN26-AI-022;IGN26-AI-016;IGN26-AI-024;IGN26-AI-025;IGN26-AI-015;IGN26-AI-023;IGN26-AI-010;IGN26-AI-011;IGN26-AI-012;IGN26-AI-017",
       "first_seen": "2026-11-30",
       "last_updated": "2026-11-30"
     },
@@ -2182,7 +2182,7 @@
       "source_url": "https://news.microsoft.com/events/ignite/2026/book-of-news/",
       "secondary_source": "https://azure.microsoft.com/en-us/blog/continuous-improvement-comes-to-microsoft-foundry/",
       "verification": "Book of News",
-      "related": "IGN26-AI-018;IGN26-AI-019;IGN26-AI-014;IGN26-AI-020;IGN26-AI-021;IGN26-AI-022;IGN26-AI-016;IGN26-AI-024;IGN26-AI-025;IGN26-AI-015;IGN26-AI-023;IGN26-AI-010;IGN26-AI-011;IGN26-AI-012;IGN26-AI-017",
+      "related": "IGN26-AI-018;IGN26-AI-019;IGN26-AI-014;IGN26-AI-028;IGN26-AI-020;IGN26-AI-021;IGN26-AI-022;IGN26-AI-016;IGN26-AI-024;IGN26-AI-025;IGN26-AI-015;IGN26-AI-023;IGN26-AI-010;IGN26-AI-011;IGN26-AI-012;IGN26-AI-017",
       "first_seen": "2026-11-18",
       "last_updated": "2026-11-18"
     },
@@ -2208,7 +2208,7 @@
       "source_url": "https://devblogs.microsoft.com/foundry/whats-new-in-microsoft-foundry-ignite-2026/",
       "secondary_source": "",
       "verification": "Official blog",
-      "related": "IGN26-AI-018;IGN26-AI-009;IGN26-AI-014;IGN26-AI-020;IGN26-AI-021;IGN26-AI-022;IGN26-AI-016;IGN26-AI-024;IGN26-AI-025;IGN26-AI-015;IGN26-AI-023;IGN26-AI-010;IGN26-AI-011;IGN26-AI-012;IGN26-AI-017",
+      "related": "IGN26-AI-018;IGN26-AI-009;IGN26-AI-014;IGN26-AI-028;IGN26-AI-020;IGN26-AI-021;IGN26-AI-022;IGN26-AI-016;IGN26-AI-024;IGN26-AI-025;IGN26-AI-015;IGN26-AI-023;IGN26-AI-010;IGN26-AI-011;IGN26-AI-012;IGN26-AI-017",
       "first_seen": "2026-11-30",
       "last_updated": "2026-11-30"
     },
@@ -2234,9 +2234,35 @@
       "source_url": "https://devblogs.microsoft.com/foundry/whats-new-in-foundry-agent-service-at-ignite-2026/",
       "secondary_source": "",
       "verification": "Official blog",
-      "related": "IGN26-AI-018;IGN26-AI-009;IGN26-AI-019;IGN26-AI-020;IGN26-AI-021;IGN26-AI-022;IGN26-AI-016;IGN26-AI-024;IGN26-AI-025;IGN26-AI-015;IGN26-AI-023;IGN26-AI-010;IGN26-AI-011;IGN26-AI-012;IGN26-AI-017",
+      "related": "IGN26-AI-018;IGN26-AI-009;IGN26-AI-019;IGN26-AI-028;IGN26-AI-020;IGN26-AI-021;IGN26-AI-022;IGN26-AI-016;IGN26-AI-024;IGN26-AI-025;IGN26-AI-015;IGN26-AI-023;IGN26-AI-010;IGN26-AI-011;IGN26-AI-012;IGN26-AI-017",
       "first_seen": "2026-11-23",
       "last_updated": "2026-11-23"
+    },
+    {
+      "id": "IGN26-AI-028",
+      "title": "Foundry Browser Automation tool: bring-your-own browser proxy, CAPTCHA management and secure sign-in in preview",
+      "announced_date": "2026-11-17",
+      "event": "Microsoft Ignite 2026",
+      "ignite_scope": "Ignite 2026",
+      "product_family": "AI models and Microsoft Foundry",
+      "product": "Microsoft Foundry",
+      "capability_area": "Agent tools",
+      "announcement_type": "New capability",
+      "status": "Mixed: preview; preview coming soon (profile reuse)",
+      "status_category": "Mixed",
+      "availability": "Now (18 Nov 2026); profile reuse coming soon",
+      "audience": "Developers",
+      "industry": "Cross-industry",
+      "licensing": "",
+      "region": "Not stated",
+      "tags": "foundry;browser automation;proxy;captcha;web bot auth;secure sign-in",
+      "summary": "Alongside general availability of the Browser Automation tool in Foundry Agent Service, Ignite added preview features for enterprise automation: bring your own browser proxy to route cloud-browser traffic through existing proxy infrastructure, with configurable proxy pools for domain-based routing and proxy credentials held in Azure Key Vault with managed identities; CAPTCHA management through Web Bot Auth; and secure sign-in through secret management (preview) and profile reuse (preview, coming soon).",
+      "source_url": "https://devblogs.microsoft.com/foundry/browser-automation-tool-ignite",
+      "secondary_source": "https://devblogs.microsoft.com/foundry/whats-new-in-foundry-agent-service-at-ignite-2026/",
+      "verification": "Official blog",
+      "related": "IGN26-AI-018;IGN26-AI-009;IGN26-AI-019;IGN26-AI-014;IGN26-AI-020;IGN26-AI-021;IGN26-AI-022;IGN26-AI-016;IGN26-AI-024;IGN26-AI-025;IGN26-AI-015;IGN26-AI-023;IGN26-AI-010;IGN26-AI-011;IGN26-AI-012;IGN26-AI-017",
+      "first_seen": "2026-12-17",
+      "last_updated": "2026-12-17"
     },
     {
       "id": "IGN26-AI-020",
@@ -2260,7 +2286,7 @@
       "source_url": "https://devblogs.microsoft.com/foundry/whats-new-in-microsoft-foundry-ignite-2026/",
       "secondary_source": "",
       "verification": "Official blog",
-      "related": "IGN26-AI-018;IGN26-AI-009;IGN26-AI-019;IGN26-AI-014;IGN26-AI-021;IGN26-AI-022;IGN26-AI-016;IGN26-AI-024;IGN26-AI-025;IGN26-AI-015;IGN26-AI-023;IGN26-AI-010;IGN26-AI-011;IGN26-AI-012;IGN26-AI-017",
+      "related": "IGN26-AI-018;IGN26-AI-009;IGN26-AI-019;IGN26-AI-014;IGN26-AI-028;IGN26-AI-021;IGN26-AI-022;IGN26-AI-016;IGN26-AI-024;IGN26-AI-025;IGN26-AI-015;IGN26-AI-023;IGN26-AI-010;IGN26-AI-011;IGN26-AI-012;IGN26-AI-017",
       "first_seen": "2026-11-30",
       "last_updated": "2026-11-30"
     },
@@ -2286,7 +2312,7 @@
       "source_url": "https://devblogs.microsoft.com/foundry/whats-new-in-microsoft-foundry-ignite-2026/",
       "secondary_source": "",
       "verification": "Official blog",
-      "related": "IGN26-AI-018;IGN26-AI-009;IGN26-AI-019;IGN26-AI-014;IGN26-AI-020;IGN26-AI-022;IGN26-AI-016;IGN26-AI-024;IGN26-AI-025;IGN26-AI-015;IGN26-AI-023;IGN26-AI-010;IGN26-AI-011;IGN26-AI-012;IGN26-AI-017",
+      "related": "IGN26-AI-018;IGN26-AI-009;IGN26-AI-019;IGN26-AI-014;IGN26-AI-028;IGN26-AI-020;IGN26-AI-022;IGN26-AI-016;IGN26-AI-024;IGN26-AI-025;IGN26-AI-015;IGN26-AI-023;IGN26-AI-010;IGN26-AI-011;IGN26-AI-012;IGN26-AI-017",
       "first_seen": "2026-11-30",
       "last_updated": "2026-11-30"
     },
@@ -2312,7 +2338,7 @@
       "source_url": "https://devblogs.microsoft.com/foundry/whats-new-in-microsoft-foundry-ignite-2026/",
       "secondary_source": "",
       "verification": "Official blog",
-      "related": "IGN26-AI-018;IGN26-AI-009;IGN26-AI-019;IGN26-AI-014;IGN26-AI-020;IGN26-AI-021;IGN26-AI-016;IGN26-AI-024;IGN26-AI-025;IGN26-AI-015;IGN26-AI-023;IGN26-AI-010;IGN26-AI-011;IGN26-AI-012;IGN26-AI-017",
+      "related": "IGN26-AI-018;IGN26-AI-009;IGN26-AI-019;IGN26-AI-014;IGN26-AI-028;IGN26-AI-020;IGN26-AI-021;IGN26-AI-016;IGN26-AI-024;IGN26-AI-025;IGN26-AI-015;IGN26-AI-023;IGN26-AI-010;IGN26-AI-011;IGN26-AI-012;IGN26-AI-017",
       "first_seen": "2026-11-30",
       "last_updated": "2026-11-30"
     },
@@ -2338,7 +2364,7 @@
       "source_url": "https://devblogs.microsoft.com/foundry/build-once-reuse-across-your-agent-fleet-tools-and-toolboxes-in-foundry/",
       "secondary_source": "",
       "verification": "Official blog",
-      "related": "IGN26-AI-018;IGN26-AI-009;IGN26-AI-019;IGN26-AI-014;IGN26-AI-020;IGN26-AI-021;IGN26-AI-022;IGN26-AI-024;IGN26-AI-025;IGN26-AI-015;IGN26-AI-023;IGN26-AI-010;IGN26-AI-011;IGN26-AI-012;IGN26-AI-017",
+      "related": "IGN26-AI-018;IGN26-AI-009;IGN26-AI-019;IGN26-AI-014;IGN26-AI-028;IGN26-AI-020;IGN26-AI-021;IGN26-AI-022;IGN26-AI-024;IGN26-AI-025;IGN26-AI-015;IGN26-AI-023;IGN26-AI-010;IGN26-AI-011;IGN26-AI-012;IGN26-AI-017",
       "first_seen": "2026-11-24",
       "last_updated": "2026-11-24"
     },
@@ -2364,7 +2390,7 @@
       "source_url": "https://devblogs.microsoft.com/foundry/hosted-agents-foundry-agent-service-ignite-2026/",
       "secondary_source": "",
       "verification": "Official blog",
-      "related": "IGN26-AI-018;IGN26-AI-009;IGN26-AI-019;IGN26-AI-014;IGN26-AI-020;IGN26-AI-021;IGN26-AI-022;IGN26-AI-016;IGN26-AI-025;IGN26-AI-015;IGN26-AI-023;IGN26-AI-010;IGN26-AI-011;IGN26-AI-012;IGN26-AI-017",
+      "related": "IGN26-AI-018;IGN26-AI-009;IGN26-AI-019;IGN26-AI-014;IGN26-AI-028;IGN26-AI-020;IGN26-AI-021;IGN26-AI-022;IGN26-AI-016;IGN26-AI-025;IGN26-AI-015;IGN26-AI-023;IGN26-AI-010;IGN26-AI-011;IGN26-AI-012;IGN26-AI-017",
       "first_seen": "2026-12-01",
       "last_updated": "2026-12-01"
     },
@@ -2390,7 +2416,7 @@
       "source_url": "https://devblogs.microsoft.com/foundry/hosted-agents-on-your-own-aks-public-preview/",
       "secondary_source": "https://devblogs.microsoft.com/foundry/whats-new-in-foundry-agent-service-at-ignite-2026/",
       "verification": "Official blog",
-      "related": "IGN26-AI-018;IGN26-AI-009;IGN26-AI-019;IGN26-AI-014;IGN26-AI-020;IGN26-AI-021;IGN26-AI-022;IGN26-AI-016;IGN26-AI-024;IGN26-AI-015;IGN26-AI-023;IGN26-AI-010;IGN26-AI-011;IGN26-AI-012;IGN26-AI-017",
+      "related": "IGN26-AI-018;IGN26-AI-009;IGN26-AI-019;IGN26-AI-014;IGN26-AI-028;IGN26-AI-020;IGN26-AI-021;IGN26-AI-022;IGN26-AI-016;IGN26-AI-024;IGN26-AI-015;IGN26-AI-023;IGN26-AI-010;IGN26-AI-011;IGN26-AI-012;IGN26-AI-017",
       "first_seen": "2026-12-08",
       "last_updated": "2026-12-08"
     },
@@ -2416,7 +2442,7 @@
       "source_url": "https://devblogs.microsoft.com/foundry/whats-new-in-foundry-agent-service-at-ignite-2026/",
       "secondary_source": "",
       "verification": "Official blog",
-      "related": "IGN26-AI-018;IGN26-AI-009;IGN26-AI-019;IGN26-AI-014;IGN26-AI-020;IGN26-AI-021;IGN26-AI-022;IGN26-AI-016;IGN26-AI-024;IGN26-AI-025;IGN26-AI-023;IGN26-AI-010;IGN26-AI-011;IGN26-AI-012;IGN26-AI-017",
+      "related": "IGN26-AI-018;IGN26-AI-009;IGN26-AI-019;IGN26-AI-014;IGN26-AI-028;IGN26-AI-020;IGN26-AI-021;IGN26-AI-022;IGN26-AI-016;IGN26-AI-024;IGN26-AI-025;IGN26-AI-023;IGN26-AI-010;IGN26-AI-011;IGN26-AI-012;IGN26-AI-017",
       "first_seen": "2026-11-23",
       "last_updated": "2026-11-23"
     },
@@ -2442,7 +2468,7 @@
       "source_url": "https://devblogs.microsoft.com/foundry/whats-new-in-microsoft-foundry-ignite-2026/",
       "secondary_source": "",
       "verification": "Official blog",
-      "related": "IGN26-AI-018;IGN26-AI-009;IGN26-AI-019;IGN26-AI-014;IGN26-AI-020;IGN26-AI-021;IGN26-AI-022;IGN26-AI-016;IGN26-AI-024;IGN26-AI-025;IGN26-AI-015;IGN26-AI-010;IGN26-AI-011;IGN26-AI-012;IGN26-AI-017",
+      "related": "IGN26-AI-018;IGN26-AI-009;IGN26-AI-019;IGN26-AI-014;IGN26-AI-028;IGN26-AI-020;IGN26-AI-021;IGN26-AI-022;IGN26-AI-016;IGN26-AI-024;IGN26-AI-025;IGN26-AI-015;IGN26-AI-010;IGN26-AI-011;IGN26-AI-012;IGN26-AI-017",
       "first_seen": "2026-11-30",
       "last_updated": "2026-11-30"
     },
@@ -2468,7 +2494,7 @@
       "source_url": "https://azure.microsoft.com/en-us/blog/continuous-improvement-comes-to-microsoft-foundry/",
       "secondary_source": "",
       "verification": "Official blog",
-      "related": "IGN26-AI-018;IGN26-AI-009;IGN26-AI-019;IGN26-AI-014;IGN26-AI-020;IGN26-AI-021;IGN26-AI-022;IGN26-AI-016;IGN26-AI-024;IGN26-AI-025;IGN26-AI-015;IGN26-AI-023;IGN26-AI-011;IGN26-AI-012;IGN26-AI-017",
+      "related": "IGN26-AI-018;IGN26-AI-009;IGN26-AI-019;IGN26-AI-014;IGN26-AI-028;IGN26-AI-020;IGN26-AI-021;IGN26-AI-022;IGN26-AI-016;IGN26-AI-024;IGN26-AI-025;IGN26-AI-015;IGN26-AI-023;IGN26-AI-011;IGN26-AI-012;IGN26-AI-017",
       "first_seen": "2026-11-18",
       "last_updated": "2026-11-18"
     },
@@ -2494,7 +2520,7 @@
       "source_url": "https://news.microsoft.com/events/ignite/2026/book-of-news/",
       "secondary_source": "",
       "verification": "Book of News",
-      "related": "IGN26-AI-018;IGN26-AI-009;IGN26-AI-019;IGN26-AI-014;IGN26-AI-020;IGN26-AI-021;IGN26-AI-022;IGN26-AI-016;IGN26-AI-024;IGN26-AI-025;IGN26-AI-015;IGN26-AI-023;IGN26-AI-010;IGN26-AI-012;IGN26-AI-017",
+      "related": "IGN26-AI-018;IGN26-AI-009;IGN26-AI-019;IGN26-AI-014;IGN26-AI-028;IGN26-AI-020;IGN26-AI-021;IGN26-AI-022;IGN26-AI-016;IGN26-AI-024;IGN26-AI-025;IGN26-AI-015;IGN26-AI-023;IGN26-AI-010;IGN26-AI-012;IGN26-AI-017",
       "first_seen": "2026-11-18",
       "last_updated": "2026-11-18"
     },
@@ -2520,7 +2546,7 @@
       "source_url": "https://blogs.microsoft.com/blog/2026/11/17/ignite-2026-building-the-frontier-ecosystem/",
       "secondary_source": "https://techcommunity.microsoft.com/blog/azure-ai-foundry-blog/from-model-choice-to-your-durable-advantage-build-ai-that-keeps-improving/4573609",
       "verification": "Official blog",
-      "related": "IGN26-AI-018;IGN26-AI-009;IGN26-AI-019;IGN26-AI-014;IGN26-AI-020;IGN26-AI-021;IGN26-AI-022;IGN26-AI-016;IGN26-AI-024;IGN26-AI-025;IGN26-AI-015;IGN26-AI-023;IGN26-AI-010;IGN26-AI-011;IGN26-AI-017",
+      "related": "IGN26-AI-018;IGN26-AI-009;IGN26-AI-019;IGN26-AI-014;IGN26-AI-028;IGN26-AI-020;IGN26-AI-021;IGN26-AI-022;IGN26-AI-016;IGN26-AI-024;IGN26-AI-025;IGN26-AI-015;IGN26-AI-023;IGN26-AI-010;IGN26-AI-011;IGN26-AI-017",
       "first_seen": "2026-11-18",
       "last_updated": "2026-11-18"
     },
@@ -2546,7 +2572,7 @@
       "source_url": "https://techcommunity.microsoft.com/blog/azure-ai-foundry-blog/voice-agents-in-microsoft-foundry-agent-service-now-generally-available/4573013",
       "secondary_source": "https://azure.microsoft.com/en-us/blog/continuous-improvement-comes-to-microsoft-foundry/",
       "verification": "Official blog",
-      "related": "IGN26-AI-018;IGN26-AI-009;IGN26-AI-019;IGN26-AI-014;IGN26-AI-020;IGN26-AI-021;IGN26-AI-022;IGN26-AI-016;IGN26-AI-024;IGN26-AI-025;IGN26-AI-015;IGN26-AI-023;IGN26-AI-010;IGN26-AI-011;IGN26-AI-012",
+      "related": "IGN26-AI-018;IGN26-AI-009;IGN26-AI-019;IGN26-AI-014;IGN26-AI-028;IGN26-AI-020;IGN26-AI-021;IGN26-AI-022;IGN26-AI-016;IGN26-AI-024;IGN26-AI-025;IGN26-AI-015;IGN26-AI-023;IGN26-AI-010;IGN26-AI-011;IGN26-AI-012",
       "first_seen": "2026-11-24",
       "last_updated": "2026-11-24"
     },
@@ -3664,9 +3690,35 @@
       "source_url": "https://techcommunity.microsoft.com/blog/integrationsonazureblog/what%E2%80%99s-new-in-logic-apps-automation-at-ignite-2026/4573645",
       "secondary_source": "",
       "verification": "Official blog",
-      "related": "",
+      "related": "IGN26-AZ-073",
       "first_seen": "2026-12-02",
       "last_updated": "2026-12-02"
+    },
+    {
+      "id": "IGN26-AZ-073",
+      "title": "Logic Apps HL7 connector GA, MLLP and MSMQ connectors, hybrid Kubernetes support and unified dashboard in preview",
+      "announced_date": "2026-11-17",
+      "event": "Microsoft Ignite 2026",
+      "ignite_scope": "Ignite 2026",
+      "product_family": "Azure infrastructure and operations",
+      "product": "Azure Logic Apps",
+      "capability_area": "Integration and connectors",
+      "announcement_type": "Mixed",
+      "status": "Mixed: GA and public preview",
+      "status_category": "Mixed",
+      "availability": "Now (17 Nov 2026); HL7 connector rolled out to all production regions",
+      "audience": "Developers",
+      "industry": "Cross-industry",
+      "licensing": "",
+      "region": "Not stated",
+      "tags": "logic apps;hl7;mllp;msmq;hybrid;biztalk;healthcare;dashboard",
+      "summary": "Announced at Ignite: the HL7 connector (Encode HL7 and Decode HL7) is generally available for Logic Apps Standard in all production regions, with HL7 v2.x validation up to v2.6, batch decoding and custom Z segments, aimed at customers moving healthcare interfaces off BizTalk Server. The MLLP connector (public preview, Standard workflows on the hybrid deployment option) receives and sends HL7 messages over MLLP, and a new MSMQ connector (public preview) connects legacy applications. Data Mapper enhancements simplify transformations, Hybrid Logic Apps adds support for RKE2 and Red Hat OpenShift plus DevOps deployment and Integration Account support in semi-connected environments, and a unified dashboard (public preview) monitors and troubleshoots workflow execution for individual logic apps.",
+      "source_url": "https://techcommunity.microsoft.com/blog/integrationsonazureblog/whats-new-in-azure-logic-apps-at-microsoft-ignite-2026/4574191",
+      "secondary_source": "https://techcommunity.microsoft.com/blog/integrationsonazureblog/announcing-hl7-general-availability-and-mllp-connector-public-preview-in-azure-l/4574174",
+      "verification": "Official blog",
+      "related": "IGN26-AZ-041",
+      "first_seen": "2026-12-17",
+      "last_updated": "2026-12-17"
     },
     {
       "id": "IGN26-AZ-055",
@@ -4808,7 +4860,7 @@
       "source_url": "https://news.microsoft.com/events/ignite/2026/book-of-news/",
       "secondary_source": "",
       "verification": "Book of News",
-      "related": "IGN26-DATA-016;IGN26-DATA-017;IGN26-DATA-012;IGN26-DATA-013;IGN26-DATA-008;IGN26-DATA-018;IGN26-DATA-009",
+      "related": "IGN26-DATA-016;IGN26-DATA-017;IGN26-DATA-012;IGN26-DATA-013;IGN26-DATA-008;IGN26-DATA-018;IGN26-DATA-024;IGN26-DATA-009",
       "first_seen": "2026-11-18",
       "last_updated": "2026-11-18"
     },
@@ -4834,7 +4886,7 @@
       "source_url": "https://community.fabric.microsoft.com/blog/fbc_fabricupdatesblogs/fabric-november-2026-feature-summary/5414311",
       "secondary_source": "",
       "verification": "Official blog",
-      "related": "IGN26-DATA-007;IGN26-DATA-017;IGN26-DATA-012;IGN26-DATA-013;IGN26-DATA-008;IGN26-DATA-018;IGN26-DATA-009",
+      "related": "IGN26-DATA-007;IGN26-DATA-017;IGN26-DATA-012;IGN26-DATA-013;IGN26-DATA-008;IGN26-DATA-018;IGN26-DATA-024;IGN26-DATA-009",
       "first_seen": "2026-12-07",
       "last_updated": "2026-12-07"
     },
@@ -4860,7 +4912,7 @@
       "source_url": "https://community.fabric.microsoft.com/blog/fbc_fabricupdatesblogs/fabric-november-2026-feature-summary/5414311",
       "secondary_source": "",
       "verification": "Official blog",
-      "related": "IGN26-DATA-007;IGN26-DATA-016;IGN26-DATA-012;IGN26-DATA-013;IGN26-DATA-008;IGN26-DATA-018;IGN26-DATA-009",
+      "related": "IGN26-DATA-007;IGN26-DATA-016;IGN26-DATA-012;IGN26-DATA-013;IGN26-DATA-008;IGN26-DATA-018;IGN26-DATA-024;IGN26-DATA-009",
       "first_seen": "2026-12-07",
       "last_updated": "2026-12-07"
     },
@@ -4886,7 +4938,7 @@
       "source_url": "https://community.fabric.microsoft.com/blog/fbc_fabricupdatesblogs/fabric-data-warehouse-at-ignite-built-for-ai-era-analytics/5414274",
       "secondary_source": "",
       "verification": "Official blog",
-      "related": "IGN26-DATA-007;IGN26-DATA-016;IGN26-DATA-017;IGN26-DATA-013;IGN26-DATA-008;IGN26-DATA-018;IGN26-DATA-009",
+      "related": "IGN26-DATA-007;IGN26-DATA-016;IGN26-DATA-017;IGN26-DATA-013;IGN26-DATA-008;IGN26-DATA-018;IGN26-DATA-024;IGN26-DATA-009",
       "first_seen": "2026-11-30",
       "last_updated": "2026-11-30"
     },
@@ -4912,7 +4964,7 @@
       "source_url": "https://community.fabric.microsoft.com/blog/fbc_fabricupdatesblogs/fabric-data-warehouse-at-ignite-built-for-ai-era-analytics/5414274",
       "secondary_source": "",
       "verification": "Official blog",
-      "related": "IGN26-DATA-007;IGN26-DATA-016;IGN26-DATA-017;IGN26-DATA-012;IGN26-DATA-008;IGN26-DATA-018;IGN26-DATA-009",
+      "related": "IGN26-DATA-007;IGN26-DATA-016;IGN26-DATA-017;IGN26-DATA-012;IGN26-DATA-008;IGN26-DATA-018;IGN26-DATA-024;IGN26-DATA-009",
       "first_seen": "2026-11-30",
       "last_updated": "2026-11-30"
     },
@@ -4938,7 +4990,7 @@
       "source_url": "https://news.microsoft.com/events/ignite/2026/book-of-news/",
       "secondary_source": "https://azure.microsoft.com/en-us/blog/microsoft-ignite-2026-whats-new-in-azure-the-platform-purpose-built-for-ai/",
       "verification": "Book of News",
-      "related": "IGN26-DATA-007;IGN26-DATA-016;IGN26-DATA-017;IGN26-DATA-012;IGN26-DATA-013;IGN26-DATA-018;IGN26-DATA-009",
+      "related": "IGN26-DATA-007;IGN26-DATA-016;IGN26-DATA-017;IGN26-DATA-012;IGN26-DATA-013;IGN26-DATA-018;IGN26-DATA-024;IGN26-DATA-009",
       "first_seen": "2026-11-18",
       "last_updated": "2026-11-18"
     },
@@ -4964,9 +5016,35 @@
       "source_url": "https://community.fabric.microsoft.com/blog/fbc_fabricupdatesblogs/fabric-november-2026-feature-summary/5414311",
       "secondary_source": "",
       "verification": "Official blog",
-      "related": "IGN26-DATA-007;IGN26-DATA-016;IGN26-DATA-017;IGN26-DATA-012;IGN26-DATA-013;IGN26-DATA-008;IGN26-DATA-009",
+      "related": "IGN26-DATA-007;IGN26-DATA-016;IGN26-DATA-017;IGN26-DATA-012;IGN26-DATA-013;IGN26-DATA-008;IGN26-DATA-024;IGN26-DATA-009",
       "first_seen": "2026-12-07",
       "last_updated": "2026-12-07"
+    },
+    {
+      "id": "IGN26-DATA-024",
+      "title": "Observability for Fabric Apps with coding-agent telemetry exploration",
+      "announced_date": "2026-11-17",
+      "event": "Microsoft Ignite 2026",
+      "ignite_scope": "Ignite 2026",
+      "product_family": "Data and databases",
+      "product": "Microsoft Fabric",
+      "capability_area": "App development",
+      "announcement_type": "New capability",
+      "status": "Public preview",
+      "status_category": "Public preview",
+      "availability": "Now (17 Nov 2026)",
+      "audience": "Developers",
+      "industry": "Cross-industry",
+      "licensing": "",
+      "region": "Not stated",
+      "tags": "fabric apps;observability;application insights;opentelemetry;coding agent",
+      "summary": "Announced at Ignite: every Fabric app gets built-in platform health metrics with no setup (app sign-ins and loads, database queries, storage, Functions and connectors), shown in the app's Metrics view and the Monitoring Hub. In public preview, developers can ask a coding agent to turn on application telemetry, which instruments the frontend with the Microsoft OpenTelemetry Browser Distro and connects the frontend and Functions to a dedicated Application Insights resource, then ask the agent about usage and errors. Coming after Ignite: richer client-side usage charts, platform metrics, logs and traces alongside app telemetry, and proactive alerting and AI-assisted investigation targeted for FabCon US in March 2027.",
+      "source_url": "https://techcommunity.microsoft.com/blog/AzureObservabilityBlog/introducing-observability-in-your-coding-agent-for-fabric-apps/4573853",
+      "secondary_source": "",
+      "verification": "Official blog",
+      "related": "IGN26-DATA-007;IGN26-DATA-016;IGN26-DATA-017;IGN26-DATA-012;IGN26-DATA-013;IGN26-DATA-008;IGN26-DATA-018;IGN26-DATA-009",
+      "first_seen": "2026-12-17",
+      "last_updated": "2026-12-17"
     },
     {
       "id": "IGN26-DATA-009",
@@ -4990,7 +5068,7 @@
       "source_url": "https://news.microsoft.com/events/ignite/2026/book-of-news/",
       "secondary_source": "https://community.fabric.microsoft.com/blog/fbc_fabricupdatesblogs/microsoft-fabric-is-fueling-frontier-transformation/5422989",
       "verification": "Book of News",
-      "related": "IGN26-DATA-007;IGN26-DATA-016;IGN26-DATA-017;IGN26-DATA-012;IGN26-DATA-013;IGN26-DATA-008;IGN26-DATA-018",
+      "related": "IGN26-DATA-007;IGN26-DATA-016;IGN26-DATA-017;IGN26-DATA-012;IGN26-DATA-013;IGN26-DATA-008;IGN26-DATA-018;IGN26-DATA-024",
       "first_seen": "2026-11-18",
       "last_updated": "2026-11-18"
     },

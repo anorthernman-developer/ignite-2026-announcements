@@ -84,7 +84,7 @@ Azure compute, operations, migration, AI infrastructure, Azure Local, sovereign 
 - Azure Kubernetes Service: Developer tools, GPU, Networking, Node lifecycle, Sandboxing, Security
 - Azure Linux: Operating system
 - Azure Local: Confidential computing, Sovereign and hybrid
-- Azure Logic Apps: Automation
+- Azure Logic Apps: Automation, Integration and connectors
 - Azure Machine Configuration: Governance
 - Azure Managed Lustre: HPC and AI file system
 - Azure Monitor: AI-assisted operations, Agent observability, Cost efficiency, Monitoring coverage, Observability

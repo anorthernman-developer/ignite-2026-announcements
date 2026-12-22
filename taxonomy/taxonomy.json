@@ -419,7 +419,8 @@
             {
               "name": "Azure Logic Apps",
               "capability_areas": [
-                "Automation"
+                "Automation",
+                "Integration and connectors"
               ]
             },
             {
