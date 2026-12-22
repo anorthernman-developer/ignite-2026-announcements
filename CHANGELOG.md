@@ -2,6 +2,28 @@
 
 All dates and times are UK time (GMT).
 
+## 22 December 2026, 09:30 GMT: run 15, Parallel deep research and monitor sweep
+
+Added (3 announcements, total now 283, all from Ignite)
+- Azure Logic Apps (1): HL7 connector generally available for Logic Apps Standard in all production regions, MLLP connector in public preview for hybrid Standard workflows, new MSMQ connector in public preview, Data Mapper enhancements, Hybrid Logic Apps support for RKE2 and Red Hat OpenShift, and a unified dashboard for individual logic apps in public preview. Sources: Azure Integration Services Blog, What's new in Azure Logic Apps at Microsoft Ignite 2026, and the HL7 and MLLP post, both 17 Nov 2026.
+- Microsoft Fabric (1): observability for Fabric Apps, with built-in platform health metrics and, in public preview, application telemetry that developers turn on and explore through a coding agent backed by Application Insights. Source: Azure Observability Blog, 17 Nov 2026.
+- Microsoft Foundry (1): Browser Automation tool preview features added at Ignite, bring-your-own browser proxy, CAPTCHA management through Web Bot Auth, secret management and profile reuse (coming soon). Source: Microsoft Foundry Blog, 18 Nov 2026.
+
+How the run went
+- Deep research ran at high effort (pro processor) through parallel-cli (`trun_249f1a154b184817b17b36310f9d44b5`) and completed in about 2 minutes. The prompt excluded all 131 source pages cited in scripts/data.py (13,396 characters, no truncation). The run 14 prompt file turned out to be cut off mid-sentence before the exclusion list, so run 15 restored the full closing paragraph from the run 13 prompt.
+- Five sweeps ran with parallel-cli search: the monitor query, a dated follow-up sweep (after 18 Dec), a gap-area sweep, a status sweep (after 19 Dec) and a Copilot Code GA check. The deep research surfaced the Logic Apps and Foundry Browser Automation posts; the monitor sweep surfaced the Fabric Apps observability post.
+- The Copilot Code roadmap check (571887) showed no change since 16 December (status remains Rolling out). No official Microsoft blog or Learn page announcing Copilot Code GA was found.
+- No status change to an Ignite 2026 announcement dated after 21 December 2026 was confirmed on an official Microsoft page.
+- Every new row was verified on its official Microsoft page on 22 December 2026. Outputs are in research/parallel/2026-12-22/.
+- Search terms: added Logic Apps HL7 MLLP MSMQ, Fabric Apps observability coding agent and Foundry browser automation proxy CAPTCHA, and noted that Ignite-day product posts not linked from the Book of News can still turn up in the monitor sweep weeks later.
+
+Checked and not added
+- Copilot for Government: Model Update, Personalized Responses, Stronger Meetings, Clearer Insights (Public Sector Blog, 21 Dec 2026): government cloud rollout update; GPT 6.2 Sol in Cowork for GCC is already covered, and the other rollouts have no explicit Ignite 2026 link.
+- Partner Blog, 2026: Celebrating partner achievements (18 Dec 2026) and December 2026 Partner Center announcements: partner benefits at Ignite already covered; no new Ignite item.
+- Azure SRE Agent FinOps plugin (Apps on Azure Blog, 19 Dec 2026): early preview, no Ignite 2026 link.
+- Ignite 2026 recap: building AI agents that work with your team (Microsoft 365 Developer Blog, 16 Dec 2026), the Teams October to December 2026 roundup, the Viva Glint December newsletter and the Windows 365 November recap: already covered or no Ignite announcement.
+- December entries on the Windows 365, Azure Virtual Desktop and Microsoft Fabric Learn what's-new pages: no Ignite 2026 link.
+
 ## 21 December 2026, 09:30 GMT: run 14, Parallel deep research and monitor sweep
 
 Added (4 announcements, total now 280, all from Ignite)

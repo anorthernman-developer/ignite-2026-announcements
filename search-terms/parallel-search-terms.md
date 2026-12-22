@@ -27,7 +27,7 @@ Build a complete, de-duplicated catalogue of product and service announcements m
 Exclude items already listed in https://github.com/anorthernman-developer/ignite-2026-announcements/blob/main/LLM.TXT and report only announcements or status changes not in that file.
 ```
 
-Runs 5 to 7 worked better when the last line was replaced with an explicit list of the source URLs already cited in scripts/data.py, plus a request for status changes since the previous run and for post-event "What's new" roundups; run 7 also asked for monthly product roundups and GCC or GCC High rollouts. See research/parallel/2026-12-21/prompt.txt for the latest version (21 December 2026; the URL list is regenerated from scripts/data.py with the same shortening each run) and research/parallel/2026-12-15/prompt.txt for 15 December 2026, which lists the cited URLs in a shortened form (https://, www. and /en-us/ dropped, techcommunity slugs cut to the board and numeric post id) so the prompt stays under the 15,000-character limit; research/parallel/2026-12-14/prompt.txt for 14 December 2026 (and research/parallel/2026-12-08/prompt.txt for 8 December), which also asks for December GA of Ignite previews, Learn "What's new" pages, roadmap or Message center posts, and Ignite follow-up posts for the areas still marked as gaps.
+Runs 5 to 7 worked better when the last line was replaced with an explicit list of the source URLs already cited in scripts/data.py, plus a request for status changes since the previous run and for post-event "What's new" roundups; run 7 also asked for monthly product roundups and GCC or GCC High rollouts. See research/parallel/2026-12-22/prompt.txt for the latest version (22 December 2026; the URL list is regenerated from scripts/data.py with the same shortening each run) and research/parallel/2026-12-15/prompt.txt for 15 December 2026, which lists the cited URLs in a shortened form (https://, www. and /en-us/ dropped, techcommunity slugs cut to the board and numeric post id) so the prompt stays under the 15,000-character limit; research/parallel/2026-12-14/prompt.txt for 14 December 2026 (and research/parallel/2026-12-08/prompt.txt for 8 December), which also asks for December GA of Ignite previews, Learn "What's new" pages, roadmap or Message center posts, and Ignite follow-up posts for the areas still marked as gaps.
 
 Run it as an asynchronous task so high effort does not time out: `parallel-cli research run -f prompt.txt --processor pro --text --no-wait --json`, then `parallel-cli research poll <run_id> --timeout 1200 -o deep-research-pro`.
 
@@ -259,6 +259,13 @@ Use these as Parallel web_search queries (3 to 6 words each) or as Monitor keywo
 - Windows Hello passwordless web sign-in hybrid joined Ignite 2026
 - IAKerb remote lock BitLocker TPM PIN Pluton Key Storage Provider
 
+### Added 22 December 2026 (run 15)
+- What's new in Azure Logic Apps at Microsoft Ignite 2026 (integrationsonazureblog, 17 Nov)
+- HL7 connector GA MLLP connector Logic Apps healthcare
+- MSMQ connector Logic Apps public preview
+- Observability for Fabric Apps coding agent Application Insights
+- Foundry Browser Automation bring your own proxy CAPTCHA Web Bot Auth
+
 ## 4. Objectives (for Parallel objective fields)
 
 - Find official Microsoft announcements from Ignite 2026 for <product>, with release status, availability date and source URL.
@@ -346,3 +353,10 @@ Use these as Parallel web_search queries (3 to 6 words each) or as Monitor keywo
 - The dated domain-limited follow-up sweep (`--after-date 2026-12-15`) again produced the highest-yield official leads, surfacing both the Azure Networking Hollow Core Fiber post (explicitly tied to an Ignite 2026 announcement) and the Microsoft Learn `What's new in Copilot Cowork` page.
 - Microsoft Learn product what's-new pages (`learn.microsoft.com/en-us/copilot/cowork/whats-new`, `learn.microsoft.com/en-us/intune/whats-new`, `learn.microsoft.com/en-us/microsoft-copilot-studio/whats-new`) catch December GA transitions (such as Accounting in Cowork GA and GPT 6.2 Sol in GCC) that do not always get a dedicated blog post; include them in the follow-up sweep.
 - Added terms: Hollow Core Fiber East US, Entra PIM Azure Arc VM My Access, redesigned PIM policies, Accounting in Cowork GA, Cowork local browser actions Edge.
+
+22 December 2026 (run 15)
+- The run 14 prompt saved in research/parallel/2026-12-21/prompt.txt was cut off mid-sentence ("...published after Ignite (networking, ") where the exclusion header begins, although the changelog said no truncation. Check that the prompt text before the exclusion list ends with a complete sentence before each run. Run 15 restored the closing paragraph from the run 13 prompt.
+- Deep research at pro via parallel-cli (`research run --no-wait`, then `poll`) finished in about 2 minutes with 131 cited pages excluded (13,396 characters). It found two Ignite-day posts not cited before (the Logic Apps Ignite roundup and the Foundry Browser Automation Ignite post), so pro deep research is still worth running for older gaps, not only for new posts.
+- The monitor query returned mostly cited Ignite-week pages but also the Fabric Apps observability post from 17 November, which earlier runs had not reviewed. Compare every monitor result, including undated or Ignite-week pages, against scripts/data.py rather than only looking at recent dates.
+- Dated sweeps after 18 and 19 December returned mostly index, tag and Learn what's-new pages. Learn what's-new pages (Windows 365, Azure Virtual Desktop, Fabric, Copilot Cowork) showed December releases but none tied to Ignite 2026 this time.
+- Added terms: Logic Apps HL7 MLLP MSMQ, Fabric Apps observability coding agent, Foundry Browser Automation proxy CAPTCHA.
