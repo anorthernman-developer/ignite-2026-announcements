@@ -112,8 +112,12 @@ Microsoft Fabric, Power BI and Azure databases (HorizonDB, SQL, Cosmos DB, Docum
 - Azure HorizonDB: Databases
 - Azure Managed Redis: Databases
 - Azure SQL: Databases
+- Data API builder and SqlPackage: Developer tools
+- MSSQL extension for Visual Studio Code: Developer tools
 - Microsoft Fabric: App development, Data agents, Data engineering, Data warehouse, Database management, Databases, Dataflow Gen2
 - Power BI: Data apps, Semantic layer
+- SQL Server Management Studio (SSMS): Developer tools
+- SQL Server and Fabric SQL: Databases
 
 ### Developer tools and GitHub
 

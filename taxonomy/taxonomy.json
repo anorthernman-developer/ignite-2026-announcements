@@ -576,6 +576,18 @@
               ]
             },
             {
+              "name": "Data API builder and SqlPackage",
+              "capability_areas": [
+                "Developer tools"
+              ]
+            },
+            {
+              "name": "MSSQL extension for Visual Studio Code",
+              "capability_areas": [
+                "Developer tools"
+              ]
+            },
+            {
               "name": "Microsoft Fabric",
               "capability_areas": [
                 "App development",
@@ -592,6 +604,18 @@
               "capability_areas": [
                 "Data apps",
                 "Semantic layer"
+              ]
+            },
+            {
+              "name": "SQL Server Management Studio (SSMS)",
+              "capability_areas": [
+                "Developer tools"
+              ]
+            },
+            {
+              "name": "SQL Server and Fabric SQL",
+              "capability_areas": [
+                "Databases"
               ]
             }
           ]
