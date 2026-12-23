@@ -27,7 +27,7 @@ Build a complete, de-duplicated catalogue of product and service announcements m
 Exclude items already listed in https://github.com/anorthernman-developer/ignite-2026-announcements/blob/main/LLM.TXT and report only announcements or status changes not in that file.
 ```
 
-Runs 5 to 7 worked better when the last line was replaced with an explicit list of the source URLs already cited in scripts/data.py, plus a request for status changes since the previous run and for post-event "What's new" roundups; run 7 also asked for monthly product roundups and GCC or GCC High rollouts. See research/parallel/2026-12-22/prompt.txt for the latest version (22 December 2026; the URL list is regenerated from scripts/data.py with the same shortening each run) and research/parallel/2026-12-15/prompt.txt for 15 December 2026, which lists the cited URLs in a shortened form (https://, www. and /en-us/ dropped, techcommunity slugs cut to the board and numeric post id) so the prompt stays under the 15,000-character limit; research/parallel/2026-12-14/prompt.txt for 14 December 2026 (and research/parallel/2026-12-08/prompt.txt for 8 December), which also asks for December GA of Ignite previews, Learn "What's new" pages, roadmap or Message center posts, and Ignite follow-up posts for the areas still marked as gaps.
+Runs 5 to 7 worked better when the last line was replaced with an explicit list of the source URLs already cited in scripts/data.py, plus a request for status changes since the previous run and for post-event "What's new" roundups; run 7 also asked for monthly product roundups and GCC or GCC High rollouts. See research/parallel/2026-12-23/prompt.txt for the latest version (23 December 2026; the URL list is regenerated from scripts/data.py with the same shortening each run) and research/parallel/2026-12-15/prompt.txt for 15 December 2026, which lists the cited URLs in a shortened form (https://, www. and /en-us/ dropped, techcommunity slugs cut to the board and numeric post id) so the prompt stays under the 15,000-character limit; research/parallel/2026-12-14/prompt.txt for 14 December 2026 (and research/parallel/2026-12-08/prompt.txt for 8 December), which also asks for December GA of Ignite previews, Learn "What's new" pages, roadmap or Message center posts, and Ignite follow-up posts for the areas still marked as gaps.
 
 Run it as an asynchronous task so high effort does not time out: `parallel-cli research run -f prompt.txt --processor pro --text --no-wait --json`, then `parallel-cli research poll <run_id> --timeout 1200 -o deep-research-pro`.
 
@@ -94,6 +94,12 @@ Use these as Parallel web_search queries (3 to 6 words each) or as Monitor keywo
 - Power BI custom data apps preview
 - Azure SQL Database container preview
 - Cosmos DB managed MCP server
+- SSMS GitHub Copilot BYOM Foundry Local
+- MSSQL VS Code Query Performance Dashboard
+- Data API builder CLI redeploy
+- SqlPackage 170.6 Ignite
+- Azure SQL Managed Instance Next-gen GP zone-redundant
+- SQL Server 2025 Ubuntu 26.04 Delos Cloud
 
 ### Developer and GitHub
 - Microsoft Copilot SDK 2.0
@@ -360,3 +366,9 @@ Use these as Parallel web_search queries (3 to 6 words each) or as Monitor keywo
 - The monitor query returned mostly cited Ignite-week pages but also the Fabric Apps observability post from 17 November, which earlier runs had not reviewed. Compare every monitor result, including undated or Ignite-week pages, against scripts/data.py rather than only looking at recent dates.
 - Dated sweeps after 18 and 19 December returned mostly index, tag and Learn what's-new pages. Learn what's-new pages (Windows 365, Azure Virtual Desktop, Fabric, Copilot Cowork) showed December releases but none tied to Ignite 2026 this time.
 - Added terms: Logic Apps HL7 MLLP MSMQ, Fabric Apps observability coding agent, Foundry Browser Automation proxy CAPTCHA.
+
+23 December 2026 (run 16)
+- Synchronous Parallel MCP `web_research` at high effort timed out again (MCP -32001), confirming that async `parallel-cli research run --no-wait` + `poll` remains necessary for pro runs. The pro run (`trun_249f1a154b1848179ef9d0863273523c`) finished in 1 minute 30 seconds with 133 cited pages excluded (13,531 characters).
+- Year-in-review posts on `devblogs.microsoft.com` (such as the Microsoft SQL Year in Review of 10 December 2026) are high-yield leads because they link back to uncited Ignite 2026 product-team roundups and record post-Ignite GA dates (such as SqlPackage 170.6 GA on 24 November 2026).
+- Four Parallel MCP `web_search` sweeps ran cleanly alongside the async deep research and checked the monitor query, dated status changes, gap areas and Copilot Code GA.
+- Added terms: SSMS GitHub Copilot BYOM Foundry Local, MSSQL VS Code Query Performance Dashboard, Data API builder CLI redeploy, SqlPackage 170.6 Ignite, Azure SQL Managed Instance Next-gen GP zone-redundant, SQL Server 2025 Ubuntu 26.04 Delos Cloud.

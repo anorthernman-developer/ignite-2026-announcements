@@ -2,6 +2,23 @@
 
 All dates and times are UK time (GMT).
 
+## 23 December 2026, 09:35 GMT: run 16, Parallel deep research and monitor sweep
+
+Added (5 announcements, total now 288, all from Ignite)
+- SQL Server Management Studio (SSMS) (1): GitHub Copilot Bring Your Own Model (BYOM) including Foundry Local, local Azure SQL Database container creation, Hot Exit and improved BACPAC/DACPAC wizards in preview, plus Fabric Database Hub integration including Fabric SQL database creation (GA). Sources: Azure SQL Dev Corner Ignite 2026 roundup (16 Nov 2026) and Microsoft SQL Year in Review (10 Dec 2026).
+- MSSQL extension for Visual Studio Code (1): v1.48 Query Performance Dashboard (preview), Local-to-Cloud Deployment Wizard (public preview), Object Explorer Database Hub launch and Query Results Grid GA. Sources: Azure SQL Dev Corner (16 Nov and 10 Dec 2026).
+- Data API builder and SqlPackage (1): Data API builder in-place redeploy and local CLI execution as an alternative to Docker, expanded Azure SQL Dev Hub preview, and SqlPackage 170.6 (previewed at Ignite, GA 24 Nov 2026). Sources: Azure SQL Dev Corner (16 Nov and 10 Dec 2026).
+- Azure SQL (1): Managed Instance zone-redundant Next-gen General Purpose tier GA, PITR (>7 days) and LTR backup immutability (public preview) and Azure Migrate Runbooks (preview); Azure SQL Database regex dynamic data masking, AES TDE customer-managed keys and built-in fuzzy string matching GA, plus TDE scan suspend/resume, database-level managed identity, Fabric Activator alerts and Modernize CLI (App+DB). Sources: Azure SQL Dev Corner (16 Nov and 10 Dec 2026).
+- SQL Server and Fabric SQL (1): SQL Server 2025 on Ubuntu 26.04 LTS and Arc-enabled SQL Server Best Practices Assessment v2 (public preview), SQL Server on Azure VMs in Germany's Delos Cloud, and Fabric SQL PITR for deleted databases and smaller max vCore options (GA). Sources: Azure SQL Dev Corner (16 Nov and 10 Dec 2026).
+
+How the run went
+- Deep research ran at high effort (pro processor) through `parallel-cli` (`trun_249f1a154b1848179ef9d0863273523c`) and completed in about 1 minute 30 seconds after synchronous Parallel MCP `web_research` timed out. The prompt excluded all 133 source pages cited in `scripts/data.py` (13,531 characters, no truncation).
+- Four sweeps ran via the Parallel MCP `web_search` tool: the monitor query, a dated follow-up and status sweep, a gap-area sweep, and a Copilot Code GA and licensing sweep.
+- Deep research surfaced the official Microsoft SQL Year in Review (10 December 2026), which led directly to the uncited official Ignite 2026 SQL roundup (`whats-new-across-microsoft-sql-at-microsoft-ignite-2026`).
+- The Copilot Code roadmap check (571887) showed no change since 16 December (status remains Rolling out). No official Microsoft blog or Learn page announcing Copilot Code GA was found after 22 December 2026.
+- No status change to an Ignite 2026 announcement dated after 22 December 2026 was confirmed on an official Microsoft page.
+- Saved outputs under `research/parallel/2026-12-23/`, updated `search-terms/parallel-search-terms.md` and pushed `scripts/data.py` to trigger the GitHub Actions workflow rebuilding `data/announcements.xlsx`, `data/announcements.csv`, `data/announcements.json`, `LLM.TXT` and `taxonomy/`.
+
 ## 22 December 2026, 09:30 GMT: run 15, Parallel deep research and monitor sweep
 
 Added (3 announcements, total now 283, all from Ignite)
