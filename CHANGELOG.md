@@ -2,6 +2,20 @@
 
 All dates and times are UK time (GMT).
 
+## 24 December 2026, 09:25 GMT: run 17, Parallel deep research and monitor sweep
+
+Added (2 announcements, total now 290, all from Ignite)
+- Kubernetes Center (1): Multicluster update and insights (upgrade blockers and integrated Fleet Manager update runs), Monitoring insights (not-ready nodes, failed or pending pods and Container Logs or Managed Prometheus coverage gaps) and Fleet-backed Resource Placement planned for Ignite. Source: Azure Infrastructure Blog Ignite 2026 post (16 Nov 2026).
+- Kubernetes Center / AI Manager on AKS (1): AI Manager on AKS preview for deploying catalogue models to new or existing AKS clusters with endpoint testing, deployment or namespace cost tracking and inference and GPU metrics. Source: Azure Infrastructure Blog Ignite 2026 post (16 Nov 2026).
+
+How the run went
+- Deep research ran at high effort (pro processor) through `parallel-cli` (`trun_249f1a154b1848179470ce6cecfe2cce`) and completed in about 1 minute 30 seconds. The prompt excluded all 137 source pages cited in `scripts/data.py` (13,820 characters, no truncation).
+- Four sweeps ran via the Parallel MCP `web_search` tool: the monitor query, a dated follow-up and December GA status sweep, a gap-area and year-in-review sweep, and a Copilot Code GA and licensing sweep.
+- Deep research surfaced the uncited official Azure Infrastructure Blog post on Kubernetes Center at Ignite 2026 (`4569688`, 16 November 2026).
+- The Copilot Code roadmap check (571887) showed no change since 16 December (status remains Rolling out). No official Microsoft blog or Learn page announcing Copilot Code GA was found after 23 December 2026.
+- No status change to an Ignite 2026 announcement dated after 23 December 2026 was confirmed on an official Microsoft page.
+- Saved outputs under `research/parallel/2026-12-24/`, updated `scripts/data.py`, `search-terms/parallel-search-terms.md` and `CHANGELOG.md`; pushing `scripts/data.py` triggers the GitHub Actions workflow to rebuild `data/announcements.xlsx`, `data/announcements.csv`, `data/announcements.json`, `LLM.TXT` and `taxonomy/`.
+
 ## 23 December 2026, 09:35 GMT: run 16, Parallel deep research and monitor sweep
 
 Added (5 announcements, total now 288, all from Ignite)
