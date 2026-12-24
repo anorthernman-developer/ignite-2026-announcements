@@ -98,6 +98,7 @@ Azure compute, operations, migration, AI infrastructure, Azure Local, sovereign 
 - Azure Workload Center: SAP and Oracle
 - Azure confidential computing: Confidential computing
 - Azure resiliency: Resilience
+- Kubernetes Center: AI infrastructure, Multi-cluster
 - Microsoft Sovereign Cloud: Sovereignty
 - Windows Server: Server OS
 

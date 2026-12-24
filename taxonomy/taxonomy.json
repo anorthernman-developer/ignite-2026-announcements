@@ -511,6 +511,13 @@
               ]
             },
             {
+              "name": "Kubernetes Center",
+              "capability_areas": [
+                "AI infrastructure",
+                "Multi-cluster"
+              ]
+            },
+            {
               "name": "Microsoft Sovereign Cloud",
               "capability_areas": [
                 "Sovereignty"
