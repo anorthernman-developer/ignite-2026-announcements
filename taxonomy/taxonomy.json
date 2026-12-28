@@ -538,7 +538,15 @@
             {
               "name": "Azure Cosmos DB",
               "capability_areas": [
-                "Databases"
+                "Databases",
+                "Scale and security",
+                "Search"
+              ]
+            },
+            {
+              "name": "Azure Database for MySQL",
+              "capability_areas": [
+                "Storage and resilience"
               ]
             },
             {

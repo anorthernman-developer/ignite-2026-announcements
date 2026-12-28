@@ -1,0 +1,266 @@
+{
+  "run_id": "trun_249f1a154b1848178360e81a651f949b",
+  "interaction_id": "trun_249f1a154b1848178360e81a651f949b",
+  "result_url": "https://platform.parallel.ai/play/deep-research/trun_249f1a154b1848178360e81a651f949b",
+  "status": "completed",
+  "output": {
+    "basis": [
+      {
+        "field": "answer",
+        "reasoning": "Microsoft\u2019s MySQL and Azure Compute posts describe the two candidate announcements, their statuses, pricing and prerequisites. The Compute page has conflicting publication dates, and the overlap check did not establish absence from every excluded source. Microsoft Learn describes the gradual Copilot Code rollout, while an independently operated archive reproduces a dated administrative message about its general-availability rollout. Microsoft\u2019s Foundry update establishes the earlier AKS public preview. The Teams developer recap and manufacturing article explain why follow-up coverage does not automatically constitute a new, non-duplicate announcement.",
+        "citations": [
+          {
+            "url": "https://techcommunity.microsoft.com/blog/adformysql/announcing-premium-ssd-v2-for-azure-database-for-mysql---public-preview-at-ignit/4567119",
+            "excerpts": [
+              "# Announcing Premium SSD v2 for Azure Database for MySQL - Public Preview at Ignite 2026",
+              "[Vandhana_Mehta's avatar](https://techcommunity.microsoft.com/users/vandhana_mehta/1371322)",
+              "[Vandhana_Mehta](https://techcommunity.microsoft.com/users/vandhana_mehta/1371322)",
+              "Icon for Microsoft rank Microsoft",
+              "Nov 17, 2026",
+              "We\u2019re excited to introduce **Premium SSD v2 (Managed Disk)** support for [Azure Database for MySQL](https://learn.microsoft.com/en-us/azure/mysql/flexible-server/overview) in Public Preview. This new storage option offers greater control over database storage performance and capacity, helping optimize price-performance for a wide range of MySQL workloads.",
+              "As application workloads evolve, performance requirements can increase without a corresponding need for additional storage capacity. Premium SSD v2 offers the flexibility to independently configure storage capacity, input/output operations per second (IOPS), and throughput. This capability enables precise performance tuning to meet changing workload demands while optimizing resource utilization and cost.",
+              "### What is Premium SSD v2?",
+              "[Premium SSD v2](https://azure.microsoft.com/en-us/blog/azure-premium-ssd-v2-disk-storage-in-preview/) is a next-generation Azure managed disk offering designed for performance-sensitive workloads. Its integration with Azure Database for MySQL s erver enables greater flexibility in storage configuration, allowing resources to be tailored to application performance requirements. Key benefits are listed below:",
+              "_Premium SSD v2 key benefits: flexible capacity, high performance, independent and dynamic scaling, cost optimization, included baseline performance, enterprise reliability, and faster management operations, including restores using instance snapshots._",
+              "### Modernization of the Compute and Storage Stack",
+              "Azure Database for MySQL is moving to a modern compute and storage platform built on **Premium SSD v2** , with a gradual move away from Premium File Share (PFS).",
+              "* Premium SSD v2 supports the latest General Purpose and Memory Optimized V6 compute families. It allows storage capacity, IOPS, and throughput to be configured independently, making it easier to meet different workload needs.",
+              "* _The foundation for what's next_ - All next-generation compute families for Azure Database for MySQL will use Premium SSD v2, establishing a consistent, flexible foundation for future workloads. For workloads that need even higher storage performance, [**Ultra Disk**](https://learn.microsoft.com/en-us/azure/virtual-machines/disks-types) will provide another option. Together, these changes will modernize the platform and support future workload needs as we gradually move away from Premium File Share (PFS).",
+              "### Quick glance at Azure MySQL with Premium File Share vs Premium SSD v2",
+              "Premium SSD v2 lets you set storage capacity, IOPS and throughput independently, unlike Premium File Share (PFS). You can g et the performance your workload needs without over-provisioning storage. Each Premium SSD v2 disk supports up to **80,000 IOPS** and **2,000 MB/s** . Actual MySQL performance depends on your compute SKU, storage configuration and workload.",
+              "In internal out-of-box (OOB) TPCC benchmarks, conducted without additional tuning, Azure Database for MySQL on Premium SSD v2 delivered approximately 53-65% higher NOPM than Azure Database for MySQL on Premium File Share (PFS) with Accelerated Logs (AL) enabled across 128-512 virtual users in TPC-C HammerDB tests. These results demonstrate a significant improvement in transaction throughput for the workloads tested.",
+              "Both configurations were tested with HammerDB under similar operating conditions: comparable memory-optimized compute, the same database size and the same workload. Premium SSD v2 delivered 52\u201365% higher NOPM and TPM, and the gap widened as concurrency increased.",
+              "### How to Deploy Azure Database for MySQL with Premium SSD v2",
+              "1. In the Azure portal, when you create an Azure Database for MySQL server, from the **Compute + storage** section click **Configure Server.**",
+              "2. Go to the **Storage** section, select **Storage type,** and choose **Premium SSD v2.**",
+              "3. Provide your desired disk size for **Storage size (in GiB).**",
+              "4. Select your **IOPS** as per your workload requirements. By default, 3000 IOPS are included free of cost for all premium SSD v2 disks.",
+              "5. Provide your **Throughput** details. By default, 125Mib/Sec throughput is included free of cost for all premium SSD v2 disks.",
+              "6. Click **Save** .",
+              "### Billing",
+              "Premium SSD v2 disks are billed hourly based on the provisioned capacity, IOPS, and throughput. Let us take an example of a disk that you provision with 200 GiB capacity, 7,000 IOPS, and 250 MBPS throughput.",
+              "* Premium SSD v2 is billed per GiB of the provisioned capacity. Hence, you will be charged for 200 GiB of the provisioned capacity.",
+              "* The disk is billed for any additional IOPS provisioned over the free baseline of 3,000 IOPS. In this case, since you provisioned 7,000 IOPS, you will be billed for the additional 4,000 IOPS.",
+              "* The disk is billed for any additional throughput over the free baseline throughput of 125 MBPS. In this case, since you provisioned 250 MBPS throughput, you will be billed for an additional 125 MBPS throughput.",
+              "For additional details, refer [Azure Pricing Calculator](https://azure.microsoft.com/en-us/pricing/calculator/) .",
+              "### Getting Started:",
+              "Excited to experience the unmatched power of Premium SSD v2? Dive into our official documentation to explore all the features, region availability, and early preview limitations. We are always here to assist you on your journey.",
+              "* To learn even more about our Azure Database for MySQL service, see the [documentation.](https://learn.microsoft.com/en-us/azure/mysql/flexible-server/overview)"
+            ],
+            "title": "Announcing Premium SSD v2 for Azure Database for MySQL - Public Preview at Ignite 2026 | Microsoft Community Hub"
+          },
+          {
+            "url": "https://techcommunity.microsoft.com/blog/azurecompute/public-preview-azure-compute--spot-plus/4573059",
+            "excerpts": [
+              "# Public Preview: Azure Compute -Spot plus",
+              "[chetanchanda's avatar](https://techcommunity.microsoft.com/users/chetanchanda/3753884)",
+              "[chetanchanda](https://techcommunity.microsoft.com/users/chetanchanda/3753884)",
+              "Icon for Microsoft rank Microsoft",
+              "Nov 17, 2026",
+              "We\u2019re excited to announce the public preview of Azure Compute Spot plus, an enhanced tier of Azure Spot VMs that brings greater runtime consistency and earlier eviction signals to interruption-tolerant workloads. These capabilities give workloads more time to prepare and adapt as capacity conditions change.",
+              "Standard Spot remains a great fit for highly resilient workloads focused on maximizing savings. For workloads that value greater predictability and additional time to respond to interruptions, Spot plus delivers an enhanced experience over Standard Spot.",
+              "#### **Key Spot plus capabilities**",
+              "##### **Improved runtime**",
+              "Spot plus is designed to deliver better runtime than standard Spot VMs, while remaining evictable.",
+              "##### **Billing protection for early eviction**",
+              "If Azure evicts a Spot plus VM to reclaim capacity within the first 60 minutes, you are not charged for that VM's usage.",
+              "##### **Earlier eviction notice**",
+              "Spot plus provides up to 2 minutes of eviction notice giving workloads time to checkpoint, drain, etc.",
+              "##### **Rebalance notifications**",
+              "Receive early signals, typically 30 seconds to 15 minutes ahead when a VM is at elevated risk of eviction.",
+              "##### **Transparent pricing and cost visibility**",
+              "Spot plus is priced at a premium over standard Spot but remains well below pay-as-you-go. See pricing for, [Linux Virtual Machines](https://azure.microsoft.com/en-us/pricing/details/virtual-machines/linux/) , [Windows Virtual Machines](https://azure.microsoft.com/en-us/pricing/details/virtual-machines/windows/)",
+              "##### **Familiar deployment surfaces**",
+              "Deploy Spot plus through the Compute API, ARM templates, the Azure portal, Azure CLI, Azure PowerShell, and the Azure SDKs, on single-instance VMs and Virtual Machine Scale Sets (Flexible and Uniform orchestration).",
+              "##### **Spot vs. Spot plus differences**",
+              "|**Capability** |**Spot** |**Spot plus** |",
+              "| --- | --- | --- |",
+              "|Best for |Highly resilient workloads where lowest price matters most |Interruption-tolerant workloads that need more runtime consistency and more warning |",
+              "|Runtime |No minimum runtime target |Improved runtime targeting at least 60 minutes (Best Effort) |",
+              "|Billing protection |None |No charge if Azure reclaims capacity within 60 minutes |",
+              "|Price |Up to 90% off pay-as-you-go |Premium over Spot, still below pay-as-you-go |",
+              "|Eviction notice |Up to 30 seconds |30 seconds to 2 minutes |",
+              "|Rebalance notification |Up to 15 minutes |30 seconds \u2013 15 minutes |",
+              "##### **Getting started**",
+              "1. Register your subscription for the following:",
+              "* + Compute API AFEC that supports Spot plus priority, <Microsoft.Compute/SpotPlus>at [Features - Register - REST API (Azure Resource Management) | Microsoft Learn](https://learn.microsoft.com/en-us/rest/api/resources/features/register?view=rest-resources-2021-07-01&tabs=HTTP)",
+              "    + Register \u201cMicrosoft.Compute\u201d and \u201cMicrosoft.Resources\u201d at [Providers - Register - REST API (Azure Resource Management) | Microsoft Learn](https://learn.microsoft.com/en-us/rest/api/resources/providers/register?view=rest-resources-2021-04-01&tryIt=true&source=docs)",
+              "2. Deploy a VM or scale set with SpotPlus priority, api-version should be \u2265 2026-04-01",
+              "Published Nov 13, 2026"
+            ],
+            "title": "Public Preview: Azure Compute -Spot plus | Microsoft Community Hub"
+          },
+          {
+            "url": "https://mc.merill.net/message/MC1587361",
+            "excerpts": [
+              "[### Message ID MC1587361 View in Message Center](https://admin.microsoft.com/#/MessageCenter/:/messages/MC1587361)",
+              "### Published",
+              "Dec 10, 2026",
+              "### Service",
+              "Microsoft Copilot (Microsoft 365)",
+              "### Tag",
+              "New feature",
+              "Admin impact",
+              "Deferred feature",
+              "[### Roadmap ID 571887 View roadmap details](https://mc.merill.net/message/RM571887)",
+              "### Platforms",
+              "Android",
+              "Desktop",
+              "iOS",
+              "Mac",
+              "Web",
+              "### More information",
+              "**What and why**",
+              "Microsoft Copilot Code is reaching general availability, expanding access beyond Frontier to more eligible Microsoft 365 Copilot customers. Copilot Code helps users turn ideas into working solutions, including apps, dashboards, and trackers, grounded in their work context through Work IQ.",
+              "As part of general availability, we're also bringing Code-specific execution location and Sandbox settings into Microsoft Copilot administrator controls, providing a more consistent way to manage how Code is used across your organization.",
+              "**Rollout schedule**",
+              "* **Standard Release:** Phased rollout beginning in mid-December 2026.",
+              "* **Deferred Release:** Phased rollout beginning in mid-January 2027.",
+              "Availability will expand progressively. Not all eligible customers will receive access at the start of each rollout.",
+              "**Impact on your organization**",
+              "**Who is affected**",
+              "* Users with a Microsoft 365 Copilot license who are enabled for Copilot Code through an applicable spending policy.",
+              "* Microsoft 365 administrators managing Copilot settings, spending policies, and organizational data access.",
+              "**Platforms and services**",
+              "* Microsoft Copilot app"
+            ],
+            "title": "MC1587361 - Microsoft Copilot Code is now rolling out | Microsoft 365 Message Center Archive"
+          },
+          {
+            "url": "https://learn.microsoft.com/en-us/copilot/code/overview",
+            "excerpts": [
+              "---",
+              "# Copilot Code overview",
+              "The **Code** tab in Microsoft Copilot turns what you describe into working software. You explain the outcome you want\u2014a dashboard, an internal tool, a static website, a data transform, or a script\u2014and Copilot Code builds it, shows you a live preview, and iterates with you until it works. You don't need to know how to code.",
+              "Note",
+              "Copilot Code is rolling out gradually and might not be available to everyone yet, even if they meet the requirements.",
+              "## What is Copilot Code?",
+              "--- title: Copilot Code overview | Microsoft Learn description: Copilot Code in Microsoft Copilot turns plain-language descriptions into working apps, dashboards, and scripts. Discover how to build software without writing code. canonicalUrl: https://learn.microsoft.com/en-us/copilot/code/overview updated_at: 2026-12-15T19:07:00.0000000Z platformId: d94bfad0-8a65-772c-8881-abc4d3c4684c --- Copilot Code overview The **Code** tab in Microsoft Copilot turns what you describe into working software. You explain the outcome you want\u2014a dashboard, an internal tool, a static website, a data transform, or a script\u2014and Copilot Code builds it, shows you a live preview, and iterates with you until it works. You don't need to know how to code. Note Copilot Code is rolling out gradually and might not be available to everyone yet, even if they meet the requirements. ... Get started For work accounts, Copilot Code is available in the Microsoft Copilot desktop app for Windows and Mac, and for Cloud development on the web. Eligible work-account users can also start and follow Cloud sessions in the Microsoft Copilot mobile app on iOS, iPadOS, and Android; see [Use Copilot Code on your mobile device](code-mobile). Personal accounts support desktop local sessions only, in preview. For licensing, prerequisites, and supported platforms, see [Copilot Code requirements](code-requirements).",
+              "--- title: Copilot Code overview | Microsoft Learn description: Copilot Code in Microsoft Copilot turns plain-language descriptions into working apps, dashboards, and scripts."
+            ],
+            "title": "Copilot Code overview | Microsoft Learn"
+          },
+          {
+            "url": "https://techcommunity.microsoft.com/blog/microsoft-copilot-blog/copilot-code-make-the-power-of-coding-accessible-to-everyone/4562358",
+            "excerpts": [
+              "# Copilot Code: Make the power of coding accessible to everyone",
+              "[Marc Wautier's avatar](https://techcommunity.microsoft.com/users/marc%20wautier/220673)",
+              "[Marc Wautier](https://techcommunity.microsoft.com/users/marc%20wautier/220673)",
+              "Icon for Microsoft rank Microsoft",
+              "Oct 21, 2026",
+              "People closest to the problem often know exactly what would fix it: a tracker that stays current, a dashboard that speeds decisions, or a small tool that eliminates a recurring workaround. Copilot Code helps them turn those ideas into working solutions.",
+              "For decades, the unit of knowledge work has been the file: a document, spreadsheet, or presentation. AI models can generate code, but code alone is not a usable solution. People still need to set up environments, host applications, share them with others, and manage them over time.",
+              "Copilot Code is a new AI-powered coding experience in Microsoft Copilot that helps people turn ideas into working software. It starts with the work people already do, helps them build solutions through natural language, and connects to professional development workflows as projects grow."
+            ],
+            "title": "Copilot Code: Make the power of coding accessible to everyone | Microsoft Community Hub"
+          },
+          {
+            "url": "https://techcommunity.microsoft.com/blog/IoTBlog/put-your-industrial-data-to-work-with-new-azure-capabilities/4572221",
+            "excerpts": [
+              "Nov 17, 2026",
+              "In almost every conversation I have with industrial leaders, the same question comes up: how do we do more with fewer skilled workers, less predictable supply chains, and customers who expect products made just for them?",
+              "The answer isn't more sensors. Most organizations already have plenty. The problem is that the data and knowledge they need is scattered across people, processes, and systems that were never designed to work together. Closing that gap gets easier with a continuous learning loop, where organizational processes can perceive, reason, act, and manage at scale, with governance built into every step.",
+              "* **Perceive:** Gather data to create visibility from operational assets and make contextualized industrial data available at scale so teams can see what's really happening across their operations.",
+              "* **Reason:** Contextualized intelligence helps people understand why something is happening and what should happen next.",
+              "* **Act:** Put that intelligence to work through machines, systems and people, turning insight into results in the physical world.",
+              "* **Manage:** A consistent foundation to deploy, operate, and update assets, applications, and agent models across every site, from the edge to the cloud, so what works in one plant can scale to all of them.",
+              "Put simply, IoT gave us visibility to know what happened. Industrial AI tells us what should happen. Physical AI helps us make it happen. Together, these form a continuous learning loop. Every action creates new data, and each cycle makes operations smarter. Customers like Unilever and [Ecopetrol](https://www.microsoft.com/en/customers/story/27653-ecopetrol-sa-iot-operations) are already using this loop to improve throughput, quality, and asset reliability. Today, I'm excited to share new Azure capabilities that help industrial organizations see more, reason faster, act with confidence, and scale with trust.",
+              "**Azure as the Foundation for Physical AI**",
+              "In industrial settings, intelligence is only useful if it can be trusted. That means knowing where data comes from, who can access it, how AI reaches its recommendations, and what guardrails are in place before anything acts in the physical world. When governance is designed in from the start, organizations can move faster without giving up safety, security, or control. Azure makes this easier.",
+              "Microsoft helps customers turn successful pilots into coordinated, governed, repeatable operations across equipment and sites. This requires a consistent, scalable foundation spanning edge to cloud that supports continuous learning and drives business outcomes. With Azure Arc, Azure management and Microsoft data services extend into industrial environments, providing a common foundation for governance, integration, and intelligence. This edge to cloud foundation is powered by [Azure IoT Operations](https://azure.microsoft.com/en-us/products/iot-operations/) , [Azure IoT Hub](https://azure.microsoft.com/en-us/products/iot-hub/) , [Azure Device Registry](https://learn.microsoft.com/en-us/azure/iot/device-registry/overview-device-registry) , [Microsoft Fabric](https://www.microsoft.com/en-us/microsoft-fabric) , [Foundry Local](https://learn.microsoft.com/en-us/azure/azure-sovereign-clouds/private/foundry-local/overview) and [Azure Local](https://azure.microsoft.com/en-us/products/local/) .",
+              "Unilever is a global consumer goods company whose products reach 3.7 billion consumers every day. Across Unilever, the company is using intelligent technology to build the next generation of manufacturing.  Smarter, faster and more connected factories help Unilever deliver superior products, improve efficiency, and serve consumers better than ever before.",
+              "Working with Microsoft, NVIDIA and Accenture, the company has created an advanced digital twin that captures the behavior of the whole factory as a connected system. The solution leverages Azure IoT Operations to ingest and integrate sensor data, contextualize it, and feed that data to edge and cloud-based intelligence services for insight.  By identifying bottlenecks, testing interventions and recommending actions before issues affect production, the platform can help unlock greater efficiency, faster changeovers and reduced waste. Just as importantly, it gives engineers and factory teams intelligence-powered insights to make faster, better-informed decisions.",
+              "Microsoft, along with its partners, are excited to help Unilever scale this blueprint across its manufacturing network with the goal of advancing intelligent operations.",
+              "**What You\u2019ll See at Ignite**",
+              "**_Deploy, Manage and Secure at Scale_**",
+              "Scaling physical AI starts with a simpler path to deploying, managing, and securing connected device fleets. Azure Device Registry (ADR) [introduces](https://aka.ms/ignite-2026-do-services) a unified onboarding flow anchored by an ADR namespace, guiding customers through setting up a new IoT solution or bringing existing IoT Hubs into ADR without recreating them. By linking multiple hubs to a shared ADR namespace, organizations gain a unified management surface across their fleet, with Hub-connected devices represented as Azure resources so they can apply the same auditing, Azure Policy, and governance practices they use across the rest of Azure.",
+              "This unified management experience also simplifies device security. ADR certificate management helps customers issue, renew, and revoke operational X.509 certificates for Hub-connected devices, strengthening device authentication without requiring them to build and operate their own certificate infrastructure. We are also [enhancing](https://aka.ms/ignite2026/firmwareanalysisblog) ADR\u2019s integration with Firmware Analysis so customers can view analysis results for their devices\u2019 firmware directly in ADR, bringing visibility into firmware vulnerabilities alongside device inventory. Together, these capabilities help customers build on existing IoT investments while simplifying deployment and ongoing fleet operations under a consistent Azure governance model.",
+              "**_Turn Data into Actionable Intelligence_**",
+              "We are simplifying the ability to access and transform complex industrial data into shapes that are ready for AI consumption whether the devices and assets emitting that data sit within an industrial site or are globally distributed.",
+              "_Distributed connected assets/devices:_",
+              "Agent-ready data in a unified operational data store is essential for building intelligent connected operations. Azure IoT Hub brings large volumes of operational data from the physical world into Azure. We have [now built](https://aka.ms/ignite-2026-do-services) a direct route from IoT Hub to Microsoft Fabric Eventstreams, making it easier to bring IoT data into a unified data foundation for agentic operations. As part of Fabric Real-Time Intelligence, Eventstreams ingests events from multiple sources, transforms and enriches them using no-code and low-code processing, and routes them to downstream destinations. This integration helps organizations turn real-world IoT signals into agent-ready insights and accelerate the path from ingestion to action within a managed environment.",
+              "_On-site connected assets/devices:_",
+              "[Azure IoT Operations 2610](https://aka.ms/aio2610) brings more plant data into one governed pipeline and lands it ready for analytics and intelligence. A new ODBC-based connector for SQL Server pulls data from the databases behind MES, quality, batch and historian systems, and the REST connector is now generally available with management actions. Data flow graphs now write directly to Microsoft Fabric OneLake, Azure Data Lake Storage, Azure Data Explorer and local storage in Delta or Parquet, so data processed at the edge lands in analytics-ready tables with no second pipeline. Developers can also describe a data flow graph in plain language in VS Code and deploy it. In preview, W3C Web of Things models attach meaning to telemetry before it leaves the site, and an on-cluster Edge Registry keeps asset definitions available at the edge.",
+              "**_Optimize Operations with Agents_**",
+              "Operations teams want intelligence that can answer \"Why is line 3 down?\"  However, security teams won't give intelligence broad access to production. Azure IoT Operations and Azure IoT Hub both now preview a built-in Model Context Protocol (MCP) server and gateway that meets both needs. Every agent is authenticated, with Microsoft Entra ID for remote agents, and every tool call is authorized against policies the customer controls. Customers bring the agent they already use and decide exactly what it can do on live plant data. A new inference connector, also in preview, runs vision and anomaly detection models from Foundry Local or Azure Machine Learning as a step in the edge pipeline, so predictions feed straight into operational workflows. Agents recommend and act through governed interfaces, while partner control systems run the real-time loop and own safety.",
+              "**_Bring Physical AI to More Devices and Environments_**",
+              "[Azure IoT Operations Essentials](https://aka.ms/aio2610) is a new, lower-cost SKU for organizations that need a reliable edge data layer at hundreds or thousands of small sites, such as stores, substations, wind turbines and remote equipment. Essentials delivers the core data plane (MQTT broker, Akri connectors, data flows) on single-node clusters. The full offering, now Azure IoT Operations Standard, remains the choice for OPC UA and multi-node industrial deployments. Azure IoT Operations also supports ARM64 with full parity from installation through lifecycle operations. Together, these lower both the cost and the hardware bar for line-level and smaller footprint deployments.",
+              "With Azure Local, organizations can centrally provision, configure, monitor, and update infrastructure across supported hardware architectures, providing a consistent management experience across distributed environments. By bringing Azure-managed infrastructure to smaller, AI-capable devices, organizations can more easily deploy and scale physical AI applications across factories, retail locations, robotics, and other environments where space, power, and cost are important considerations.  Today, we're [announcing](https://aka.ms/Ignite2026/SFFblog) several new capabilities for Azure Local small form factor deployments, including support for Arm64-based hardware, starting with NVIDIA Jetson AGX Thor, the ability to run vision-language-action (VLA) models with Foundry Local on Azure Local, and new features to simplify GPU management, networking, security, and device operations. These advancements bring together the infrastructure and AI capabilities needed to build and operate intelligent physical systems at the edge.",
+              "**Innovating with the Ecosystem**",
+              "Physical AI requires more than technology. It takes an ecosystem that brings together industrial equipment, operational expertise, AI innovation, and the ability to deploy at scale in real-world environments. Across the Microsoft ecosystem, partners are already building on Azure tobring these capabilities to life. Helin Data is bringing edge intelligence to energy and industrial operations, combining local intelligence processing with cloud-scale device management and analytics. Industrial technology partners like Siemens, Litmus, and Rockwell Automation are connecting existing automation environments to Azure through their industrial platforms. Forescout is bringing OT security visibility through its Akri Connector. Sight Machine is collaborating with Microsoft on information models that enrich and share operational context, making industrial data more meaningful for intelligent applications. NVIDIA is advancing industrial visualization and simulation with Omniverse, alongside edge intelligence on Jetson Thor devices.",
+              "Partners are also turning these capabilities into repeatable customer solutions. Mesh Systems is combining connectivity, cloud platforms, and AI-enabled applications, while transformation partners like TCS are developing industry-specific accelerators to help customers modernize operations and adopt intelligence at their own pace. Through our engineering partner program, we are working directly with partners to design, validate, and scale solutions built around real customer needs."
+            ],
+            "title": "Put Your Industrial Data to Work with New Azure Capabilities | Microsoft Community Hub"
+          },
+          {
+            "url": "https://azure.microsoft.com/en-us/blog/from-sovereign-datacenters-to-the-factory-floor-azure-on-your-terms-at-microsoft-ignite-2026",
+            "excerpts": [
+              "## Turn industrial data into action with physical AI",
+              "Industrial organizations face growing pressure to improve safety, quality, and productivity amid workforce constraints and unpredictable supply chains. Many of the leaders I talk with have extensive operational data, but the context and expertise needed to act on it remain scattered across their systems and sites.",
+              "AI can help close this gap with a continuous learning loop that enables systems to perceive what is happening, reason for what should happen next, and act through machines, operational systems, and people. To do this safely and at scale, organizations need consistent management and governance across their industrial environments.",
+              "At Ignite, we announced advances across four connected capabilities:",
+              "The perceive, reason, act, and manage flowchart.",
+              "* **Perceive:** Give teams and agents a clearer view of operating conditions by connecting live signals with production context **.** **[Azure IoT Hub](https://azure.microsoft.com/en-us/products/iot-hub/)** now routes data directly to Microsoft Fabric Eventstreams, and **[Azure IoT Operations (AIO)](https://azure.microsoft.com/en-us/products/iot-operations/) 2610** brings data from manufacturing, quality, and historian systems into Microsoft Fabric OneLake as analytics-ready tables. **Azure IoT Operations Essentials** extends core edge data capabilities to smaller footprint deployments.",
+              "* **Reason:** Help teams understand what signals mean and decide what should happen next. A **built-in MCP server and gateway** , in preview for Azure IoT Operations and Azure IoT Hub, enables compatible AI agents to access live operational data under customer-controlled policies. A new **inference connector** , also in preview, runs Foundry Local vision and anomaly detection models in the edge pipeline, while partner control systems keep the real-time loop and own safety.",
+              "* **Act:** Put decisions to work through approved workflows, operator actions, and machine responses. Bringing AI closer to physical operations enables new possibilities for intelligent automation. Azure Local, Foundry Local, and Azure IoT Operations are expanding support for Arm64-based hardware. These capabilities support local deployment of vision-language-action (VLA) models which can help machines interpret their surroundings and respond to changing conditions. **[Our collaboration with Universal Robots and Danfoss](https://aka.ms/AzureSFFDemo)** offers a glimpse of these possibilities.",
+              "* **Manage:** Keep the loop governed as it scales. **[Azure Device Registry](https://learn.microsoft.com/en-us/azure/iot/device-registry/overview-device-registry)** helps organizations manage existing Azure IoT Hub deployments under Azure Policy and auditing without recreating them, with built-in certificate management and firmware vulnerability findings alongside device inventory. This allows IT professionals to manage policies, while operational staff retain control of their safety and production environments.",
+              "These capabilities are already taking shape in customer environments. **Unilever** , a global consumer goods company whose products reach 3.7 billion consumers every day, worked with Microsoft and partners, including Accenture, to build a digital twin of an entire factory. Azure IoT Operations contextualizes sensor data to help teams identify bottlenecks, test interventions, and act before issues affect production. Together with our partners, we are excited to help Unilever scale this blueprint across its manufacturing network.",
+              "Unilever Physical AI factory operations demo at Ignite.",
+              "[**Ecopetrol**](https://www.microsoft.com/en/customers/story/27653-ecopetrol-sa-iot-operations) , one of Latin America\u2019s largest integrated energy companies, is using Azure IoT Operations and Microsoft Fabric to build a more secure edge-to-cloud data foundation, helping support operations today while laying the groundwork for industrial AI."
+            ],
+            "title": "Deploy AI on your terms with capabilities announced at Ignite"
+          },
+          {
+            "url": "https://mc.merill.net/message/RM571887?from=1&to=2",
+            "excerpts": [
+              "Summary Copilot Code is a new AI-powered coding experience in Microsoft Copilot that helps people turn ideas into working software, starting from the work they already do and building through natural language, grounded in their work by Work IQ. ... [### Roadmap ID 571887 View in M365 Roadmap](https://www.microsoft.com/microsoft-365/roadmap?id=571887) Last Updated Dec 16, 2026 Published Nov 17, 2026 View version history Status Rolling out Release General Availability Preview Platforms Android Desktop iOS Mac Web Service Microsoft Copilot (Microsoft 365) Tag Rolling out General Availability Preview Worldwide (Standard Multi-Tenant) Cloud Worldwide (Standard Multi-Tenant) Description ... **GA date:** December CY2026 **Preview date:** October CY2026 Discussion"
+            ],
+            "title": "RM571887 - Microsoft Copilot (Microsoft 365): Copilot Code | Microsoft 365 Message Center Archive"
+          },
+          {
+            "url": "https://devblogs.microsoft.com/foundry/hosted-agents-foundry-agent-service-ignite-2026",
+            "excerpts": [
+              "November 18th, 2026 heart 1 reaction Hosted agents in Foundry Agent Service at Ignite 2026: from pilot to production inside your enterprise boundaries [Muzz](https://devblogs.microsoft.com/foundry/author/muzzimam) , [Eamon](https://devblogs.microsoft.com/foundry/author/eamono) **Update:** Hosted agents on your own AKS cluster have been in public preview since December 4, 2026. Read the [launch post](https://devblogs.microsoft.com/foundry/hosted-agents-on-your-own-aks-public-preview/) or start with the [quickstart](https://aka.ms/foundry-byo-aks-quickstart) . ... |What's new |What it means for you |Status | |Deploy hosted agents to your own AKS clusters |Foundry's agent runtime on your own AKS cluster |Public preview | ... Deploy: run agents on clusters you already operate (now in public preview) This one is live. You can now run Foundry hosted agents on AKS clusters you already operate, in public preview. The cluster needs to be AKS Standard with a dedicated Kata node pool, in the same subscription and region as your Foundry account. See the [prerequisites](https://learn.microsoft.com/azure/foundry/agents/how-to/hosted-agent-own-aks-prerequisites) .",
+              "November 18th, 2026 heart 1 reaction Hosted agents in Foundry Agent Service at Ignite 2026: from pilot to production inside your enterprise boundaries [Muzz](https://devblogs.microsoft.com/foundry/author/muzzimam) , [Eamon](https://devblogs.microsoft.com/foundry/author/eamono) **Update:** Hosted agents on your own AKS cluster have been in public preview since December 4, 2026.",
+              "You can now run Foundry hosted agents on AKS clusters you already operate, in public preview.",
+              "The cluster needs to be AKS Standard with a dedicated Kata node pool, in the same subscription and region as your Foundry account."
+            ],
+            "title": "Hosted agents in Foundry Agent Service at Ignite 2026: from pilot to production inside your enterprise boundaries | Microsoft Foundry Blog"
+          },
+          {
+            "url": "https://devblogs.microsoft.com/microsoft365dev/ignite-2026-recap-building-ai-agents-that-work-with-your-team",
+            "excerpts": [
+              "December 16th, 2026 0 reactions Ignite 2026 recap: building AI agents that work with your team [Umang](https://devblogs.microsoft.com/microsoft365dev/author/umangsehgal) , [Ricky](https://devblogs.microsoft.com/microsoft365dev/author/rcastaneda) At Microsoft Ignite 2026, Natalie, Umang and Ricky from the Teams Agent Platform team showed what developers can build when AI agents work as teammates in Microsoft Teams, inside the conversations where teams make decisions and get work done. For the full list of announcements, read the [Ignite feature release blog](https://devblogs.microsoft.com/microsoft365dev/new-capabilities-for-building-digital-teammates-in-microsoft-teams/) . Beyond the Agent: Building Digital Teammates in Microsoft Teams | BRK209 Agents that participate in the conversation Most AI agents are built for a conversation between one person and an assistant. Work happens in channels, meetings and shared documents; Teams gives developers a platform to build agents in these spaces . An agent can follow a discussion, reply in the right thread, acknowledge requests with reactions, cite its sources and send a targeted message when someone needs to review or approve something privately. During the session, we showed how a team investigating a bug could ask GitHub Copilot for help directly from their Teams channel. It read the discussion, found the cause in the connected repository, fixed the code, ran the tests and opened a pull request, posting progress updates in the same thread. Beyond text: interactive experiences in Teams Another demo showed a team preparing for a product launch. An agent assessed launch readiness across markets and flagged that Munich had only 57% of its required stock . The team modeled a transfer of inventory from Seattle. The agent then drafted a launch plan for them to review privately before sharing it with the rest of the team. The experience uses [HTML widgets](https://learn.microsoft.com/en-us/microsoftteams/platform/html-widgets/send-html-widgets) , now in public preview, which bring charts, maps, tables and interactive controls into Teams conversations. The agent supplies the data and business logic; the widget lets people work with it.",
+              "December 16th, 2026",
+              "At Microsoft Ignite 2026, Natalie, Umang and Ricky from the Teams Agent Platform team showed what developers can build when AI agents work as teammates in Microsoft Teams, inside the conversations where teams make decisions and get work done.",
+              "The experience uses [HTML widgets](https://learn.microsoft.com/en-us/microsoftteams/platform/html-widgets/send-html-widgets) , now in public preview, which bring charts, maps, tables and interactive controls into Teams conversations."
+            ],
+            "title": "Ignite 2026 recap: building AI agents that work with your team\u00a0 - Microsoft 365 Developer Blog"
+          },
+          {
+            "url": "https://www.microsoft.com/en-us/microsoft-cloud/blog/manufacturing/2026/12/15/top-5-manufacturing-insights-at-microsoft-ignite-2026-from-data-to-decisions",
+            "excerpts": [
+              "Content types [Thought leadership](https://microsoft.com/en-us/microsoft-cloud/blog/content-type/thought-leadership/) The next manufacturing advantage won\u2019t come from digitizing more assets. It will come from turning industrial data into enterprise-wide decisions that improve margin and accelerate growth. At Microsoft Ignite, experts from leading manufacturing, mobility, and industrial companies, including ABB, Bosch, Unilever, SICK, U.S. Steel, and C.H. Robinson, shared their stories and insights on how they are using industrial intelligence to power the next frontier of their growth, from the plant floor to the freight lane. Across each of those conversations, five insights stood out around how AI is used in manufacturing. [Explore industrial intelligence in action](https://gateway.on24.com/wcc/eh/5478465/ai-in-manufacturing-real-world-use-cases-microsoft)",
+              "Content types",
+              "Robinson, shared their stories and insights on how they are using industrial intelligence to power the next frontier of their growth, from the plant floor to the freight lane."
+            ],
+            "title": "Top 5 manufacturing insights at Microsoft Ignite 2026: From data to decisions | The Microsoft Cloud Blog"
+          },
+          {
+            "url": "https://www.zeemtechsolution.com/blog/azure-updates-december-2026",
+            "excerpts": [
+              "Biggest Azure announcements from Ignite 2026 Azure Compute Spot plus (public preview) Spot plus is a new tier of Azure Spot VMs aimed at interruptible workloads that still need some predictability. According to the [Azure Compute blog](https://techcommunity.microsoft.com/blog/azurecompute/public-preview-azure-compute--spot-plus/4573059) , it aims for at least 60 minutes of runtime on a best-effort basis. It gives up to two minutes of eviction notice, where standard Spot gives up to 30 seconds. If Azure reclaims the VM within its first hour, you aren't charged for it. It costs more than standard Spot but stays well below pay-as-you-go. Comparison of standard Azure Spot and Spot plus by eviction notice, target runtime, first-hour billing and price Spot plus costs more than standard Spot but stays well below pay-as-you-go, and the 60-minute runtime is best effort. **Who should care:** teams running batch, CI or rendering jobs that standard Spot evictions currently break. **Next step:** register the preview feature on a test subscription and deploy with API version 2026-04-01 or later, which the preview requires.",
+              "Biggest Azure announcements from Ignite 2026"
+            ],
+            "title": "Azure Updates December 2026: Ignite News and 2027 Deadlines"
+          }
+        ],
+        "confidence": "medium"
+      }
+    ],
+    "type": "text",
+    "beta_fields": null,
+    "mcp_tool_calls": null,
+    "content_file": "deep-research-pro.md"
+  }
+}

@@ -106,7 +106,8 @@ Azure compute, operations, migration, AI infrastructure, Azure Local, sovereign 
 
 Microsoft Fabric, Power BI and Azure databases (HorizonDB, SQL, Cosmos DB, DocumentDB, PostgreSQL, Redis).
 
-- Azure Cosmos DB: Databases
+- Azure Cosmos DB: Databases, Scale and security, Search
+- Azure Database for MySQL: Storage and resilience
 - Azure Database for PostgreSQL: Databases, Engine and compute, Storage and resilience
 - Azure Databricks: Business context and agent governance, Copilot integration
 - Azure DocumentDB: Databases, Scale and security, Search

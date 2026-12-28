@@ -2,6 +2,24 @@
 
 All dates and times are UK time (GMT).
 
+## 28 December 2026, 09:22 GMT: run 18, Parallel deep research and monitor sweep
+
+Added (5 announcements, total now 295, all from Ignite)
+- Azure Database for MySQL (1): Premium SSD v2 managed disks in public preview, with storage capacity, IOPS and throughput configured independently, for the General Purpose and Memory Optimized V6 compute families. Source: Azure Database for MySQL Blog Ignite 2026 post (17 Nov 2026).
+- Azure Cosmos DB (1): semantic reranker and full-text search BM25 score projection generally available. Sources: Azure Cosmos DB Blog posts (17 Nov 2026) and the Cosmos DB Ignite 2026 post.
+- Azure Cosmos DB (1): Microsoft Embedding 1, a multimodal embedding model from the Azure Cosmos DB team and Microsoft Research, available through the Cosmos DB embeddings API. Sources: Azure Cosmos DB Blog (17 Nov 2026) and the Cosmos DB Ignite 2026 post.
+- Azure Cosmos DB (1): throughput buckets generally available, capping the share of a shared container's throughput that a workload can consume. Sources: Azure Cosmos DB Blog (17 Nov 2026) and the Cosmos DB Ignite 2026 post.
+- Azure Cosmos DB (1): Azure RBAC integration for data access through Access control (IAM), public preview coming mid-December 2026. Sources: Cosmos DB Ignite 2026 post (17 Nov 2026) and Azure Cosmos DB Year in Review (12 Dec 2026).
+
+How the run went
+- Deep research ran at high effort (pro processor) through `parallel-cli` (`trun_249f1a154b1848178360e81a651f949b`) and completed in about 1 minute 30 seconds. The prompt excluded all 138 source pages cited in `scripts/data.py` (13,885 characters, no truncation). It surfaced the uncited Azure Database for MySQL Premium SSD v2 post; its other candidate, Azure Compute Spot plus, is already tracked.
+- Five sweeps ran via `parallel-cli search`: the monitor query, a dated follow-up and December GA status sweep limited to official domains, a gap-area sweep, a year-in-review and December roundup sweep, and a Copilot Code GA and licensing sweep.
+- The year-in-review sweep found the Azure Cosmos DB Year in Review (12 Dec 2026). Comparing its Ignite items with the cited Cosmos DB Ignite post showed four Ignite announcements that the existing bundled Cosmos DB row did not record.
+- The Copilot Code roadmap check (571887) showed no change since 16 December (status remains Rolling out). No official Microsoft blog or Learn page announcing Copilot Code GA was found after 24 December 2026.
+- No status change to an Ignite 2026 announcement dated after 24 December 2026 was confirmed on an official Microsoft page.
+- `scripts/build.py` had kept the run date 17 December 2026, so rows added on 21 to 24 December carry first_seen 2026-12-17 and LLM.TXT said "Built: 2026-12-17". The run date and time are now 28 December 2026, 09:21 GMT; earlier rows were left unchanged.
+- Saved outputs under `research/parallel/2026-12-28/`, updated `scripts/data.py`, `scripts/build.py`, `search-terms/parallel-search-terms.md` and `CHANGELOG.md`, and rebuilt `data/announcements.xlsx`, `data/announcements.csv`, `data/announcements.json`, `LLM.TXT` and `taxonomy/`.
+
 ## 24 December 2026, 09:25 GMT: run 17, Parallel deep research and monitor sweep
 
 Added (2 announcements, total now 290, all from Ignite)
