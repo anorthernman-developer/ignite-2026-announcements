@@ -2,6 +2,26 @@
 
 All dates and times are UK time (GMT).
 
+## 29 December 2026, 09:30 GMT: run 19, Parallel deep research and monitor sweep
+
+Added (8 announcements, total now 303, all from Ignite)
+- Azure Arc (1): Google Cloud (GCP) connector generally available, and Kubernetes onboarding for Google Kubernetes Engine and Amazon EKS clusters through the multicloud connector in public preview. Source: Azure Arc Blog Ignite 2026 post (17 Nov 2026).
+- Azure Arc (1): Essential Machine Management Day N operations in preview, and Azure Arc automatic agent upgrade generally available. Source: Azure Arc Blog Ignite 2026 post (17 Nov 2026).
+- Azure Arc (1): TPM-backed identity and user-assigned managed identity for Arc-enabled servers in preview. Source: Azure Arc Blog Ignite 2026 post (17 Nov 2026).
+- Hotpatch enabled by Azure Arc (1): now free for Windows Server 2025, with no separate SKU. Source: Azure Arc Blog Ignite 2026 post (17 Nov 2026).
+- Azure Kubernetes Fleet Manager (1): GitOps deployments with the Flux extension across AKS and Arc-enabled Kubernetes in preview. Source: Azure Arc Blog Ignite 2026 post (17 Nov 2026).
+- Azure Policy (1): enrollments and IP filtering in public preview, plus custom policy versioning, an open-source policy linter and Kubernetes governance updates (release stages not stated). Source: Azure Governance and Management Blog Ignite 2026 roundup (24 Nov 2026).
+- Azure Service Groups (1): creating and managing Service Groups, their hierarchy and memberships generally available. Source: Azure Governance and Management Blog Ignite 2026 roundup (24 Nov 2026).
+- Azure resiliency (1): regional resiliency in Azure Infrastructure Resiliency Manager in gated preview, starting with 15 services. Source: Reliability and Resiliency in Azure blog (17 Nov 2026).
+
+How the run went
+- Deep research ran at high effort (pro processor) through `parallel-cli` (`trun_249f1a154b184817bfb651a643b1ed7f`) and completed in about 2 minutes. The prompt excluded all 143 source pages cited in `scripts/data.py` (14,310 characters, no truncation). It surfaced three uncited official Ignite posts (Azure Arc, Azure governance and Azure regional resiliency), each fetched and verified before adding rows.
+- Two sweeps ran via `parallel-cli search` in advanced mode: the monitor query, and a dated follow-up and December status sweep limited to official domains (after 24 December 2026). The monitor sweep returned only cited official pages and third-party recaps; the follow-up sweep found no Ignite-related status change.
+- Not added: Aspire 17 and Planner unified plans (the official posts do not mention Ignite), Azure Baseline Security Mode (already tracked; the governance roundup says public preview for Azure while the tracked post says private preview, so the status is left unchanged), and Copilot Code GA (Message Center MC1587361 seen only on a third-party archive).
+- No status change to an Ignite 2026 announcement dated after 28 December 2026 was confirmed on an official Microsoft page.
+- `scripts/build.py` run date and time are now 29 December 2026, 09:30 GMT. Its changelog list had tagged the run 13 entry with the current run date; that entry now carries its own date, 17 December 2026.
+- Saved outputs under `research/parallel/2026-12-29/`, updated `scripts/data.py`, `scripts/build.py`, `search-terms/parallel-search-terms.md` and `CHANGELOG.md`. The repo workflow rebuilds `data/announcements.xlsx`, `data/announcements.csv`, `data/announcements.json`, `LLM.TXT` and `taxonomy/` from `scripts/data.py`.
+
 ## 28 December 2026, 09:22 GMT: run 18, Parallel deep research and monitor sweep
 
 Added (5 announcements, total now 295, all from Ignite)

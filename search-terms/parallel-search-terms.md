@@ -27,7 +27,7 @@ Build a complete, de-duplicated catalogue of product and service announcements m
 Exclude items already listed in https://github.com/anorthernman-developer/ignite-2026-announcements/blob/main/LLM.TXT and report only announcements or status changes not in that file.
 ```
 
-Runs 5 to 7 worked better when the last line was replaced with an explicit list of the source URLs already cited in scripts/data.py, plus a request for status changes since the previous run and for post-event "What's new" roundups; run 7 also asked for monthly product roundups and GCC or GCC High rollouts. See research/parallel/2026-12-28/prompt.txt for the latest version (28 December 2026; the URL list is regenerated from scripts/data.py with the same shortening each run) and research/parallel/2026-12-15/prompt.txt for 15 December 2026, which lists the cited URLs in a shortened form (https://, www. and /en-us/ dropped, techcommunity slugs cut to the board and numeric post id) so the prompt stays under the 15,000-character limit; research/parallel/2026-12-14/prompt.txt for 14 December 2026 (and research/parallel/2026-12-08/prompt.txt for 8 December), which also asks for December GA of Ignite previews, Learn "What's new" pages, roadmap or Message center posts, and Ignite follow-up posts for the areas still marked as gaps.
+Runs 5 to 7 worked better when the last line was replaced with an explicit list of the source URLs already cited in scripts/data.py, plus a request for status changes since the previous run and for post-event "What's new" roundups; run 7 also asked for monthly product roundups and GCC or GCC High rollouts. See research/parallel/2026-12-29/prompt.txt for the latest version (29 December 2026; the URL list is regenerated from scripts/data.py with the same shortening each run) and research/parallel/2026-12-15/prompt.txt for 15 December 2026, which lists the cited URLs in a shortened form (https://, www. and /en-us/ dropped, techcommunity slugs cut to the board and numeric post id) so the prompt stays under the 15,000-character limit; research/parallel/2026-12-14/prompt.txt for 14 December 2026 (and research/parallel/2026-12-08/prompt.txt for 8 December), which also asks for December GA of Ignite previews, Learn "What's new" pages, roadmap or Message center posts, and Ignite follow-up posts for the areas still marked as gaps.
 
 Run it as an asynchronous task so high effort does not time out: `parallel-cli research run -f prompt.txt --processor pro --text --no-wait --json`, then `parallel-cli research poll <run_id> --timeout 1200 -o deep-research-pro`.
 
@@ -85,6 +85,12 @@ Use these as Parallel web_search queries (3 to 6 words each) or as Monitor keywo
 - Windows Server 2028 preview
 - Azure Local disconnected operations sovereign
 - Sovereign Control Panel public preview
+- Azure Arc Google Cloud connector GA
+- Arc Kubernetes onboarding GKE EKS
+- Hotpatch Azure Arc free Windows Server 2025
+- Azure Policy enrollments IP filtering
+- Azure Service Groups generally available
+- Resiliency Manager regional resiliency preview
 
 ### Data
 - Azure HorizonDB generally available
@@ -384,3 +390,9 @@ Use these as Parallel web_search queries (3 to 6 words each) or as Monitor keywo
 - The year-in-review sweep (after 10 December 2026) found the Azure Cosmos DB Year in Review (12 December 2026). Comparing its Ignite items with the already cited Cosmos DB Ignite post showed four Ignite announcements that the existing bundled Cosmos DB row did not record. When a year-in-review or roundup links an Ignite post that is already cited, check each item it lists against the rows that cite that post, not just against the URL list.
 - Five `parallel-cli search` sweeps ran alongside the deep research: the monitor query, a dated domain-limited follow-up, gap areas, year-in-review posts and Copilot Code GA and licensing.
 - Added terms: Azure Database for MySQL Premium SSD v2, Cosmos DB semantic reranker BM25 score projection, Microsoft Embedding 1 Cosmos DB, Cosmos DB throughput buckets GA, Azure RBAC integration Cosmos DB, Azure Cosmos DB year in review 2026.
+
+29 December 2026 (run 19)
+- Deep research at pro via `parallel-cli` (`trun_249f1a154b184817bfb651a643b1ed7f`) finished in about 2 minutes with 143 cited pages excluded (14,310 characters). It found three uncited official Ignite posts on techcommunity boards not searched by name before: azurearcblog (Azure Arc Ignite roundup, 4573259), azuregovernanceandmanagementblog (governance roundup, 4571751) and reliability-and-resiliency-in-azure (regional resiliency, 4573795). Add these boards to the product-group board list in the prompt.
+- When a board already has one cited Ignite post (such as the Azure Arc portal updates post), check the board for a second Ignite roundup; the Arc roundup covered different items from the cited portal post.
+- Leads tied to Ignite only by a third-party index (Aspire 17, Planner unified plans) did not mention Ignite on the official page, so they were not added.
+- Added terms: Azure Arc Google Cloud connector GA, Arc Kubernetes onboarding GKE EKS, Essential Machine Management Day N, Arc TPM-backed identity, Hotpatch Azure Arc free Windows Server 2025, Fleet Manager Flux GitOps, Azure Policy enrollments IP filtering, Azure Service Groups GA, regional resiliency Resiliency Manager gated preview.
