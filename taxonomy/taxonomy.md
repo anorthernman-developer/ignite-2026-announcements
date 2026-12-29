@@ -65,7 +65,7 @@ Azure compute, operations, migration, AI infrastructure, Azure Local, sovereign 
 - Azure AI infrastructure: AI infrastructure
 - Azure API Management: Agent governance, Regions
 - Azure App Service: App hosting
-- Azure Arc: Hybrid and multicloud management
+- Azure Arc: Hybrid and multicloud management, Identity and security, Server management
 - Azure Blob Storage: Object storage
 - Azure Boost: Networking and storage acceleration, Storage acceleration and confidential computing, VM networking
 - Azure Catalyst: Migration, Migration and modernisation
@@ -80,7 +80,7 @@ Azure compute, operations, migration, AI infrastructure, Azure Local, sovereign 
 - Azure Files: File storage
 - Azure Functions: Agentic functions, Connectors, Durable execution, Language runtimes
 - Azure IoT: Industrial AI
-- Azure Kubernetes Fleet Manager: Multi-cluster
+- Azure Kubernetes Fleet Manager: Kubernetes operations, Multi-cluster
 - Azure Kubernetes Service: Developer tools, GPU, Networking, Node lifecycle, Sandboxing, Security
 - Azure Linux: Operating system
 - Azure Local: Confidential computing, Sovereign and hybrid
@@ -90,14 +90,17 @@ Azure compute, operations, migration, AI infrastructure, Azure Local, sovereign 
 - Azure Monitor: AI-assisted operations, Agent observability, Cost efficiency, Monitoring coverage, Observability
 - Azure NetApp Files: File storage
 - Azure Networking: Network infrastructure
+- Azure Policy: Governance
 - Azure Resource Manager: Agentic operations
 - Azure SRE Agent: Agentic operations
+- Azure Service Groups: Governance
 - Azure Storage: AI inference and agent state
 - Azure Storage Discovery and Storage Actions: Storage management
 - Azure Virtual Machines: Compute, Cost optimisation, Deployment, Resilience, SAP and memory-intensive workloads, Security
 - Azure Workload Center: SAP and Oracle
 - Azure confidential computing: Confidential computing
 - Azure resiliency: Resilience
+- Hotpatch enabled by Azure Arc: Patching
 - Kubernetes Center: AI infrastructure, Multi-cluster
 - Microsoft Sovereign Cloud: Sovereignty
 - Windows Server: Server OS

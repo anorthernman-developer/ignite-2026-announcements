@@ -290,7 +290,9 @@
             {
               "name": "Azure Arc",
               "capability_areas": [
-                "Hybrid and multicloud management"
+                "Hybrid and multicloud management",
+                "Identity and security",
+                "Server management"
               ]
             },
             {
@@ -389,6 +391,7 @@
             {
               "name": "Azure Kubernetes Fleet Manager",
               "capability_areas": [
+                "Kubernetes operations",
                 "Multi-cluster"
               ]
             },
@@ -458,6 +461,12 @@
               ]
             },
             {
+              "name": "Azure Policy",
+              "capability_areas": [
+                "Governance"
+              ]
+            },
+            {
               "name": "Azure Resource Manager",
               "capability_areas": [
                 "Agentic operations"
@@ -467,6 +476,12 @@
               "name": "Azure SRE Agent",
               "capability_areas": [
                 "Agentic operations"
+              ]
+            },
+            {
+              "name": "Azure Service Groups",
+              "capability_areas": [
+                "Governance"
               ]
             },
             {
@@ -508,6 +523,12 @@
               "name": "Azure resiliency",
               "capability_areas": [
                 "Resilience"
+              ]
+            },
+            {
+              "name": "Hotpatch enabled by Azure Arc",
+              "capability_areas": [
+                "Patching"
               ]
             },
             {
