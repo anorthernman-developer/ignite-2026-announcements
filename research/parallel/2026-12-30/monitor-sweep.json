@@ -1,0 +1,178 @@
+{
+  "search_id": "search_dc7e9126acfe6b7cce1e0cc2940a26fa",
+  "session_id": "session_dc7e9126acfe6b7cce1e0cc2940a26fa",
+  "status": "ok",
+  "results": [
+    {
+      "url": "https://devblogs.microsoft.com/foundry/whats-new-in-foundry-agent-service-at-ignite-2026",
+      "title": "What's new in Foundry Agent Service at Ignite 2026 | Microsoft Foundry Blog",
+      "publish_date": "2026-11-18",
+      "excerpts": [
+        "### Voice conversations to your agents, now generally available\n\nTalking to AI should feel as natural as talking to a person. [Voice agents](https://learn.microsoft.com/en-us/azure/foundry/agents/how-to/configure-voice-agent?pivots=foundry-portal) in Foundry Agent Service are now generally available, giving organizations an enterprise-grade way to add real-time voice to their agents. That covers serving customers, supporting employees, and powering in-car and in-app assistants.\n\n* **Conversations that feel human:** people can interrupt, pause and change direction, and the agent keeps up.\n* **Builds on what you already have:** add voice to existing agents without rewriting them, and connect to phone and contact center systems through native telephony.\n* **Production-ready from day one:** build, deploy, monitor and improve voice agents on the same managed platform as the rest of your agents.\n\nThousands of customers have adopted voice agents since public preview, across customer service, automotive, education, HR and public services. [**[Read what\u2019s new in Azure Speech in Foundry Tools\u2192]**](https://aka.ms/azure-speech-ignite-26-blog)\n\n### Connect tools and act across applications\n\nAt Ignite, we\u2019re expanding how Foundry agents connect to tools, business context, and other agents. Work IQ and Fabric IQ integrations, in preview, bring Microsoft 365 context and Fabric data into agent workflows. Web Search powered by Web IQ is generally available for prompt agents, with Toolbox support coming soon, while the generally available A2A tool connects Foundry and external agents. Toolboxes make these capabilities reusable through a managed MCP endpoint, with expanded skills support, a monitoring dashboard, and preview tool policies."
+      ]
+    },
+    {
+      "url": "https://news.microsoft.com/events/ignite/2026/book-of-news",
+      "title": "Microsoft Ignite 2026 | Book of News",
+      "publish_date": "2026-09-30",
+      "excerpts": [
+        "* Azure Confidential Clean Room, which will enable organizations to bring data together for multiparty analytics while helping protect each participant\u2019s sensitive raw data from other collaborators and cloud operators. This will open new opportunities to generate shared insights without giving up control of protected information.\n\n[**Learn more about this news.**](https://aka.ms/acc-ignite2026)\n\n#### Built for the agentic AI era, Azure Cobalt 200 virtual machines are now generally available\n\nAzure Cobalt 200 virtual machines (VMs), built on Microsoft\u2019s own Arm-based processor, are now generally available. They will be deployed in 24 Azure regions by the end of the year, adding to existing datacenter deployments in Australia East, Central US, East US, Indonesia Central, Italy North, South Central US, Spain Central, Sweden Central, UK South, West US 2 and West US 3."
+      ]
+    },
+    {
+      "url": "https://techcommunity.microsoft.com/blog/microsoft-copilot-blog/whats-new-in-copilot-cowork-at-ignite-2026/4572242",
+      "title": "What's new in Copilot Cowork at Ignite 2026 | Microsoft Community Hub",
+      "publish_date": "2026-11-17",
+      "excerpts": [
+        "_Cowork composer with Auto adjust effort on._\n\nFor more complex tasks, Auto now **splits the work across multiple models with subagents** that run side by side, each using the model best suited to its part, then brings everything back together into one finished result. A competitive analysis, for example, can research every competitor in parallel and come back as a single brief.\n\n_Cowork with Auto turned on, running subagents side by side on a task._\n\nAnd with [Home](https://aka.ms/Copilotapp_home_blog) in the Copilot app, Copilot recognizes when a request in Chat needs more than an answer and offers to move it to Cowork, so users get there right when their work calls for it. These enhancements to Auto are available today in Frontier, and watch Charles Lamanna break down how Auto works in his recent [video](https://lnkd.in/p/dskKV3Rn) .\n\n## Know what to hand off next\n\nThe hardest part of delegating is often knowing what to hand off. **Proactive recommendations, powered by Work IQ** , read the signals across your email, meetings and Teams chats and suggest the next task worth giving to Cowork, like preparing for tomorrow's customer call or closing out a thread that's waiting on you. Because Work IQ understands your work, your relationships and your organization, those suggestions reflect what actually matters to you this week. Recommendations appear right below the composer: pick one and Cowork gets started, so you stay ahead of what's most pressing. Proactive recommendations are available today in Frontier.\n\nProactive recommendations below the Cowork composer; picking one starts the task.\n\n## Create on-brand work and apps your team keeps using\n\nCowork already creates the documents and decks your work runs on. Now it makes them look like they came from your company from the first draft. With **Brand Kit in Cowork** , rolling out now, name your organization's brand kit in your prompt, like \"Create the Q3 review deck using the Contoso brand kit,\" and Cowork applies its colors, fonts and brand voice as it creates, so content starts on brand instead of being restyled afterward.\n\nAnd when a piece of work is worth more than a one-time deliverable, like the tracker your team rebuilds every week or the dashboard leadership keeps asking for, **app building in Cowork, now generally available,** turns it into an app: describe what you need or turn the result of a task into one, then publish and share it so your team keeps using it. Apps run in your tenant on the [Copilot Managed Runtime](https://aka.ms/copilotmanagedruntime-ignite-blog) **, also generally available,** so IT can see and manage every app in the Microsoft 365 admin center."
+      ]
+    },
+    {
+      "url": "https://blogs.microsoft.com/blog/2026/11/17/ignite-2026-building-the-frontier-ecosystem",
+      "title": "Ignite 2026: Building the frontier ecosystem - The Official Microsoft Blog",
+      "publish_date": "2026-11-17",
+      "excerpts": [
+        "### **Models**\n\nFor us, it is about mapping intelligence to a given task, with the best economics. This is something we can uniquely do in the context of real-world tasks by tuning our products, harness and tools, and the model system, end-to-end.\n\nAnd today we are thrilled to announce [Microsoft-Decision-1.1](https://commandline.microsoft.com/microsoft-decision-model-ga/) , which is now generally available and ready for enterprise deployment. We have added multimodal support. And we have improved performance, making decisions more accurate and responses faster. Already, more than 4,000 customers have used it. And we ourselves are using it for core tasks like routing, data labeling, personalization, content filtering and hundreds of other use cases."
+      ]
+    },
+    {
+      "url": "https://techcommunity.microsoft.com/blog/microsoft-copilot-blog/office-at-ignite-2026-from-apps-to-agentic-system-of-work/4572226",
+      "title": "Office at Ignite 2026: From apps to agentic system of work | Microsoft Community Hub",
+      "publish_date": "2026-11-17",
+      "excerpts": [
+        "Skills and connectors link your workflows, and Today, Pages, and Workspaces make Copilot more proactive and collaborative. Wherever you start, AI takes on more of the work while you stay in charge.\n\n## Bring full power of Office into the Copilot app\n\n**Office in the Copilot app: From conversation to creation to collaboration.** Starting today, [Office in the Copilot app](https://techcommunity.microsoft.com/blog/microsoft-copilot-blog/introducing-office-in-the-new-microsoft-copilot-app/4561230?previewMessage=true) is generally available. Ask Copilot to turn your research notes into a launch brief, and a Word document opens next to your conversation. Shape the document with prompts or click in and edit it yourself. The same goes for a budget model in Excel or an on-brand deck in PowerPoint. Bring your team in to provide live edits and coauthoring and transition from the Copilot app into the rich Office apps whenever you need them."
+      ]
+    },
+    {
+      "url": "https://devblogs.microsoft.com/cosmosdb/whats-new-azure-cosmos-db-ignite-2026",
+      "title": "What's new in Azure Cosmos DB at Microsoft Ignite 2026 - Azure Cosmos DB Blog",
+      "publish_date": "2026-11-17",
+      "excerpts": [
+        "**New announcements include:**\n\n* **AI-assisted data modeler and updates to the Azure Cosmos DB extension for Visual Studio Code (public preview):** Design data models using AI-assisted recommendations based on document structures, query patterns, write distribution, and expected growth. Identify potential hot partitions and cross-partition queries, compare partition-key strategies, and generate Bicep, Terraform, or SDK configurations. An updated account dashboard also simplifies resource navigation directly in VS Code. [Learn more.](https://aka.ms/vscode-data-modeler)\n* **Azure Cosmos DB Shell (generally available):** Query and manage documents, import and export datasets, and inspect indexing and throughput configurations using a consistent command-line experience. Available in the terminal, VS Code, and Azure portal, the shell also supports MCP integration for AI-agent workflows. [Learn more.](https://aka.ms/cosmosdb-shell)\n* **Azure Cosmos DB SDK for Rust (generally available):** Build applications using a native Rust client for Azure Cosmos DB for NoSQL. Built-in automatic retries, partition-level failover, circuit breaking, and efficient binary encoding help applications handle failures with less custom resilience logic. [Learn more.](https://aka.ms/CosmosRustSDKDocs)\n* **Managed MCP Server in Azure Cosmos DB (public preview):** Connect AI agents to operational data through a Microsoft-managed Model Context Protocol endpoint. Agents can discover schemas, retrieve documents, and use full-text, vector, and hybrid search with Azure identity and role-based access controls\u2014without developers having to deploy and maintain their own MCP server infrastructure. [Learn more.](https://aka.ms/cosmosdb-mcp-service)\n\nTogether, these capabilities streamline development workflows and make it easier to move from application design to implementation and AI-agent integration.\n\n## Power agents and their memories\n\nAgents need relevant, up-to-date information to understand user requests, retrieve context, and generate grounded responses.\n\nAzure Cosmos DB brings schemaless flexibility, vector search, full-text search, hybrid retrieval, and agent memory workflows together in one database. At Ignite, we\u2019re expanding the capabilities available for retrieval and agent memory.\n\n[Automatic embedding generation for Azure Cosmos DB](https://aka.ms/CosmosEmbeddingGeneration) , now in public preview, lets developers generate vector embeddings right where their data lives.\n\nWe are excited to announce [Microsoft.Embedding-1](https://aka.ms/MicrosoftEmbeddingOneBlog) , a new multimodal embedding model with single- and multi-vector support for more granular matching, developed by the Cosmos DB team in partnership with Microsoft Research. The model is available via the Azure Cosmos DB embedding generation service, and can be used with and without Azure Cosmos DB."
+      ]
+    },
+    {
+      "url": "https://www.microsoft.com/en-us/copilot/blog/2026/11/17/copilot-at-microsoft-ignite-expanding-whats-possible-with-intelligence-built-for-work",
+      "title": "Copilot at Microsoft Ignite: Expanding what\u2019s possible with intelligence built for work | Microsoft Copilot Blog",
+      "publish_date": "2026-11-17",
+      "excerpts": [
+        "# Copilot at Microsoft Ignite: Expanding what\u2019s possible with intelligence built for work\n\nNov 17, 2026\n\nShare\n\nJared Spataro headshot\n\nBy\n\n[Jared Spataro , jump to author bio](#m365-single-author-bio-0)\n\nMicrosoft 365 Copilot\n\nThe power of AI wherever you go.\n\n[Try Copilot Chat](https://microsoft.com/en-us/microsoft-365/copilot)\n\n/\n\n1x\n\n[Copilot logo](https://azure.microsoft.com/en-us/products/cognitive-services/text-to-speech) Powered by Microsoft Copilot\n\nThis morning, at Microsoft Ignite 2026, we shared how [our vision for Copilot](https://blogs.microsoft.com/blog/2026/09/25/introducing-the-new-copilot-with-home-code-and-autopilot/) is becoming real for customers. **Home** , where **Chat** and **Cowork** come together, and **Office in Copilot** are now generally available."
+      ]
+    },
+    {
+      "url": "https://techcommunity.microsoft.com/blog/copilot-managed-runtime-blog/copilot-managed-runtime-is-now-generally-available-with-additional-new-preview-f/4571846",
+      "title": "Copilot Managed Runtime is now generally available, with additional new preview features | Microsoft Community Hub",
+      "publish_date": "2026-11-17",
+      "excerpts": [
+        "Today at Microsoft Ignite, we\u2019re announcing that Microsoft Copilot Managed Runtime is generally available and beginning to roll out to tenants. Copilot Managed Runtime brings Microsoft-operated hosting together with identity, governed data access, and app lifecycle management, giving teams the foundation for turning the apps they create into managed apps they can use for enterprise work and IT can trust .\n\n## Build in the tools that fit your team\n\nMakers can start in Copilot Code, Copilot Cowork, Copilot Studio, GitHub Copilot, VS Code or third-party development platforms and tools. Copilot Managed Runtime provides Microsoft-managed hosting and execution for published apps across these paths. That gives teams room to choose how they build, and open collaboration opportunities across products all while bringing their published apps onto a common operating foundation."
+      ]
+    },
+    {
+      "url": "https://techcommunity.microsoft.com/blog/integrationsonazureblog/whats-new-in-azure-api-management-at-microsoft-ignite-2026/4574194",
+      "title": "What's new in Azure API Management at Microsoft Ignite 2026 | Microsoft Community Hub",
+      "publish_date": "2026-11-17",
+      "excerpts": [
+        "### Azure AI Gateway is now generally available\n\nGet AI applications and agents to production faster with Azure AI Gateway. This fully managed Azure service gives developers the flexibility to build with models and MCP tools across providers, while platform teams centrally govern access, policies, and AI spend without managing gateway infrastructure.\n\nPreviously available in public preview as the AI Gateway tier of Azure API Management, it's now a standalone Azure service.\n\nWith Azure AI Gateway, organizations can:\n\n* **Accelerate AI development:** Connect to models and MCP tools across providers using stable aliases, flexible routing, and automatic failover. Model Router (preview) can also select models based on cost or quality objectives."
+      ]
+    },
+    {
+      "url": "https://techcommunity.microsoft.com/blog/azuresqlblog/whats-new-in-databases-at-microsoft-ignite-2026-ai-ready-data-for-apps-and-agent/4570764",
+      "title": "What's new in databases at Microsoft Ignite 2026: AI-ready data for apps and agents | Microsoft Community Hub",
+      "publish_date": "2026-11-17",
+      "excerpts": [
+        "##### **Build on one PostgreSQL foundation, from Azure to Fabric**\n\nAt Ignite last year, we introduced [Azure HorizonDB](https://azure.microsoft.com/products/horizondb) in preview. Today, Azure HorizonDB is generally available: a fully managed, PostgreSQL-compatible database service built for mission-critical and AI-powered applications.\n\nWith Azure HorizonDB, teams can build AI applications directly on transactional data using built-in vector search, AI Functions and AI Pipelines that invoke models from SQL queries, along with built-in AI model management in preview. With the PostgreSQL extension for VS Code, developers can manage, tune, and monitor their databases with AI assistance in the same editor where they write their application code."
+      ]
+    },
+    {
+      "url": "https://azure.microsoft.com/en-us/blog/microsoft-ignite-2026-whats-new-in-azure-the-platform-purpose-built-for-ai",
+      "title": "Microsoft Ignite 2026: What's new in Azure, the platform purpose-built for AI | Microsoft Azure Blog",
+      "publish_date": "2026-11-17",
+      "excerpts": [
+        "This week at Microsoft Ignite, we\u2019re sharing what\u2019s new across every layer of the platform. New capabilities spanning compute, storage, and networking let you run AI at scale with the control of your own infrastructure, without having to build, secure, and operate all of it yourself. [**Azure Catalyst**](https://aka.ms/azure-catalyst) brings agent-led modernization together in one experience from estate to code.\n\nPostgreSQL now has two homes at Microsoft: [**Azure HorizonDB**](https://azure.microsoft.com/en-us/products/horizondb) , generally available for mission-critical scale, and the new [**Fabric HorizonDB**](https://aka.ms/Fabric-HorizonDB) , which connects your PostgreSQL apps to analytics and AI. And [**Fabric apps**](https://microsoft.com/en-us/microsoft-fabric/features/rayfin) , now generally available, let your teams turn trusted enterprise data into working apps."
+      ]
+    },
+    {
+      "url": "https://devblogs.microsoft.com/foundry/hosted-agents-foundry-agent-service-ignite-2026",
+      "title": "Hosted agents in Foundry Agent Service at Ignite 2026: from pilot to production inside your enterprise boundaries | Microsoft Foundry Blog",
+      "publish_date": "2026-11-18",
+      "excerpts": [
+        "## At a glance\n\n|What\u2019s new |What it means for you |Status |\n| --- | --- | --- |\n|Shared subnet IPs |Run many more sessions from the same subnet; your session quota still applies |Generally available (GA) |\n|Private CA trust |Call internal services that use your company\u2019s certificates, with certificate checks still on |Public preview |\n|Network egress controls |One place to decide where an agent can connect, enforced outside the agent |Generally available (GA) |\n|Azure Policy governance for egress |Admins require compliant egress settings across a subscription or resource group |Public preview in select regions |\n|Deploy hosted agents to your own AKS clusters |Foundry\u2019s agent runtime on your own AKS cluster |Public preview |\n|Long-running resilient execution |Opt-in recovery for long jobs after a crash or redeploy |Generally available |\n|Configurable idle timeout |Sessions can wait from 2 minutes to 4 hours between requests |Generally available |\n|Memory snapshots |Faster cold starts for agents with heavy startup |Public preview |"
+      ]
+    },
+    {
+      "url": "https://techcommunity.microsoft.com/blog/azurearcblog/whats-new-with-sovereign-private-cloud-at-microsoft-ignite-2026/4573886",
+      "title": "What's new with Sovereign Private Cloud at Microsoft Ignite 2026 | Microsoft Community Hub",
+      "publish_date": "2026-11-17",
+      "excerpts": [
+        "# Sovereign AI in customer-controlled infrastructure\n\n**Foundry Local is now generally available on Azure Local.** Organizations can deploy and run AI models close to their data, enabling local inference in connected and disconnected environments while maintaining control over their infrastructure, data, and operations.\n\nWe\u2019re also expanding Foundry Local beyond model inference to support agentic AI scenarios on Azure Local. This release includes:\n\n* **Model catalog:** Run AI models locally from an expanding model catalog, keeping inference close to data, applications and operations.\n* **Agentic retrieval:** Ground AI in local enterprise data with local ingestion, indexing, and search, plus agents, tool calling, a Model Context Protocol (MCP) server, and a built-on chat experience.\n* **Agent service (preview):** Build and orchestrate agents, even in fully disconnected environments.\n* **Guardrails (preview):** Apply guardrails using the guardrail model of their choice.\n\n**  \nSupport for NVIDIA HGX B300 systems.** As AI workload grow, many organizations need more compute capacity close to their data. Azure Local is expanding hardware support to include NVIDIA HGX B300 systems, so customers can run large-scale, multi-GPU inference, and agentic workloads, including bring-your-own models, on infrastructure they control.\n\nValidated systems from Dell, HPE, and Lenovo will give customers a choice of hardware for scaling AI in their own environments. We\u2019ll share more details as these systems become available.\n\n# Confidential computing on Azure Local\n\n**Confidential VMs powered by AMD SEV-SNP are now generally available** on supported AMD EPYC processors, providing hardware-backed memory encryption and attestation to help protect sensitive workloads while running. We're also expanding hardware choice with **Intel TDX-based confidential VMs in preview** on Intel Xeon processors."
+      ]
+    },
+    {
+      "url": "https://azure.microsoft.com/en-us/blog/introducing-azure-catalyst-agentic-modernization-and-new-ai-infrastructure-innovations",
+      "title": "Introducing Azure Catalyst agentic modernization and new AI infrastructure innovations | Microsoft Azure Blog",
+      "publish_date": "2026-11-17",
+      "excerpts": [
+        "Of everything we\u2019re announcing this week, three areas matter most:\n\n1. **Building the next generation of AI applications.** Silicon, compute, storage, and networking work as one system across Azure for inference, training, and agents. A new connected path from Microsoft Foundry to Azure Kubernetes Service (AKS) gives you choice in how and where you run AI.\n2. **Modernizing apps and data with agents.** Azure Catalyst uses AI agents to modernize applications, data _,_ and infrastructure in a fraction of the time and cost of traditional methods, turning decades of technical debt into the fastest path to AI.\n3. **Extending AI wherever you operate.** Azure Local, flex nodes for AKS and Microsoft Foundry extend AI across cloud and distributed environments, governed through Azure Arc.\u202fWindows Server 2028, now in public preview, and Windows PCs, bring AI closer to applications, data _,_ and users, providing the choice\u202fto meet workload-specific data, performance, regulatory _,_ and cost needs.\n\n...\n\n[Learn more about Azure Kubernetes Service (AKS)](https://azure.microsoft.com/en-us/products/kubernetes-service/)\n\nUnderneath these experiences, AI applications are challenging infrastructure in new ways: writing and executing code autonomously, connecting dynamically to multiple agents, models, tools, and data, and carrying context across long-running tasks. We\u2019re advancing the infrastructure to meet each of these demands:"
+      ]
+    },
+    {
+      "url": "https://devblogs.microsoft.com/foundry/build-once-reuse-across-your-agent-fleet-tools-and-toolboxes-in-foundry",
+      "title": "Build once, reuse across your agent fleet: Tools and Toolboxes in Foundry | Microsoft Foundry Blog",
+      "publish_date": "2026-11-18",
+      "excerpts": [
+        "At Ignite, we are excited to launch the following enhancements:\n\n* **Skills support expanded:** Manage skills with the Skills CRUD API (GA, coming soon), and execute skills in prompt agent via [Shell tool](https://learn.microsoft.com/azure/foundry/agents/how-to/tools/skills-shell-tool) (preview). Toolbox will also expose skills through the official [MCP Skills extension](https://skills.extensions.modelcontextprotocol.io/) for use across compatible agents and frameworks.\n* [**Web Search**](https://learn.microsoft.com/azure/foundry/agents/how-to/tools/web-search) **powered by** [**Web IQ**](https://learn.microsoft.com/web-iq/resources/faq) **:** available in prompt agent and coming soon in Toolbox, with AI-native retrieval optimized for grounding quality, speed, and token efficiency.\n* [**Fabric IQ**](https://learn.microsoft.com/azure/foundry/agents/how-to/tools/fabric-iq) **enhancement(preview):** Discover 60+ Fabric item types, with latency and tracing improvements for semantic model and data agent integration.\n* [**Work IQ**](https://learn.microsoft.com/microsoft-365/copilot/extensibility/work-iq/mcp/quickstart/foundry) **enhancement** **(** **preview** **):** The Work IQ API brings together Web IQ and Foundry IQ at Ignite, with Fabric IQ integration to follow.\n* [**A2A tool and endpoints**](https://learn.microsoft.com/azure/foundry/agents/how-to/tools/agent-to-agent) **:** Orchestrate Foundry and external agents with the generally available A2A tool. A2A endpoints are generally available on prompt agents and in public preview on hosted agents (coming soon)."
+      ]
+    },
+    {
+      "url": "https://techcommunity.microsoft.com/blog/microsoftthreatprotectionblog/ignite-2026-whats-new-in-microsoft-defender--sentinel/4569975",
+      "title": "Ignite 2026: What's new in Microsoft Defender & Sentinel | Microsoft Community Hub",
+      "publish_date": "2026-11-17",
+      "excerpts": [
+        "#### **The foundation for agentic security**\n\n##### **ISOC now includes the full breadth of SIEM capabilities and 90 days of built-in retention**\n\nThe integrated SOC brings SIEM and threat protection together to provide the foundation for the agentic SOC. It gives people and agents shared context and the ability to see, understand, and act across the environment, so the security stack works as one system.\n\nBuilding on the [September 23 announcement](https://aka.ms/ISOC-launch-event) , core ISOC capabilities in Microsoft Defender are now generally available, including case management, playbooks, workbooks and UEBA. Workspace creation and third-party ingestion are also generally available. In addition, we are expanding the preview to include the full breadth of SIEM capabilities for eligible Defender customers, while enabling [existing Sentinel customers to opt](https://aka.ms/Sentinel-Blog-Ignite26) into ISOC."
+      ]
+    },
+    {
+      "url": "https://techcommunity.microsoft.com/blog/AzureObservabilityBlog/whats-new-in-azure-monitor-at-ignite-2026/4573974",
+      "title": "What's new in Azure Monitor at Ignite 2026 | Microsoft Community Hub",
+      "publish_date": "2026-11-17",
+      "excerpts": [
+        "**A secure, private, multimodal platform**\n\nProtected tables (public preview) give GenAI content such as prompts and responses its own RBAC, and PII redaction (public preview) detects and masks values such as emails and SSNs in Log Analytics. Cross-agent debugging (public preview) brings in telemetry from Copilot Studio agents, GitHub Copilot and Azure Copilot, with Fabric Data Agent, Microsoft 365 Agent Builder, Microsoft 365 Copilot, Cowork and OTLP agents coming soon. You can also inspect images, PDFs and audio in agent interactions (private preview), and a lower-cost SKU for agent telemetry with a starter kit and free tier is coming soon. Learn more: [aka.ms/ProtectGenAIContent](https://aka.ms/ProtectGenAIContent) | [aka.ms/ProtectGenAIPii](https://aka.ms/ProtectGenAIPii)\n\n**Find and close monitoring gaps across the stack**\n\nOpenTelemetry onboarding is now generally available for apps on Azure VMs, scale sets and AKS, and AKS control plane metrics are generally available. Monitoring Coverage gives you one place to see coverage for VMs, AKS and Arc-enabled Kubernetes and apply recommendations in batches of up to 100 resources. New platform telemetry coverage (preview) extends this to resources such as storage accounts and key vaults, with data flow validation that flags problems before they cause data loss. Learn more: [aka.ms/AzMonOTLPIgnite 2026](https://aka.ms/AzMonOTLPIgnite2026) | [M onitoring coverage in Azure Monitor - Azure Monitor | Microsoft Learn](https://learn.microsoft.com/en-us/azure/azure-monitor/fundamentals/monitoring-coverage)"
+      ]
+    },
+    {
+      "url": "https://techcommunity.microsoft.com/blog/agent-365-blog/whats-new-in-microsoft-agent-365-ignite-2026/4571753",
+      "title": "What's new in Microsoft Agent 365: Ignite 2026 | Microsoft Community Hub",
+      "publish_date": "2026-11-17",
+      "excerpts": [
+        "IT keeps ownership, tools, and lifecycle clear, security contains agent risk, and business leaders see what AI costs and what it returns.\n\nThere's a lot to explore in Agent 365 at Ignite, and Microsoft\u2019s broader approach to securing AI. Here are five highlights you won't want to miss:\n\n* **Agent 365 Business Analytics** : see where AI investments are delivering value across the org and for your team, with usage, spend forecasting and recommendations (Frontier preview).\n* **Connected platforms, now with Microsoft Entra Agent ID for more partners** : in addition to Amazon Bedrock agents, agents from Google, Salesforce, Databricks, Snowflake, Anthropic, OpenAI, and more now get their own identity in Microsoft Entra, so IT and security can govern them alongside Microsoft agents. A **_guided connection wizard_** and **_secretless authentication_** make connecting faster and remove stored keys (Preview; capabilities vary by platform)."
+      ]
+    },
+    {
+      "url": "https://devblogs.microsoft.com/microsoft365dev/frontier-tuning-opens-to-more-customers-with-new-tools-for-your-teams",
+      "title": "Frontier Tuning opens to more customers, with new tools for your teams - Microsoft 365 Developer Blog",
+      "publish_date": "2026-11-18",
+      "excerpts": [
+        "### **Frontier Tuning expands private preview, putting tuning in the hands of your makers and experts.**\n\nAt launch, private preview customers worked closely with our Forward Deployed Engineers to define scenarios, set evaluation criteria and run tuning. What we learned from that work shaped the tools private preview customers can use starting today:\n\n* **The Frontier Tuning plugin for GitHub Copilot** helps makers and subject-matter experts build a Tuning Environment together, drawing on how your work gets done through Work IQ.\n\n\n* **The Frontier Tuning CLI and APIs** let developers run tuning from the tools they already use and build tuned skills into their own agents.\n\n\n* **Publishing to Cowork as a plugin** puts your experts\u2019 judgment in user\u2019s hands once your makers sign off. And when users hit a case worth learning from, they can send it back to your Tuning Environment.\n\n\n* **Model choice** , with GPT 6 Luna and MAI Code 2 Flash available for tuning in the private preview."
+      ]
+    },
+    {
+      "url": "https://techcommunity.microsoft.com/blog/microsoft-security-blog/secure-the-data-that-fuels-ai-with-microsoft-purview/4573266",
+      "title": "Secure the data that fuels AI with Microsoft Purview | Microsoft Community Hub",
+      "publish_date": "2026-11-17",
+      "excerpts": [
+        "Microsoft Purview helps organizations secure the data that fuels AI. To act quickly and confidently, data security teams need a precise, current understanding of their sensitive data, without extra manual work, and controls that enforce protection across humans, apps, and agents. Purview helps teams understand their sensitive data, protect data across humans and AI, and stay ahead of compliance with the auditability that evolving regulations demand.\n\nAt Ignite, we're announcing enhanced classification and labeling at scale to help teams get to data protection faster, and new data loss prevention (DLP) controls that protect the data Microsoft Copilot and local agents use.\n\n#### **Ignite announcements at a glance**\n\n##### **Get to data protection faster**\n\n* **Stay current with recurring classification refresh** _(public preview January 2027):_ Automatically re-classify data that hasn\u2019t been touched in years when classifiers are updated or improved.\n* **Deploy faster with enhanced built-in sensitive information types (SITs)** _(available starting January 2027)_ : Get precise detection out of the box with less manual tuning and customization, starting with the 100+ most widely used SITs, such as credit card and U.S. Social Security numbers, and extending to all built-in SITs over time.\n* **Simplify workflows with a unified classification management experience** _(public preview):_ Find and manage all your classifiers in one place, with improved search and filtering.\n* **Accelerate data protection with auto** **-labeling scalability improvements** _(generally available):_ Now label up to 500,000 files per day, match 20M items in simulation, target sites by attribute instead of hand-picking with adaptive scopes; and apply default library labels to SharePoint libraries for data-at-rest ( _public preview)._\n\n##### **Protect data across humans and AI**\n\n* **Protect the sensitive data that Copilot uses** _(public preview January 2027)_ : Apply DLP policies that prevent Copilot from processing files with sensitive data, even when those files aren't labeled. Additionally, Copilot will not process prompts with attached or linked files containing sensitive data.\n* **Protect the sensitive data local agents use** _(public preview January 2027)_ : Gain visibility into local agent activity and apply DLP policies that prevent local agents from processing sensitive data, whether it comes from a prompt or from the files and tools the agent accesses. Additionally, data protection policies can be scoped to specific agents for more granular controls tailored to each agent\u2019s role."
+      ]
+    }
+  ],
+  "usage": [
+    {
+      "name": "sku_search",
+      "count": 1
+    },
+    {
+      "name": "sku_additional_search_results",
+      "count": 10
+    }
+  ],
+  "warnings": []
+}

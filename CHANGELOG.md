@@ -2,6 +2,22 @@
 
 All dates and times are UK time (GMT).
 
+## 30 December 2026, 09:23 GMT: run 20, Parallel deep research and monitor sweep
+
+Added (5 announcements, total now 308, all from Ignite)
+- Azure Catalyst (IGN26-AZ-084): Azure Catalyst assessment for MongoDB deployments and container workloads. Status: Public preview. Source: [Azure Migration and Modernization Blog](https://techcommunity.microsoft.com/blog/azuremigrationblog/azure-catalyst-one-connected-agent-led-modernization-experience-across-apps-data/4573988).
+- Azure Catalyst (IGN26-AZ-085): Azure Catalyst migration from VMware and Hyper-V to Azure Local with Trusted Launch. Status: Mixed: GA and public preview. Source: [Azure Migration and Modernization Blog](https://techcommunity.microsoft.com/blog/azuremigrationblog/azure-catalyst-one-connected-agent-led-modernization-experience-across-apps-data/4573988).
+- Azure Firewall (IGN26-SEC-039): Azure Firewall Premium AI policy analysis and recommendations. Status: Announced; release stage not stated. Source: [Azure Networking Blog](https://techcommunity.microsoft.com/blog/azurenetworkingblog/secure-ai-secure-with-ai-introducing-the-next-chapter-of-azure-firewall-/4573399).
+- Azure Firewall (IGN26-SEC-040): Azure Firewall Premium inline AI anti-malware and AI application protection. Status: Announced; release stage not stated. Source: [Azure Networking Blog](https://techcommunity.microsoft.com/blog/azurenetworkingblog/secure-ai-secure-with-ai-introducing-the-next-chapter-of-azure-firewall-/4573399).
+- Azure Firewall (IGN26-SEC-041): Azure Firewall Premium prompt injection protection and network DLP with Microsoft Purview. Status: Announced; release stage not stated. Source: [Azure Networking Blog](https://techcommunity.microsoft.com/blog/azurenetworkingblog/secure-ai-secure-with-ai-introducing-the-next-chapter-of-azure-firewall-/4573399).
+
+How the run went
+- Deep research ran at high effort (pro processor) through `parallel-cli` (`trun_249f1a154b184817b80f09406a19eb39`) and completed in about 1 to 2 minutes. The prompt excluded all 146 cited source pages (13,036 characters). Tech Community posts were grouped by board to keep the prompt under 15,000 characters.
+- Deep research returned no new eligible announcement. The monitor sweep returned 20 previously cited pages.
+- Two additional Parallel web searches ran: a dated follow-up sweep and a product-specific gap sweep. The gap sweep found both sources used for today's additions.
+- No status change to an Ignite 2026 announcement since 29 December 2026 was confirmed on an official Microsoft page. According to the deep research report, Microsoft Learn describes Copilot Code as rolling out gradually; Foundry hosted agents on customers' own AKS remain in public preview since 4 December 2026.
+- Saved outputs under `research/parallel/2026-12-30/`; the candidates not added are listed in its `summary.md`. Updated `scripts/data.py`, `scripts/build.py`, `search-terms/parallel-search-terms.md` and the out-of-date counts in `README.md`, and rebuilt the data files, `LLM.TXT` and `taxonomy/`.
+
 ## 29 December 2026, 09:30 GMT: run 19, Parallel deep research and monitor sweep
 
 Added (8 announcements, total now 303, all from Ignite)

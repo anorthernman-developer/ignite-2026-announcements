@@ -1,0 +1,178 @@
+{
+  "search_id": "search_e852acbb82863c4cce8214747cc96812",
+  "session_id": "session_dc7e9126acfe6b7cce1e0cc2940a26fa",
+  "status": "ok",
+  "results": [
+    {
+      "url": "https://techcommunity.microsoft.com/blog/AzureCompute/what%E2%80%99s-new-in-azure-boost-%E2%80%94-ignite-2026/4582230",
+      "title": "What\u2019s New in Azure Boost \u2014 Ignite 2026 | Microsoft Community Hub",
+      "publish_date": "2026-12-15",
+      "excerpts": [
+        "## More of the system for your workload\n\nAI applications thrive on fast networking, storage, and efficient data movement alongside powerful compute. Azure Boost provides a foundational layer of infrastructure-level acceleration, offloading virtualization, networking, and storage operations to purpose-built hardware and software. This improves infrastructure efficiency and frees up CPU resources for customer workloads.\n\nAt Ignite 2026, Microsoft showed how Azure Boost continues to advance. Azure Boost now ships on every new VM series and delivers up to 400 Gbps of networking on generally available VMs. In preview, it brings Guest RDMA to general-purpose VMs and up to 400,000 new connections per second (CPS) to network-optimized VMs. Microsoft also showcased next-generation storage performance, including up to 20 GB/s of remote storage, and protected I/O for confidential computing.\n\nHere are the highlights:\n\n* Connection scale and bandwidth for AI services: Network-optimized v6 VMs (preview) support up to 400,000 new connections per second (CPS), and the largest Esv7 and Edsv7 sizes deliver up to 400 Gbps through the Microsoft Azure Network Adapter (MANA), generally available today.\n* Azure Boost on every new VM series: Every new Azure VM series ships with Azure Boost. It runs across Intel, AMD, and Azure Cobalt VM families and supports GPU & HPC VMs.\n* Improved local and remote storage performance: Azure Boost VMs such as Esv7 and Edsv7 deliver up to 20 GB/s and 800,000 IOPS of remote storage per VM today. In engineering demonstrations, next-generation Azure Boost achieved up to 117 GB/s of local NVMe throughput and 20 million IOPS under specific test configurations.\n* Guest RDMA (public preview) is now available on supported general-purpose VM sizes built on Intel\u2019s 5th Generation Xeon\u00ae Platinum 8573C (Emerald Rapids) processor and AMD's 5th Generation EPYC\u2122 9005 processor, enabling high-throughput, low-latency VM-to-VM connectivity.\n* Compute Disk Cache accelerates cache-friendly customer workloads for Premium SSD v2 and Ultra Disk engagements. Automatic Cache Bypass detects disk level operations to optimize data path routes for disks performing sustained writes and low-cache-hit reads around the cache.\n* Protected-I/O technology showcase combines Intel TDX Connect and Azure Boost Confidential Device to extend confidential computing to device interactions.\n\n...\n\n## Move more data, with less infrastructure contention\n\n### Networking for connection-heavy applications\n\nAI applications and agent orchestration rely on fast, predictable connections between models, databases, and tools. Through the Microsoft Azure Network Adapter (MANA), Azure Boost already delivers up to **400 Gbps of network bandwidth** on the largest Esv7 and Edsv7 VM sizes. Network-optimized Dnsv6 VMs, now in preview, support up to **400,000 new connections per second (CPS)** . To get the full benefit, VMs need a current OS image with the latest MANA drivers.\n\n**MANA** **(Microsoft Azure Network Adapter)** provides a next generation driver interface across Azure Boost enabled hardware generations, while actual performance depends on VM configuration, supported drivers, and documented networking limits.\n\n...\n\nCompared with the fully cached configuration, throughput increased from 4.0 GB/s to 8.2 GB/s, the observed VM limit in this test. Average write latency decreased from 5.4 ms to 0.6 ms, while average read latency for data served from the local cache decreased from 1.4 ms to 0.08 ms.\n\n## Guest RDMA: hardware-offloaded communication inside the guest\n\nAzure Boost announces availability of **RDMA feature in Guest VMs in public preview across all regions** on supported VM sizes as per the [**Enable Guest RDMA (Preview) on Azure Boost VMs | Microsoft Learn.**](https://learn.microsoft.com/en-us/azure/virtual-network/guest-rdma) Guest RDMA enables applications to transfer data directly bypassing the TCP/IP stack thus reducing CPU overhead and providing low latency.\n\nFigure 2. Guest RDMA provides a hardware-offloaded data path between supported VMs."
+      ]
+    },
+    {
+      "url": "https://devblogs.microsoft.com/foundry/trusted-agents-need-trusted-content-whats-new-in-azure-document-intelligence-and-content-understanding",
+      "title": "Trusted agents need trusted content: what's new in Azure Document Intelligence and Content Understanding | Microsoft Foundry Blog Azure Document Intelligence and Content Understanding: What's New",
+      "publish_date": "2026-12-11",
+      "excerpts": [
+        "**At a glance**\n\n|**Announcement** |**What it means for you** |**Status** |\n| --- | --- | --- |\n|**Unified product experience** |Azure Document Intelligence and Content Understanding come together as one product in Microsoft Foundry and the new Azure Document Intelligence and Content Understanding Studio |Available now |\n|**Content Understanding CLI** |Analyze files, draft schemas and manage analyzers with azd ai cu from Bash or PowerShell |Preview |\n|**Advanced Contextualization updates** |Higher accuracy at lower cost and latency, now powering updated 1040, 1099 Combo and 1099-DA analyzers and new K-1 and M1 analyzers |Preview |\n|**Data zone and global processing** |Run document workloads at scale with data zone and global processing |Generally available |\n|**More model choice** |GPT-5.6, GPT-6 and GPT-6.1 model families in eligible analyzer workflows |Generally available |\n|**What\u2019s coming** |GA for the unified prebuilt experience, agentic mode, Advanced Contextualization and the synchronous Read and Layout API, plus Read and Layout upgrades |Estimated Q1 2027 |\n\n...\n\nAt Ignite we announced that **Azure Document Intelligence and Content Understanding are becoming one product** , and you can try it today in Microsoft Foundry and in the new [Azure Document Intelligence and Content Understanding Studio](https://contentunderstanding.ai.azure.com/home) . In the unified experience you can choose Read, Layout and prebuilt analyzer versions across Document Intelligence and Content Understanding, all in one place, and compare them side by side to pick the one that fits your workload .\n\nWhat isn\u2019t changing matters just as much. Existing APIs, endpoints, SDKs and billing remain in place, so there is no forced migration and no code change. If a Document Intelligence workload meets your production requirements today, keep it. When a new scenario calls for unstructured extraction, reasoning, RAG or multimodal content, you\u2019ll find those capabilities in the same experience.\n\n...\n\n**New: Advanced Contextualization updates, data zone and model choice**\n\n**Advanced Contextualization: higher accuracy at lower cost**\n\n**Advanced Contextualization (preview)** applies domain knowledge more efficiently. Across 19 US tax-form categories, Content Understanding 2.0 preview with Advanced Contextualization raised mean F1 accuracy from 97.41% to 99.32%, lowered modeled cost by 51%, and ran about twice as fast as version 1.0. These are modeled benchmark estimates; actual cost depends on your meters, model usage and current rates. Advanced Contextualization now powers updated 1040, 1099 Combo and 1099-DA analyzers, and new prebuilt tax analyzers for US Schedule K-1 and Minnesota Form M1 are in preview. We plan to bring it to more prebuilt domains and to custom analyzers.\n\n...\n\n**More model choice and data zone processing**\n\nContent Understanding supports the GPT-5 series and adds the GPT-5.6, GPT-6 and GPT-6.1 model families in eligible analyzer workflows, so you can pick the right balance of accuracy, latency and cost. Data zone and global processing are now generally available for workloads at scale. For benchmarks and model recommendations, read [Content Understanding adds GPT-6.1, 6, and 5.6](https://devblogs.microsoft.com/foundry/content-understanding-adds-gpt-5-6-gpt-6-and-gpt-6-1-choose-the-right-model-for-your-workload/) ."
+      ]
+    },
+    {
+      "url": "https://devblogs.microsoft.com/azure-sql/year-in-review-microsoft-sql-updates-in-2026",
+      "title": "Year in Review: Microsoft SQL updates in 2026 - Azure SQL Dev Corner",
+      "publish_date": "2026-12-10",
+      "excerpts": [
+        "## Database Hub and database agents\n\nDatabase Hub went from **early access in Atlanta** to **public preview in Barcelona** to **generally available at Ignite** . It\u2019s been fun to watch it grow up this year!\n\nDatabase Hub in Microsoft Fabric brings discovery, monitoring, and optimization into one estate view. It has real-time dashboards for Microsoft SQL, PostgreSQL, and Cosmos DB, better filtering, and visibility into end-of-support, maintenance, and issues across database groups. You can go from an estate-level finding straight to the resource that needs attention.\n\n**Generally available**\n\n* **Database Hub** , including inventory, health, performance, security, risk, and optimization signals.\n* **Database Hub CLI skill** (in skills-for-fabric). After setup, you get inventory, health, performance, and security insights right inside GitHub Copilot CLI, VS Code Copilot, Claude Code, and Cursor.\n\n**Preview**\n\n* **Copilot in Database Hub.** Explore performance trends, investigate issues, and ask follow-up questions in natural language, grounded in Database Hub information.\n\n...\n\n* **Hyperscale recommendations everywhere you assess.** In SSMS, Azure Arc, and Azure Catalyst (yes, Azure Migrate got an upgrade!), assessments now include Hyperscale service-tier recommendations, clearer readiness after remediation, and instance-level elastic-pool recommendations.\n* **Azure Arc migration for more servers.** Covers more Azure-registered and agentless server scenarios, building on September\u2019s Arc-to-Hyperscale preview.\n* **DMS private networking.** VNet peering and custom DNS for supported endpoints, so databases don\u2019t have to be exposed publicly.\n* SqlPackage 170.6 and SQL Projects SDK 2.4 (previewed at Ignite, GA November 24). Deployment history and fast comparison, pre-plan scripts, and an Azure-compatible BACPAC export option.\n\n**Across the year**"
+      ]
+    },
+    {
+      "url": "https://techcommunity.microsoft.com/blog/microsoft-copilot-blog/secure-and-govern-microsoft-copilot-and-cowork-ignite-2026-updates/4580096",
+      "title": "Secure and govern Microsoft Copilot and Cowork: Ignite 2026 updates | Microsoft Community Hub",
+      "publish_date": "2026-12-08",
+      "excerpts": [
+        "1. Protect what AI can access and use\n2. Safeguard sensitive data during AI interactions\n3. Govern your AI-ready content estate\n\nAt Ignite 2026, we announced:\n\n* Microsoft Agent 365 tool governance for Copilot Cowork\n* Microsoft Purview enhanced accuracy for built-in sensitive information types (SITs)\n* Purview Auto-labeling scalability improvements\n* Purview Data Loss Prevention (DLP) for Copilot grounding based on SITs\n* Purview DLP for Copilot prompts, extended to attached files and links\n* Purview Data Lifecycle Management retention and deletion for Copilot memory\n* Microsoft Copilot compliant web search\n* Microsoft SharePoint Admin Agent, Content Governance Hub, and Catalog management updates\n\nBe sure to watch [Ignite session BRK 211 \u2013 Secure and Govern Microsoft Copilot and Cowork](https://ignite.microsoft.com/en-US/sessions/1787856605022001Ezdz-1791588286877001CISo) for more details and demos of many of these capabilities!\n\n### 1\\. Protect what AI can access and use\n\n#### **Tool governance for Copilot Cowork**\n\n**Microsoft Agent 365** provides centralized plugin and skills governance in the Microsoft 365 admin center. You can control availability, blocking, and assignment to specific users or groups, and bring your own plugins for organization-specific capabilities. Tool governance for Copilot and Cowork is now **Generally Available** .\n\nAgent 365 Tool governance for Copilot Cowork\n\n### 2\\. Safeguard sensitive data during AI interactions\n\nCopilot already respects the access people have. But if sensitive content isn\u2019t classified, it can still be exposed. Copilot readiness starts with data readiness: discover and classify, label, control knowledge sources, and enforce in the interaction.\n\n#### **More accurate classification and labeling at scale**\n\n* **Enhanced built-in sensitive information types.** We\u2019re improving the accuracy of 400+ built-in SITs, starting with the 100+ most popular classifiers. You get precise detection out of the box, less manual tuning, and better results flowing into your policies automatically, rolling out in January 2027.\n* **Auto-labeling scalability improvements.** Admins can now label up to 500,000 SharePoint and OneDrive files per tenant per day, up from 100,000, with simulation scale up to 20 million matched items, up from 4 million, and Adaptive scope to target sites by attributes instead of hand-picking, now Generally Available. Default library labels help you label data at rest and is now in Public Preview.\n\nNew in Purview - Auto-labeling scalability improvements\n\n...\n\n### 3\\. Govern your AI-ready content estate\n\n**SharePoint Advanced Management (SAM)** helps you find and fix oversharing, guide site owners to act, and automate governance so content stays AI-ready.\n\n#### **SharePoint Admin Agent**\n\nThe SharePoint Admin Agent is now **Generally Available** . Admins can detect oversharing, manage content lifecycle, and manage storage in plain language, for example, \u201cFind overshared sites in my tenant.\u201d\n\nSharePoint Admin Agent\n\n#### **Content Governance Hub**\n\nThe **Content Governance Hub** brings SAM reports, agent recommendations, and admin actions together in the SharePoint admin center. You can dry-run before you commit, see projected impact before you approve, and actions are traceable to the admin who authorized it, now **Generally Available** .\n\nA **Content Governance Hub for site owners** , which brings admin-assigned reviews such as site inactivity, attestation, and ownership into one view with one-click actions, is now in **Public Preview** ."
+      ]
+    },
+    {
+      "url": "https://www.microsoft.com/en-us/copilot/blog/copilot-studio/new-and-improved-mcp-apps-msagent-cli-and-other-powerful-agent-capabilities-in-microsoft-copilot-studio",
+      "title": "Agent memory, MCP apps, and more | What's new in Copilot Studio | Microsoft Copilot Blog",
+      "publish_date": "2026-12-09",
+      "excerpts": [
+        "Consider what that means in practice. Many business processes unfold over weeks or months, with priorities shifting, decisions accumulating, and exceptions emerging along the way. Supporting that work requires agents that can maintain context over time, collaborate with people, and interact with the systems a business depends on. This month, we\u2019re making strides across all three.\n\nWith [**memory in Copilot Studio**](https://learn.microsoft.com/en-us/microsoft-copilot-studio/agents-experience/memory-overview) now generally available, your agents can retain useful context across conversations and automated runs. An agent supporting a procurement team, for example, could remember a buyer\u2019s evaluation preferences, carry forward decisions and constraints for an ongoing purchasing case, and incorporate feedback into future work. Rather than starting from scratch with each interaction, the agent can build on its understanding of the work as it progresses."
+      ]
+    },
+    {
+      "url": "https://techcommunity.microsoft.com/blog/microsoftintuneblog/what%e2%80%99s-new-in-microsoft-intune-%e2%80%93-december/4537398",
+      "title": "What\u2019s new in Microsoft Intune \u2013 December | Microsoft Community Hub",
+      "publish_date": "2026-12-16",
+      "excerpts": [
+        "### Keep Windows devices current and compliant\n\nDevice restart timing matters for kiosks and for medical or manufacturing equipment that must be available during operating hours. With [maintenance windows for Windows updates](https://learn.microsoft.com/intune/device-updates/maintenance-windows) , now generally available, admins choose when to begin automatic update actions: Download, install, and restart, Install and restart, or \"Restart only. They set the start date, time, and duration, and whether the maintenance window occurs once or repeats daily, weekly, or monthly.\n\n...\n\nFigure 1 : Maintenance window policies in the Microsoft Intune admin center.\n\nApp updates are scheduled separately. When admins add an app in Microsoft Intune Enterprise App Management (EAM) catalog, they decide how it updates. EAM [automatic updates](https://learn.microsoft.com/intune/app-management/deployment/enterprise-app-management) for apps with a Required assignment is now generally available. With auto-update turned on, Intune updates the app on targeted devices when a newer version is available in the EAM catalog, with no new app or supersedence relationship each time. For apps that need testing first, admins can keep reviewing each update before it is applied.\n\n[Software compliance policy for Windows](https://learn.microsoft.com/intune/device-security/compliance/overview) , which we announced at Microsoft Ignite, is now rolling out in public preview. That policy can also mark that same PC noncompliant if Intune detects a restricted app."
+      ]
+    },
+    {
+      "url": "https://techcommunity.microsoft.com/blog/azurenetworkingblog/hollow-core-fiber-in-azure%E2%80%99s-network-delivering-in-2026-and-scaling-what%E2%80%99s-next/4582365",
+      "title": "Hollow Core Fiber in Azure\u2019s network: Delivering in 2026 and scaling what\u2019s next | Microsoft Community Hub",
+      "publish_date": "2026-12-15",
+      "excerpts": [
+        "### **Connecting regions more closely**\n\nAt **[Microsoft Ignite 2026](https://youtu.be/DsJUyF4Ep48)** , we announced our **first long-haul HCF route** , connecting East US and East US 2, two of Azure\u2019s largest regions worldwide, both in Virginia. Installation is underway, and once it\u2019s complete, the route will cut latency between the two regions, making cross-region applications more responsive and giving latency-sensitive services a faster foundation.\n\nThe route also brings more of this connectivity under Microsoft\u2019s ownership and operational control. Moving from shared telecom infrastructure to Microsoft-owned assets gives us greater control over how the connection is engineered, maintained, and improved, with a focus on delivering consistent quality for customers. It is part of our commitment to increase the amount of HCF deployed across Azure\u2019s network **tenfold by the end of 2028** ."
+      ]
+    },
+    {
+      "url": "https://techcommunity.microsoft.com/blog/microsoft-entra-blog/whats-new-in-microsoft-entra-december-2026/4556459",
+      "title": "What's new in Microsoft Entra: December 2026 | Microsoft Community Hub",
+      "publish_date": "2026-12-03",
+      "excerpts": [
+        "### Use AI to proactively reduce identity risk with Microsoft Perception\n\nKnowing where identity protections fall short is one challenge. Closing those gaps across an organization without disrupting users is another. [Microsoft Perception](https://techcommunity.microsoft.com/blog/perception-blog/whats-new-with-microsoft-perception-at-ignite-2026/4571834) brings together red, blue, and green team agents that work through playbooks toward specific security outcomes, while your team stays in control of critical decisions.\n\nAt Ignite, we announced the Public Preview of the [**_Identity Risk Reduction Agent_**](https://learn.microsoft.com/security/agentic-security/identity-risk-reduction-agent) , a green team agent that brings Microsoft Entra identity expertise into Perception.\n\n...\n\n#### Build branded sign-in pages with HTML templates and JavaScript | Microsoft Entra External ID | Public Preview\n\nMicrosoft Entra External ID now supports your own HTML templates for sign-up and sign-in pages, with JavaScript for content that changes at each step. Rollout is underway, with full availability by December 7.\n\n**Learn more:** <https://aka.ms/EEIDCustomHTMLDocsIgnite>"
+      ]
+    },
+    {
+      "url": "https://azure.microsoft.com/en-us/blog/from-sovereign-datacenters-to-the-factory-floor-azure-on-your-terms-at-microsoft-ignite-2026",
+      "title": "Deploy AI on your terms with capabilities announced at Ignite",
+      "publish_date": "2026-12-02",
+      "excerpts": [
+        "**[Foundry Local](https://learn.microsoft.com/en-us/azure/foundry-local/get-started?pivots=programming-language-javascript) is now generally available on [Azure Local](https://azure.microsoft.com/en-us/products/local/)** , enabling organizations to evaluate and run AI models from an expanding catalog alongside their data, including in supported disconnected environments. New capabilities also expand what developers can build locally. Agentic Retrieval enables AI applications to access and use enterprise knowledge through local ingestion, indexing, and search. [Agent Service](https://azure.microsoft.com/en-us/products/ai-foundry/agent-service/) , now in preview, enables developers to build and orchestrate agents within their own environments, with greater control over how those agents operate.\n\n[Learn more about Azure\u2019s AI infrastructure innovations](https://azure.microsoft.com/en-us/blog/introducing-azure-catalyst-agentic-modernization-and-new-ai-infrastructure-innovations/)\n\nFor organizations running larger AI models or more demanding inference workloads, **Azure Local** is expanding support to help customers run large-scale, multi-GPU inference and agent workloads closer to their data. They can choose hardware from Dell, HPE, and Lenovo as validated systems become available.\n\nProtecting sensitive workloads is equally important. **Confidential virtual machines** powered by AMD SEV-SNP are generally available on Azure Local with supported hardware configurations, providing hardware-based capabilities designed to help protect sensitive workloads and data in use. For AI workloads, this can help safeguard valuable model IP, along with customer prompts, grounding data, credentials, and other sensitive information during inference. Confidential GPUs are coming soon to public preview, extending protection to GPU-accelerated AI workloads, while Intel TDX-based confidential VMs are expected in preview early next year."
+      ]
+    },
+    {
+      "url": "https://techcommunity.microsoft.com/blog/azurearcblog/from-visibility-to-action-azure-arc-portal-updates-at-ignite-2026/4578065",
+      "title": "From Visibility to Action: Azure Arc Portal Updates at Ignite 2026 | Microsoft Community Hub",
+      "publish_date": "2026-12-01",
+      "excerpts": [
+        "For organizations using Microsoft Configuration Manager, the latest Azure Arc integration, the [Configuration Manager connector,](https://techcommunity.microsoft.com/blog/azurearcblog/announcing-the-configuration-manager-connector-for-azure-arc-preview/4569994) brings server inventory into the Azure portal while administrators continue using Configuration Manager for day-to-day operations. Initial inventory visibility does not require installing the Azure Connected Machine agent on every managed server. Deeper monitoring and management require additional setup and endpoint agents.\n\n#### Explore what\u2019s on your machines with Machine Inventory\n\n[Machine Inventory](https://techcommunity.microsoft.com/blog/azuregovernanceandmanagementblog/machine-configuration--ignite-2026/4573872) provides a central place to explore certificates, applications, users, groups, services, and Windows roles across enrolled, supported Arc-enabled machines."
+      ]
+    },
+    {
+      "url": "https://techcommunity.microsoft.com/blog/perception-blog/-/4582081",
+      "title": "Extend agentic security into your workflows with the new Microsoft Perception MCP server | Microsoft Community Hub",
+      "publish_date": "2026-12-16",
+      "excerpts": [
+        "## Blog Post\n\nMicrosoft Perception Blog\n\n4 MIN READ\n\n# Extend agentic security into your workflows with the new Microsoft Perception MCP server\n\n[mcasgrain's avatar](https://techcommunity.microsoft.com/users/mcasgrain/3394982)\n\n[mcasgrain](https://techcommunity.microsoft.com/users/mcasgrain/3394982)\n\nIcon for Microsoft rank Microsoft\n\nDec 16, 2026\n\n## Triage alerts, assess exposure to emerging threats, prioritize posture risks, and move findings directly into response workflows, all from the tools security teams already use.\n\nAnnounced at Microsoft Ignite, the Microsoft Perception MCP server is now generally available, extending agentic security into existing tools and workflows, including GitHub Copilot CLI, Visual Studio Code, Microsoft Foundry, and other MCP-compatible AI assistants."
+      ]
+    },
+    {
+      "url": "https://www.microsoft.com/en-us/dynamics-365/blog/business-leader/2026/12/09/delivering-the-next-wave-of-agentic-business-processes-in-dynamics-365",
+      "title": "Delivering the next wave of agentic business processes in Dynamics 365\u00a0 - Microsoft Dynamics 365 Blog",
+      "publish_date": "2026-12-09",
+      "excerpts": [
+        "At Ignite, we announced the general availability of Dynamics 365 Activate for organizations moving from Salesforce and the private preview of Dynamics 365 Activate for ERP, starting with SAP ECC. As SAP ECC nears the end of mainstream maintenance, Activate helps organizations decide which customizations, integrations, and processes to move, simplify, or redesign.\n\nCustomers and partners are already seeing results. Comcast and Ziwi Pets are moving with Activate for CRM. One large enterprise working with congruentX is on track to move 20,000 users from Salesforce in about five months, more than twice as fast as these projects typically take. Alithya saw how it could deliver core finance setup 25% faster. And North Atlantic is bringing seven separately run businesses onto one Dynamics 365 environment."
+      ]
+    },
+    {
+      "url": "https://learn.microsoft.com/en-us/windows-365/enterprise/whats-new",
+      "title": "What's new in Windows 365 Enterprise | Microsoft Learn",
+      "publish_date": null,
+      "excerpts": [
+        "## Week of December 14, 2026\r\n\r\n### Expanded availability and storage options for 32 vCPU Cloud PCs (Generally Available)\r\n\r\nWindows 365 32 vCPU Cloud PCs are now generally available in FedRAMP, GCC and GCC High. With 512 GB, 1 TB, and 2 TB storage options across commercial and Government environments, organizations have greater flexibility to support demanding workloads, including software development, simulations, and data-intensive applications.\r\n\r\nFor more information, see [Windows 365 Cloud PC size recommendations](/en-us/windows-365/enterprise/cloud-pc-size-recommendations).\r\n\r\n### Auto-deprovisioning setting for Windows 365 Reserve Cloud PCs is now generally available"
+      ]
+    },
+    {
+      "url": "https://www.microsoft.com/en-us/security/blog/2026/12/03/whats-new-in-microsoft-security-december-2026",
+      "title": "What's new in Microsoft Security: December 2026 | Microsoft Security Blog",
+      "publish_date": "2026-12-03",
+      "excerpts": [
+        "## Turn device findings into policy with Microsoft Intune\n\n**Make an unapproved local agent a device-compliance decision**\n\nDiscovering an AI agent on a managed device should lead to a clear policy decision. Now in public preview, Microsoft Intune can use its [app inventory](https://learn.microsoft.com/intune/app-management/deployment/enhanced-app-inventory) and Microsoft Agent 365 to discover local agents, apply software compliance policy to mark devices running specific unapproved agents noncompliant such that Microsoft Entra Conditional Access policies can restrict those devices from company data. For an endpoint administrator, the sequence is concrete: identify the agent, determine whether it is approved, apply policy that affects compliance, and guide employees back to a compliant state. Read our guide to governing [local AI agents on the endpoint](https://aka.ms/localaimanagement) ."
+      ]
+    },
+    {
+      "url": "https://techcommunity.microsoft.com/blog/microsoft-entra-blog/whats-new-in-microsoft-entra-pim-just-in-time-access-for-the-teams-around-you/4582060",
+      "title": "What's new in Microsoft Entra PIM: just-in-time access for the teams around you | Microsoft Community Hub",
+      "publish_date": "2026-12-15",
+      "excerpts": [
+        "PIM isn't just for the admins who manage Microsoft Entra ID and Microsoft 365. The teams around you need privileged access, too: for example, developers on production virtual machines (VMs), employees with sensitive roles in their apps, and even AI agents. Today, we're excited to share several new PIM capabilities in public preview, plus the general availability of PIM custom extensions. Together, they bring just-in-time access to your teams, helping them improve security while simplifying their work.\n\nPreview capabilities are subject to change. See the linked Microsoft Learn documentation for current availability, prerequisites, and licensing information for each capability."
+      ]
+    },
+    {
+      "url": "https://devblogs.microsoft.com/cosmosdb/year-in-review-azure-cosmos-db-in-2026",
+      "title": "Year in Review: Azure Cosmos DB in 2026 - Azure Cosmos DB Blog",
+      "publish_date": "2026-12-12",
+      "excerpts": [
+        "### Retrieval and search\n\n* **Semantic reranker (preview at Build, GA at Ignite).** Reorders vector, full-text or hybrid results by meaning and query intent, without a custom ranking pipeline. [Read the GA post](https://devblogs.microsoft.com/cosmosdb/improve-search-relevance-with-semantic-reranking-and-bm25-score-projection-in-azure-cosmos-db/) .\n* **BM25 score projection (GA, Ignite).** Returns full-text relevance scores in your query results, so you can inspect, debug and threshold ranking."
+      ]
+    },
+    {
+      "url": "https://azure.microsoft.com/en-us/blog/azure-storage-innovations-built-to-evolve-for-ai-cloud-native-and-mission-critical-applications",
+      "title": "Azure Storage innovations: Built to evolve for AI, cloud-native, and mission-critical applications | Microsoft Azure Blog",
+      "publish_date": "2026-12-09",
+      "excerpts": [
+        "## Storage partners for migration, data protection, and AI\n\nEvery customer\u2019s journey is different, so choice matters across migration and modernization, data protection, and AI infrastructure. Our partners bring familiar SAN and NAS experiences, cyber-resilient backup and recovery, data management, and AI-optimized solutions. At Ignite. [**Commvault**](https://techcommunity.microsoft.com/blog/azurestorageblog/azure-native-commvault-cloud-is-now-generally-available/4573783) became an Azure Native service in the Azure portal, VAST Data AI OS general availability on Azure, and Veeam Vault added an Archive Tier."
+      ]
+    },
+    {
+      "url": "https://community.fabric.microsoft.com/blog/fbc_fabricupdatesblogs/new-metadata-sync-on-sql-analytics-endpoint-generally-available/5446933",
+      "title": "New metadata sync on SQL analytics endpoint (Generally Available) | Microsoft Fabric Community",
+      "publish_date": "2026-12-02",
+      "excerpts": [
+        "# New metadata sync on SQL analytics endpoint (Generally Available)\n\n[prl's avatar](https://community.fabric.microsoft.com/users/prl/93152)\n\n[prl](https://community.fabric.microsoft.com/users/prl/93152)\n\nIcon for Microsoft Employee rank Microsoft Employee\n\n22 days ago December 3, 2026 at 9:00 AM\n\nNew metadata sync for the SQL analytics endpoint is now generally available in Microsoft Fabric. When data lands in a lakehouse table, new metadata sync makes it queryable with T-SQL within seconds. It also checks freshness when a query arrives, so reads right after a load don't wait for the next background cycle."
+      ]
+    },
+    {
+      "url": "https://devblogs.microsoft.com/foundry/hosted-agents-foundry-agent-service-ignite-2026",
+      "title": "Hosted agents in Foundry Agent Service at Ignite 2026: from pilot to production inside your enterprise boundaries | Microsoft Foundry Blog",
+      "publish_date": null,
+      "excerpts": [
+        "November 18th, 2026\n\nheart 1 reaction\n\n# Hosted agents in Foundry Agent Service at Ignite 2026: from pilot to production inside your enterprise boundaries\n\n[Muzz](https://devblogs.microsoft.com/foundry/author/muzzimam) ,\n\n[Eamon](https://devblogs.microsoft.com/foundry/author/eamono)\n\n**Update:** Hosted agents on your own AKS cluster have been in public preview since December 4, 2026. Read the [launch post](https://devblogs.microsoft.com/foundry/hosted-agents-on-your-own-aks-public-preview/) or start with the [quickstart](https://aka.ms/foundry-byo-aks-quickstart) ."
+      ]
+    },
+    {
+      "url": "https://techcommunity.microsoft.com/blog/microsoft-copilot-blog/microsoft-copilot-connectors-update-november-2026/4580344",
+      "title": "Microsoft Copilot Connectors Update: November 2026 | Microsoft Community Hub",
+      "publish_date": "2026-12-10",
+      "excerpts": [
+        "## Spotlight: Salesforce and ServiceNow, live in Copilot\n\n### Copilotforce: Salesforce in Microsoft 365 Copilot (public preview)\n\nAnnounced at Microsoft Ignite as part of the Copilotforce partnership, **Salesforce in Copilot** is a plugin in public preview with **38+ prebuilt sales skills** **.** It brings live CRM data into Copilot Chat and Cowork."
+      ]
+    }
+  ],
+  "usage": [
+    {
+      "name": "sku_search",
+      "count": 1
+    },
+    {
+      "name": "sku_additional_search_results",
+      "count": 10
+    }
+  ],
+  "warnings": []
+}

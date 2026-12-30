@@ -4,7 +4,7 @@ A public, sourced record of the product and service news from Microsoft Ignite 2
 
 Primary source: the [Ignite 2026 live news blog](https://news.microsoft.com/events/ignite/2026/live-news/), then the [Book of News](https://news.microsoft.com/events/ignite/2026/book-of-news/) and the official Microsoft blogs they link to. Every row cites an official page. Nothing is added without one.
 
-Last build: 17 December 2026, 09:40 GMT. Announcements captured: 276 (257 from Ignite itself, 19 adjacent licensing, partner, November Copilot, Fabric feature summary, December security roundup and Copilot connectors update items, marked as such).
+Last build: 30 December 2026, 09:23 GMT. Announcements captured: 308 (289 from Ignite itself, 19 adjacent licensing, partner, November Copilot, Fabric feature summary, December security roundup and Copilot connectors update items, marked as such).
 
 ## Start here
 
@@ -34,7 +34,8 @@ Last build: 17 December 2026, 09:40 GMT. Announcements captured: 276 (257 from I
 | [metadata/schema.json](metadata/schema.json) | JSON Schema used to validate each row |
 | [search-terms/parallel-search-terms.md](search-terms/parallel-search-terms.md) | Monitor queries, a deep research prompt and keyword lists by category |
 | [research/parallel/2026-11-18/](research/parallel/2026-11-18/README.md) | Raw output of the 3 Parallel test runs and the deep research run, with the review notes |
-| [research/parallel/2026-12-17/](research/parallel/2026-12-17/summary.md) | Latest run (run 13): deep research, monitor, status and follow-up sweeps, verification fetches and summary |
+| [research/parallel/2026-12-30/](research/parallel/2026-12-30/summary.md) | Latest run (run 20): deep research, monitor, follow-up and gap sweeps, verification fetches and summary |
+| [research/parallel/2026-12-17/](research/parallel/2026-12-17/summary.md) | Run 13: deep research, monitor, status and follow-up sweeps, verification fetches and summary |
 | [research/parallel/2026-12-16/](research/parallel/2026-12-16/summary.md) | Run 12: deep research, monitor, status and follow-up sweeps, verification fetches and summary |
 | [research/parallel/2026-12-07/](research/parallel/2026-12-07/summary.md) | Run 8: deep research, monitor and status sweeps, verification fetches and summary |
 | [research/parallel/2026-12-02/](research/parallel/2026-12-02/summary.md) | Run 7: deep research, monitor sweep, verification fetches and summary |
@@ -54,33 +55,33 @@ Status is kept twice: Microsoft's own wording in `status`, and a normalised `sta
 
 | Product family | Count |
 | --- | --- |
-| Azure infrastructure and operations | 49 |
-| Microsoft Copilot | 39 |
-| Security, identity and compliance | 29 |
-| AI models and Microsoft Foundry | 24 |
-| Agents and agent governance | 17 |
-| Data and databases | 15 |
-| Windows, Windows 365 and endpoint management | 11 |
-| Developer tools and GitHub | 8 |
+| Azure infrastructure and operations | 85 |
+| Microsoft Copilot | 46 |
+| Security, identity and compliance | 41 |
+| Data and databases | 34 |
+| AI models and Microsoft Foundry | 28 |
+| Agents and agent governance | 20 |
+| Windows, Windows 365 and endpoint management | 16 |
+| Developer tools and GitHub | 10 |
+| Licensing, pricing and partner programme | 9 |
 | Business applications | 8 |
-| Licensing, pricing and partner programme | 8 |
-| Microsoft IQ | 5 |
+| Microsoft IQ | 6 |
 | Microsoft Edge | 3 |
-| Partnerships and ecosystem | 1 |
+| Partnerships and ecosystem | 2 |
 
 ### Announcements by status
 
 | Status category | Count |
 | --- | --- |
-| Mixed | 64 |
-| GA | 53 |
-| Public preview | 35 |
-| Preview (stage not stated) | 21 |
-| Announced | 13 |
+| Mixed | 109 |
+| GA | 68 |
+| Public preview | 47 |
+| Preview (stage not stated) | 29 |
+| Announced | 22 |
 | Frontier | 10 |
 | Private or limited preview | 10 |
+| Coming soon | 5 |
 | Licensing change | 4 |
-| Coming soon | 3 |
 | Retirement | 3 |
 | Milestone | 1 |
 

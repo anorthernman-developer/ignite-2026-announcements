@@ -27,7 +27,7 @@ Build a complete, de-duplicated catalogue of product and service announcements m
 Exclude items already listed in https://github.com/anorthernman-developer/ignite-2026-announcements/blob/main/LLM.TXT and report only announcements or status changes not in that file.
 ```
 
-Runs 5 to 7 worked better when the last line was replaced with an explicit list of the source URLs already cited in scripts/data.py, plus a request for status changes since the previous run and for post-event "What's new" roundups; run 7 also asked for monthly product roundups and GCC or GCC High rollouts. See research/parallel/2026-12-29/prompt.txt for the latest version (29 December 2026; the URL list is regenerated from scripts/data.py with the same shortening each run) and research/parallel/2026-12-15/prompt.txt for 15 December 2026, which lists the cited URLs in a shortened form (https://, www. and /en-us/ dropped, techcommunity slugs cut to the board and numeric post id) so the prompt stays under the 15,000-character limit; research/parallel/2026-12-14/prompt.txt for 14 December 2026 (and research/parallel/2026-12-08/prompt.txt for 8 December), which also asks for December GA of Ignite previews, Learn "What's new" pages, roadmap or Message center posts, and Ignite follow-up posts for the areas still marked as gaps.
+Runs 5 to 7 worked better when the last line was replaced with an explicit list of the source URLs already cited in scripts/data.py, plus a request for status changes since the previous run and for post-event "What's new" roundups; run 7 also asked for monthly product roundups and GCC or GCC High rollouts. See research/parallel/2026-12-30/prompt.txt for the latest version (30 December 2026; the URL list is regenerated from scripts/data.py with the same shortening each run) and research/parallel/2026-12-15/prompt.txt for 15 December 2026, which lists the cited URLs in a shortened form (https://, www. and /en-us/ dropped, techcommunity slugs cut to the board and numeric post id) so the prompt stays under the 15,000-character limit; research/parallel/2026-12-14/prompt.txt for 14 December 2026 (and research/parallel/2026-12-08/prompt.txt for 8 December), which also asks for December GA of Ignite previews, Learn "What's new" pages, roadmap or Message center posts, and Ignite follow-up posts for the areas still marked as gaps.
 
 Run it as an asynchronous task so high effort does not time out: `parallel-cli research run -f prompt.txt --processor pro --text --no-wait --json`, then `parallel-cli research poll <run_id> --timeout 1200 -o deep-research-pro`.
 
@@ -91,6 +91,8 @@ Use these as Parallel web_search queries (3 to 6 words each) or as Monitor keywo
 - Azure Policy enrollments IP filtering
 - Azure Service Groups generally available
 - Resiliency Manager regional resiliency preview
+- Azure Catalyst MongoDB container assessment
+- Azure Catalyst VMware Hyper-V Azure Local
 
 ### Data
 - Azure HorizonDB generally available
@@ -121,6 +123,8 @@ Use these as Parallel web_search queries (3 to 6 words each) or as Monitor keywo
 - Entra Agent ID local agents
 - Purview grounding protection Copilot
 - Baseline Security Mode 2026
+- Azure Firewall Premium AI add-on
+- Azure Firewall prompt injection Purview DLP
 - Codename MDASH preview
 
 ### Windows and endpoints
@@ -396,3 +400,10 @@ Use these as Parallel web_search queries (3 to 6 words each) or as Monitor keywo
 - When a board already has one cited Ignite post (such as the Azure Arc portal updates post), check the board for a second Ignite roundup; the Arc roundup covered different items from the cited portal post.
 - Leads tied to Ignite only by a third-party index (Aspire 17, Planner unified plans) did not mention Ignite on the official page, so they were not added.
 - Added terms: Azure Arc Google Cloud connector GA, Arc Kubernetes onboarding GKE EKS, Essential Machine Management Day N, Arc TPM-backed identity, Hotpatch Azure Arc free Windows Server 2025, Fleet Manager Flux GitOps, Azure Policy enrollments IP filtering, Azure Service Groups GA, regional resiliency Resiliency Manager gated preview.
+
+30 December 2026 (run 20)
+- Grouping Tech Community exclusions by board (one line per board, followed by its post ids) reduced today's 146-page prompt from 14,968 to 13,036 characters without dropping any page. Use this format for future runs; see research/parallel/2026-12-30/prompt.txt.
+- Deep research at pro (`trun_249f1a154b184817b80f09406a19eb39`) and the monitor query returned only duplicates or items without a confirmed Ignite link. The targeted gap sweep, with separate queries for Azure Backup, Azure networking, Visual Studio and Power Automate, found the Azure Firewall Premium post (4573399) and the Azure Migration and Modernization Blog post on Azure Catalyst (4573988), which gave 5 new announcements.
+- Compare Tech Community URLs without regard to the case of the board name: AzureCompute and azurecompute identify the same board. Previously reviewed but uncited pages include 4573380 (SRE Agent in Container Apps), 4584205 (Copilot for Government), 4574234 (Intune), 4573659 (Azure Backup for Cosmos DB) and 4573791 (Resiliency Manager).
+- Next run: continue with separate product queries for uncovered products.
+- Added terms: Azure Catalyst MongoDB container assessment, Azure Catalyst VMware Hyper-V Azure Local, Azure Firewall Premium AI add-on, Azure Firewall prompt injection Purview DLP.

@@ -1,0 +1,138 @@
+{
+  "search_id": "search_826540689aa730e29a7b23c05aed4e5c",
+  "session_id": "session_826540689aa730e29a7b23c05aed4e5c",
+  "status": "ok",
+  "results": [
+    {
+      "url": "https://techcommunity.microsoft.com/blog/azuremigrationblog/azure-catalyst-one-connected-agent-led-modernization-experience-across-apps-data/4573988",
+      "title": "Azure Catalyst at Ignite 2026: Unified, agent-led modernization",
+      "publish_date": "2026-11-17",
+      "excerpts": [
+        "At Microsoft Ignite, we\u2019re introducing [Azure Catalyst](https://aka.ms/azure-catalyst) , Microsoft\u2019s unified solution for modernizing applications, data, and infrastructure. Azure Catalyst brings Azure Migrate and GitHub Copilot modernization together and extends both with new capabilities. Its agents map dependencies across your estate and trace them into the code, giving IT teams and developers a shared view of how systems connect. With Value Uplift, your teams can weigh modernization costs against expected gains in resiliency, agility, and productivity. They can then plan each wave around business priorities and technical dependencies, carry out the work, and prepare the applications and data your business relies on for AI.\n\nAzure Catalyst is built on four ideas:\n\n* **One connected experience:** Azure Catalyst connects IT teams and developers from discovery through design and execution, with shared context across applications, data and infrastructure.\n\n...\n\n#### **Expanded workload coverage at Ignite**\n\nAt Ignite, Azure Migrate and GitHub Copilot modernization become part of Azure Catalyst, bringing existing support for VMware, Hyper-V, physical servers, databases, and .NET and Java apps. With Azure Catalyst, teams can now assess more workloads for Azure, plan application and database upgrades and cloud services transformations together, and run SQL migrations in waves, and more. The table below shows what\u2019s new for each workload and which destinations it supports.\n\n|**Workload** |**Azure destination** |**New at Ignite (all public preview unless noted as GA)** |\n| --- | --- | --- |\n|**SQL databases** |Azure SQL Managed Instance, Azure SQL Database Hyperscale |Organize the migration into waves and carry it out with execution runbooks integrated with Azure Database Migration Service. |\n|**MongoDB** |Azure DocumentDB or MongoDB on Azure VMs |Discover MongoDB deployments in depth and use performance data to size a PaaS target. Assess readiness, get configuration-based sizing recommendations and target guidance, and estimate monthly costs. |\n|**On-premises file shares** |Azure Files |Identify file shares, evaluate their readiness and suitability for Azure Files, and estimate costs before migration. |"
+      ]
+    },
+    {
+      "url": "https://techcommunity.microsoft.com/blog/azurenetworkingblog/secure-ai-secure-with-ai-introducing-the-next-chapter-of-azure-firewall-/4573399",
+      "title": "Secure AI. Secure with AI. Introducing the next chapter of Azure Firewall. | Microsoft Community Hub",
+      "publish_date": "2026-11-17",
+      "excerpts": [
+        "## Blog Post\n\nAzure Networking Blog\n\n5 MIN READ\n\n# Secure AI. Secure with AI. Introducing the next chapter of Azure Firewall.\n\n[Ashish__Jain's avatar](https://techcommunity.microsoft.com/users/ashish__jain/448357)\n\n[Ashish__Jain](https://techcommunity.microsoft.com/users/ashish__jain/448357)\n\nIcon for Microsoft rank Microsoft\n\nNov 17, 2026\n\n## Announcing five new capabilities in an add-on to Azure Firewall Premium, bringing inline AI threat protection, safeguards for enterprise AI, and smarter policy management to the network.\n\nAuthor(s): **Ashish Jain** , Partner Group Product Manager, Network & AI Security, with **Pankaj Garg** , Corporate Vice President (CVP), & **Vijayan Ramakrishnan** , Vice-President (VP), Azure Core Networking.\n\nAI is changing how enterprises build applications, empower employees, and deliver value. It is also changing what security teams must protect. Enterprise AI agents introduce new entry points for manipulation. Sensitive information can leave the organization through a single upload to a generative AI application. Meanwhile, unfamiliar malware and emerging application exploits continue to challenge existing defenses.\n\nSecurity teams need protection that can understand new threats, act while traffic is in motion, and help organizations adopt AI responsibly \u2013 without adding friction to every application or overwhelming already stretched teams.\n\nAt Microsoft Ignite, we are announcing a new add-on to **Azure Firewall Premium** with five capabilities designed for these challenges: inline AI anti-malware, inline AI application protection, prompt injection protection, network data loss prevention, and AI policy.\n\n...\n\nAzure Firewall takes a different approach. Its inline AI anti-malware capability uses a specialized small language model to analyze assembly opcodes \u2013 the instructions that make up executable code \u2013 alongside other properties of a binary. Trained on millions of samples capturing malicious behavior, the model classifies known and previously unseen binaries as malicious or benign without executing them.\n\n**Classification happens inline, with sub-second latency.** Because the model does not depend on a sample revealing its behavior during detonation, it addresses an important source of sandbox evasion and brings detection into the moment when the firewall can enforce a decision.\n\nFor customers, this means faster decisions about unfamiliar files and protection that acts while the content is crossing the network.\n\n2. **Inline AI application protection: Recognize emerging exploits**"
+      ]
+    },
+    {
+      "url": "https://www.microsoft.com/en-us/power-platform/blog/2026/11/18/turn-ai-ambition-into-real-business-value-with-power-platform",
+      "title": "Turn AI ambition into real business value with Power Platform\u00a0 - Microsoft Power Platform Blog",
+      "publish_date": "2026-11-18",
+      "excerpts": [
+        "## Pillar 2: Build with hybrid teams of humans and agents\n\nWith Power Platform, makers can build with hybrid teams of humans and agents that work together. Makers bring in agents where and when they need them, deciding what to use AI for and when to pay for it. Here\u2019s what makes it different:\n\n* **Agents when you want them, and only then** . Agents can be helpful collaborators that go beyond building, analyzing a solution, refactoring it, and more. Bring in agents when they help and remove them when you no longer need them. You decide where your tokens go.\n* **For new solutions and the ones you already have** . Agents can work on the apps and flows you\u2019ve built over the years, not just new ones, so your existing investments keep moving forward.\n* **Your work keeps going** . If you run out of tokens, your team can keep building with the improved tools described above. AI can speed up the work, but you don\u2019t have to depend on it."
+      ]
+    },
+    {
+      "url": "https://techcommunity.microsoft.com/blog/reliability-and-resiliency-in-azure/strengthen-data-protection-with-azure-backup-for-azure-cosmos-db/4573659",
+      "title": "Strengthen data protection with Azure Backup for Azure Cosmos DB | Microsoft Community Hub",
+      "publish_date": "2026-11-20",
+      "excerpts": [
+        "Today at Microsoft Ignite 2026, **Azure Backup for Azure Cosmos DB becomes generally available** to help you answer yes. Vaulted backup stores recovery points in a logically air-gapped vault outside your production environment, keeps them locked against changes or deletion for the retention period you set, and holds them for up to 10 years. It works alongside the native Cosmos DB backups you already use for quick, everyday recovery, and you manage it from the same place as the rest of your Azure Backup workloads.\n\nSince the public preview opened in June, customers in financial services, healthcare, and other regulated industries have tested it against their own recovery and compliance needs. Here\u2019s what their feedback helped us ship: faster recovery point objective, stronger immutability, support for larger accounts, cross-region restore, customer-managed keys, and availability in every Azure public region."
+      ]
+    },
+    {
+      "url": "https://devblogs.microsoft.com/azure-sql/whats-new-across-microsoft-sql-at-microsoft-ignite-2026",
+      "title": "What's new across Microsoft SQL at Microsoft Ignite 2026 - Azure SQL Dev Corner",
+      "publish_date": null,
+      "excerpts": [
+        "**Modernize CLI (App+DB)** delivers an end-to-end assessment that evaluates an application and its database dependencies as a single workload. It combines application-code modernization opportunities with SQL Server migration readiness, compatibility, and target recommendations in one consolidated report.\n\nIn **Database Hub** , agentic assessment and migration as optimization (both public preview) bring migration readiness into everyday estate management: use the Copilot sidecar to view readiness at scale, start assessments, and review results, and use the **Optimize** card to spot migration opportunities and open the full assessment in the Azure portal.\n\nAcross **SSMS, Azure Arc, and Azure Catalyst (Azure Migrate got an upgrade!)** , updated assessments add Hyperscale service-tier recommendations to target selection, clarify readiness after remediation, and provide instance-level elastic-pool recommendations so you can evaluate databases together."
+      ]
+    },
+    {
+      "url": "https://techcommunity.microsoft.com/blog/AzureCompute/what%E2%80%99s-new-in-azure-boost-%E2%80%94-ignite-2026/4582230",
+      "title": "What\u2019s New in Azure Boost \u2014 Ignite 2026 | Microsoft Community Hub",
+      "publish_date": "2026-12-15",
+      "excerpts": [
+        "## More of the system for your workload\n\nAI applications thrive on fast networking, storage, and efficient data movement alongside powerful compute. Azure Boost provides a foundational layer of infrastructure-level acceleration, offloading virtualization, networking, and storage operations to purpose-built hardware and software. This improves infrastructure efficiency and frees up CPU resources for customer workloads.\n\nAt Ignite 2026, Microsoft showed how Azure Boost continues to advance. Azure Boost now ships on every new VM series and delivers up to 400 Gbps of networking on generally available VMs. In preview, it brings Guest RDMA to general-purpose VMs and up to 400,000 new connections per second (CPS) to network-optimized VMs. Microsoft also showcased next-generation storage performance, including up to 20 GB/s of remote storage, and protected I/O for confidential computing.\n\nHere are the highlights:\n\n* Connection scale and bandwidth for AI services: Network-optimized v6 VMs (preview) support up to 400,000 new connections per second (CPS), and the largest Esv7 and Edsv7 sizes deliver up to 400 Gbps through the Microsoft Azure Network Adapter (MANA), generally available today.\n* Azure Boost on every new VM series: Every new Azure VM series ships with Azure Boost. It runs across Intel, AMD, and Azure Cobalt VM families and supports GPU & HPC VMs.\n* Improved local and remote storage performance: Azure Boost VMs such as Esv7 and Edsv7 deliver up to 20 GB/s and 800,000 IOPS of remote storage per VM today. In engineering demonstrations, next-generation Azure Boost achieved up to 117 GB/s of local NVMe throughput and 20 million IOPS under specific test configurations.\n* Guest RDMA (public preview) is now available on supported general-purpose VM sizes built on Intel\u2019s 5th Generation Xeon\u00ae Platinum 8573C (Emerald Rapids) processor and AMD's 5th Generation EPYC\u2122 9005 processor, enabling high-throughput, low-latency VM-to-VM connectivity.\n* Compute Disk Cache accelerates cache-friendly customer workloads for Premium SSD v2 and Ultra Disk engagements. Automatic Cache Bypass detects disk level operations to optimize data path routes for disks performing sustained writes and low-cache-hit reads around the cache.\n* Protected-I/O technology showcase combines Intel TDX Connect and Azure Boost Confidential Device to extend confidential computing to device interactions."
+      ]
+    },
+    {
+      "url": "https://techcommunity.microsoft.com/blog/azuresqlblog/whats-new-in-databases-at-microsoft-ignite-2026-ai-ready-data-for-apps-and-agent/4570764",
+      "title": "What's new in databases at Microsoft Ignite 2026: AI-ready data for apps and agents | Microsoft Community Hub",
+      "publish_date": "2026-11-17",
+      "excerpts": [
+        "##### **Modernize with a plan, accelerated by agents**\n\nThe applications that run your business hold your most valuable context, and modernizing them onto AI-ready foundations, with less migration friction, makes that context available to new intelligent experiences. Agents are changing how that work gets done, from discovery to code conversion.\n\nEvery modernization starts with a plan. Azure Catalyst (formerly Azure Migrate), [introduced at Ignite](https://aka.ms/modernization-ignite26) , brings IT teams and developers together around one plan for applications and databases, from discovery and assessment through migration and modernization. Agents help identify what's ready to move, where changes are needed and the right Azure destination for each workload, and GitHub Copilot modernization carries that plan into the code."
+      ]
+    },
+    {
+      "url": "https://techcommunity.microsoft.com/blog/reliability-and-resiliency-in-azure/beyond-availability-zones---building-resilience-across-regions-with-azure/4573795",
+      "title": "Beyond availability zones - Building resilience across regions with Azure | Microsoft Community Hub",
+      "publish_date": "2026-11-17",
+      "excerpts": [
+        "That\u2019s why business continuity is moving away from fixed region pairs and toward choice. Teams want to decide where each application recovers, where its protected data lives, and how that plan adapts as the business changes. Surviving an outage is the baseline. The real goal is recovering in the right place, with the infrastructure, data, and dependencies ready when you need them.\n\nAt **Microsoft Ignite 2026** , we\u2019re turning that shift into something you can use. **Azure Infrastructure Resiliency Manager** is now generally available for zonal resiliency, and we\u2019re starting to bring the same application-first approach to regional resiliency. Azure Backup is moving in the same direction with new region of choice capabilities, so you decide where your recovery data lives and can move it as your business needs change. Together, they move the conversation from simply surviving failures to recovering on your terms."
+      ]
+    },
+    {
+      "url": "https://learn.microsoft.com/en-us/azure/migrate/whats-new?view=migrate-classic",
+      "title": "What's new in Azure Catalyst - Azure Catalyst | Microsoft Learn",
+      "publish_date": null,
+      "excerpts": [
+        "- **Azure Migrate is now Azure Catalyst.** Azure Migrate is evolving into Azure Catalyst, bringing migration into a broader vision for intelligent, agent-powered modernization across infrastructure, applications, and data. Azure Catalyst helps organizations move from understanding their estate to planning and executing modernization on Azure and accelerating their path to AI. Your current migration experience and capabilities aren't impacted by this change. Existing projects and workflows continue to work as they do today.\r\n- Azure Catalyst now supports two ways to execute migrations after discovery and planning. You can group applications and workloads into migration waves for coordinated execution. [Learn more about wave migrations](wave-migrations-overview). Alternatively, you can start server replications and migrate directly without creating a wave. Direct migration is supported only for servers. [Learn more about direct server migrations](execute-server-migrations)."
+      ]
+    },
+    {
+      "url": "https://techcommunity.microsoft.com/blog/azurecompute/ignite-2026-the-next-era-of-enterprise-ai-starts-with-the-infrastructure-beneath/4574943",
+      "title": "Ignite 2026: The next era of enterprise AI starts with the infrastructure beneath it | Microsoft Community Hub",
+      "publish_date": "2026-11-20",
+      "excerpts": [
+        "At Microsoft Ignite, we\u2019re taking another step toward making resilience continuous, application-centric, and increasingly AI-powered. Azure Infrastructure Resiliency Manager reaches general availability, while the resiliency agent in Azure Copilot helps customers move from insight to action across the resiliency lifecycle: understanding application dependencies, assessing zonal resiliency, prioritizing recommendations, generating resilient infrastructure as code, and validating readiness through recovery plans and drills. We\u2019re also bringing Azure Backup into the agent experience, making it easier to identify protection gaps, strengthen backup security, and act through a conversational experience. At the same time, we\u2019re extending the application-centric foundation of Azure Infrastructure Resiliency Manager beyond availability zones to regional resiliency, while new cyber recovery capabilities help organizations identify suitable recovery points and restore safely at scale."
+      ]
+    },
+    {
+      "url": "https://devblogs.microsoft.com/azure-sql/year-in-review-microsoft-sql-updates-in-2026",
+      "title": "Year in Review: Microsoft SQL updates in 2026 - Azure SQL Dev Corner",
+      "publish_date": "2026-12-10",
+      "excerpts": [
+        "* **Automatic backup immutability.** Recent PITR backups are protected by default on the Always-up-to-date and SQL Server 2025 update policies (not the SQL Server 2022 policy).\n* **Block T-SQL resource-management commands.** Azure admins can enforce a subscription-level block on T-SQL commands that create or modify MI resources.\n* **Automatic internal connectivity testing.** The service continuously checks internal connectivity. The documented test-login failures are expected diagnostic activity.\n\n**Preview**\n\n* **PITR backup immutability beyond 7 days, and LTR backup immutability** _(Ignite)_ .\n* **Azure Migrate Runbooks** _(Ignite)_ . They use your existing Azure Blob backups to make migration to MI smoother.\n* **Query Store for readable secondary replicas** (February).\n* **Change event streaming** to Event Hubs and Fabric Eventstream, on supported update policies.\n* **Local time-zone support** on the Always-up-to-date policy."
+      ]
+    },
+    {
+      "url": "https://devblogs.microsoft.com/foundry/hosted-agents-foundry-agent-service-ignite-2026",
+      "title": "Hosted agents in Foundry Agent Service at Ignite 2026: from pilot to production inside your enterprise boundaries | Microsoft Foundry Blog",
+      "publish_date": "2026-11-18",
+      "excerpts": [
+        "## At a glance\n\n|What\u2019s new |What it means for you |Status |\n| --- | --- | --- |\n|Shared subnet IPs |Run many more sessions from the same subnet; your session quota still applies |Generally available (GA) |\n|Private CA trust |Call internal services that use your company\u2019s certificates, with certificate checks still on |Public preview |\n|Network egress controls |One place to decide where an agent can connect, enforced outside the agent |Generally available (GA) |\n|Azure Policy governance for egress |Admins require compliant egress settings across a subscription or resource group |Public preview in select regions |\n\n...\n\n* Running agents on your own AKS cluster? Start with the [quickstart](https://aka.ms/foundry-byo-aks-quickstart) ."
+      ]
+    },
+    {
+      "url": "https://azure.microsoft.com/en-us/blog/microsoft-ignite-2026-whats-new-in-azure-the-platform-purpose-built-for-ai",
+      "title": "Microsoft Ignite 2026: What's new in Azure, the platform purpose-built for AI | Microsoft Azure Blog",
+      "publish_date": "2026-11-17",
+      "excerpts": [
+        "This week at Microsoft Ignite, we\u2019re sharing what\u2019s new across every layer of the platform. New capabilities spanning compute, storage, and networking let you run AI at scale with the control of your own infrastructure, without having to build, secure, and operate all of it yourself. [**Azure Catalyst**](https://aka.ms/azure-catalyst) brings agent-led modernization together in one experience from estate to code.\n\nPostgreSQL now has two homes at Microsoft: [**Azure HorizonDB**](https://azure.microsoft.com/en-us/products/horizondb) , generally available for mission-critical scale, and the new [**Fabric HorizonDB**](https://aka.ms/Fabric-HorizonDB) , which connects your PostgreSQL apps to analytics and AI. And [**Fabric apps**](https://microsoft.com/en-us/microsoft-fabric/features/rayfin) , now generally available, let your teams turn trusted enterprise data into working apps."
+      ]
+    },
+    {
+      "url": "http://techcommunity.microsoft.com/blog/appsonazureblog/whats-new-in-azure-container-apps-at-ignite26/4573042",
+      "title": "What's new in Azure Container Apps at Ignite'26 | Microsoft Community Hub",
+      "publish_date": "2026-11-17",
+      "excerpts": [
+        "## Azure Container Apps is now a target in Azure Migrate\n\nWe are announcing that Azure Container Apps is now [available as a target in Azure Migrate](https://techcommunity.microsoft.com/blog/appsonazureblog/introducing-azure-container-apps-as-a-target-workload-in-azure-migrate/4571669) . Azure Migrate can discover and assess Java web apps running on Apache Tomcat and .NET web apps running on .NET Core, and help you plan the move to ACA with a wave plan. The migration then continues in GitHub Copilot app modernization, which handles code changes, containerization, and deployment. Together they give teams a single path from discovery to a running container app. See [Migrate to Azure Container Apps with Azure Migrate](https://learn.microsoft.com/en-us/azure/container-apps/migrate-azure-migrate) to learn more."
+      ]
+    },
+    {
+      "url": "https://techcommunity.microsoft.com/blog/reliability-and-resiliency-in-azure/azure-infrastructure-resiliency-manager-is-now-generally-available-with-ai-power/4573791",
+      "title": "Azure Infrastructure Resiliency Manager is now generally available, with AI-powered resiliency | Microsoft Community Hub",
+      "publish_date": "2026-11-17",
+      "excerpts": [
+        "Then you told us what was still missing. Resiliency signals were scattered, with zone resiliency, disaster recovery, and backup each in a separate view. And the agent stopped short of the finish line. It helped you Start Resilient and Get Resilient, but Stay Resilient was still to come.\n\nAt **Microsoft Ignite 2026** , we\u2019re closing both gaps. **Azure Infrastructure Resiliency Manager is now generally available,** and its zonal resiliency experience has grown from 20 to 41 Azure services. A new converged resiliency view in the Azure portal brings infrastructure and data resiliency together, with the agent one click away from every insight. The agent now covers the full infrastructure resiliency lifecycle, from an architecture diagram to a validated recovery, and it brings data resiliency with Azure Backup into the same conversation."
+      ]
+    }
+  ],
+  "usage": [
+    {
+      "name": "sku_search",
+      "count": 1
+    },
+    {
+      "name": "sku_additional_search_results",
+      "count": 5
+    }
+  ],
+  "warnings": []
+}

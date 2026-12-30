@@ -68,7 +68,7 @@ Azure compute, operations, migration, AI infrastructure, Azure Local, sovereign 
 - Azure Arc: Hybrid and multicloud management, Identity and security, Server management
 - Azure Blob Storage: Object storage
 - Azure Boost: Networking and storage acceleration, Storage acceleration and confidential computing, VM networking
-- Azure Catalyst: Migration, Migration and modernisation
+- Azure Catalyst: Migration, Migration and modernisation, Migration assessment, Migration to Azure Local
 - Azure Chaos Studio: Resilience
 - Azure Compute Fleet: Orchestration
 - Azure Container Apps: Agent sandboxes, App hosting, Migration, Operations
@@ -136,6 +136,7 @@ GitHub Copilot, GitHub Enterprise, Copilot SDK and developer tooling.
 
 Microsoft Perception, Defender, Sentinel, Entra, Purview, Microsoft 365 Backup, Baseline Security Mode, MDASH and responsible AI.
 
+- Azure Firewall: AI data and prompt protection, Network security policy, Network threat protection
 - Codename MDASH: Code security
 - Microsoft 365 Backup: Resilience
 - Microsoft Agent 365: Security partnerships

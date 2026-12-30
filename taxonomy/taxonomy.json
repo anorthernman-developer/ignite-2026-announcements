@@ -313,7 +313,9 @@
               "name": "Azure Catalyst",
               "capability_areas": [
                 "Migration",
-                "Migration and modernisation"
+                "Migration and modernisation",
+                "Migration assessment",
+                "Migration to Azure Local"
               ]
             },
             {
@@ -689,6 +691,14 @@
           "name": "Security, identity and compliance",
           "definition": "Microsoft Perception, Defender, Sentinel, Entra, Purview, Microsoft 365 Backup, Baseline Security Mode, MDASH and responsible AI.",
           "products": [
+            {
+              "name": "Azure Firewall",
+              "capability_areas": [
+                "AI data and prompt protection",
+                "Network security policy",
+                "Network threat protection"
+              ]
+            },
             {
               "name": "Codename MDASH",
               "capability_areas": [

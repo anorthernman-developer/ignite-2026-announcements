@@ -1,0 +1,291 @@
+{
+  "run_id": "trun_249f1a154b184817b80f09406a19eb39",
+  "interaction_id": "trun_249f1a154b184817b80f09406a19eb39",
+  "result_url": "https://platform.parallel.ai/play/deep-research/trun_249f1a154b184817b80f09406a19eb39",
+  "status": "completed",
+  "output": {
+    "basis": [
+      {
+        "field": "answer",
+        "reasoning": "The official product and documentation passages establish the cited preview, government rollout, licensing, product update dates and regional limits. The dated availability note confirms the hosted-agent preview. The message-center archive and independent announcement inventory support only the expressly labeled secondary-source claims. The monthly and regional pages establish the described releases but do not themselves establish an Ignite link. The requested exclusion comparison and complete catalogue remain unresolved.",
+        "citations": [
+          {
+            "url": "https://techcommunity.microsoft.com/blog/appsonazureblog/azure-sre-agent-brings-on-demand-ai-powered-operations-to-your-aca-workloads/4573380",
+            "excerpts": [
+              "Icon for Microsoft rank Microsoft",
+              "Nov 17, 2026",
+              "## Azure SRE Agent is now built into the Azure Container Apps portal for interactive debugging, delivering just-in-time root cause analysis and expert answers for any app in minutes, with nothing to deploy",
+              "Today at Microsoft Ignite, we\u2019re introducing on-demand, AI-powered operations help, powered by Azure SRE Agent. Now in preview, this new experience is built right into the Azure Container Apps portal. Developers can start an interactive debugging session directly from any container app and get evidence-backed, actionable insights in minutes.",
+              "Each session is serverless and on demand: it starts in seconds, stays focused on your question, and ends when you\u2019re done. There\u2019s no agent infrastructure for you to set up, run, or maintain. Azure Container Apps is the first service to bring this experience to customers, and we plan to extend it to more Azure services in the future.",
+              "### Expert answers, right where you work",
+              "Checking a deployment, reviewing how an app scales, or tracking down an issue usually means piecing together configuration, revisions, deployment history, and metrics from several tools. That takes time and operational expertise that isn\u2019t always on hand. The agent brings that expertise directly into the developer workflow, so teams get answers the moment they need them and can get back to building.",
+              "You can ask the agent about any aspect of your app. For example:",
+              "* **Understand your app:** \u201cHow is this app configured, and what does it depend on?\u201d",
+              "* **Check a deployment:** \u201cDid my last deployment change anything that could affect traffic?\u201d",
+              "* **Review scaling and performance:** \u201cWhy is my app scaling out so often?\u201d",
+              "* **Spot risks early:** \u201cIs anything in this configuration likely to cause problems?\u201d",
+              "* **Troubleshoot an issue:** \u201cWhy did my latest revision fail to start?\u201d",
+              "### How it works",
+              "Getting started takes a click. From any app in the Azure Container Apps portal, select **Debug with SRE Agent** and ask your question. The agent already knows which app you\u2019re looking at, so there\u2019s no evidence to gather or context to explain first.",
+              "Before it reads anything, the agent tells you what it wants to look at and asks for your approval. From there, it works through your app\u2019s configuration, revisions, deployment history, Azure Monitor metrics, and logs from Log Analytics, much like an experienced SRE would. If something is unclear, it asks a focused follow-up question. When it\u2019s done, it walks you through what it found, shows the evidence behind it, and recommends what to do next.",
+              "Throughout, the agent works with your own Azure identity and sees only what you already have permission to see. Your Azure credentials stay in your browser, and you can review any data before it\u2019s shared with the agent. The agent is **read-only** , so it never changes your resources and only proposes fixes, and each session runs in an isolated sandbox that\u2019s deleted when the session ends. The sandbox restricts egress and prevents user data from being stored or shared; the only record of the session is a transcript that you can download from the browser after the session has ended.",
+              "### After a session",
+              "In most cases, you can act on the agent\u2019s recommendation directly in your app. When an issue requires further assistance, the agent can draft a support request from the session for you to review and submit to Azure Support. Sessions give you answers in the moment. To bring that same intelligence to your entire environment, every day, you can deploy [Azure SRE Agent](https://sre.azure.com/) right from the session. Once deployed, it builds lasting context and automates the longer-running workflows that keep your apps running.",
+              "SRE Agent is rolling out in preview in the [Azure Container Apps portal](https://containerapps.azure.com/) . Start a session on any of your apps to see what it can do and let us know how it went with the quick \u201cHow was your experience\u201d prompt at the end of each session.",
+              "### Key benefits",
+              "* **No setup:** Start a session from any container app, with nothing to deploy or configure.",
+              "* **Answers in minutes:** Get the likely root cause and a recommended fix, backed by evidence from your app.",
+              "* **Secure by design:** The agent uses your own Azure identity, only sees the data you approve, and never changes your resources."
+            ],
+            "title": "Azure SRE Agent brings on-demand, AI-powered operations to your ACA workloads | Microsoft Community Hub"
+          },
+          {
+            "url": "https://techcommunity.microsoft.com/blog/publicsectorblog/copilot-for-government-model-update-personalized-responses-stronger-meetings-cle/4584205",
+            "excerpts": [
+              "Icon for Microsoft rank Microsoft",
+              "Dec 21, 2026",
+              "Government teams do much of their work in conversations, meetings, and documents. They need Copilot to fit into that work, and IT leaders need the information to manage it. This update covers new Microsoft Copilot capabilities for GCC, GCC-H, and DoD customers: A new model in Cowork, Copilot responses that draw on previous communications, support across Teams and PowerPoint Live meetings, and reporting on adoption and data access. We also preview two capabilities that are coming soon.",
+              "### Cowork for government in GCC: New Chat GPT model available",
+              "**Chat GPT-6.2 Sol is now available in Cowork for GCC** (Now rolling out in GCC) Starting today, GPT-6.2 Sol is available in Copilot Cowork for GCC customers. It gives government another choice for the work they hand off to AI. \u202fGPT-6.2 Sol lets you hand off more of your work to Copilot. You can give Cowork a larger task, then spend your time reviewing the results, making decisions and moving the work forward. Sol is built for everyday work at scale. It writes more concisely and makes better decisions about when to use tools in multi-step work.",
+              "As you delegate more, the quality of the result depends on two things: the model, and the context it can reason over. With GPT-6.2 Sol, the same GCC safeguards remain in place. Cowork uses only the email, Teams content and files you already have permission to access. The model runs in Azure Government. Cowork still shows you its plan and asks for your approval before taking action. Microsoft Purview sensitivity labels and auditing continue to apply.",
+              "Learn more: [Introducing GPT-6.2 Astra and Sol | OpenAI](https://openai.com/index/introducing-gpt-6-2-astra-sol/)",
+              "### Work IQ: More Personalized Copilot Responses",
+              "Government employees often restate background, preferences, and context in each new prompt, which takes time and can limit how relevant the answers are.",
+              "**Personalized responses that build on how you work** (Now rolling out in GCC, GCC-H, and DoD) With memory in Work IQ, Copilot builds an understanding over time of what matters to each user and how they work, helping it deliver more relevant and personalized responses. Users can ask Copilot to remember preferences, such as their preferred format or tone, and can add custom instructions. Copilot can also draw on details from chat history. Memories are private to each user. Because Copilot remembers these details, users spend less time restating context in each new prompt.",
+              "* [Learn more about personalization and memory](https://learn.microsoft.com/en-us/microsoft-365/copilot/copilot-personalization-memory)",
+              "### Meetings That Move The Mission Forward",
+              "Catching up on conversations and following up after meetings takes time that could go toward decisions and mission work.",
+              "**Unified Copilot experience across Microsoft Teams Chats, Channels, Calls, and Meetings** (Now available in GCC, GCC-H, and DoD) Copilot Chat is now available across Teams chats, channels, calls, and meetings, helping users stay informed and catch up quickly. In a chat or channel, users can ask Copilot to summarize what they missed, pull out key takeaways, or list the links that were shared, and Copilot responses include sources they can check. The same Copilot experience is available wherever the conversation happens.",
+              "* [Learn more about the Unified Copilot experience across Microsoft Teams Chats, Channels, Calls, and Meetings](https://support.microsoft.com/en-us/teams/copilot/how-to-use-microsoft-365-copilot-in-teams-chats-and-channels)",
+              "**Intelligent meeting recap in Microsoft Teams** (Now available in DoD) Intelligent meeting recap uses AI to provide a quick summary of a meeting, highlighting key discussion points, identifying follow-up actions, and offering quick access to significant points such as name mentions, when a screen was shared, individualized speaker markers, topics, and chapters. Recap helps people focus on the discussion instead of taking notes and saves time on follow-ups.",
+              "* [Learn more about Intelligent meeting recap in Microsoft Teams](https://learn.microsoft.com/en-us/microsoftteams/intelligent-recap-calls-meetings)",
+              "**Facilitator** (Now rolling out in GCC) Facilitator is an AI-powered agent in Teams meetings that helps keep discussions focused, organized, and action-oriented. It generates real-time notes that everyone in the meeting can co-author, summarizes key decisions and open questions, answers questions in the meeting chat, and shows an agenda timer to help the discussion stay on time. Facilitator is now rolling out to GCC customers.",
+              "* [Learn more about Facilitator](https://support.microsoft.com/en-us/teams/copilot/facilitator-in-microsoft-teams-meetings)",
+              "**Explain slide selection during PowerPoint Live** (Now available in GCC, GCC-H, and DoD) During a PowerPoint Live presentation in Teams, attendees can select text on a slide, such as an unfamiliar term or acronym, and ask Copilot to explain it. The explanation appears in the Copilot pane, so people can get context without interrupting the presenter or the meeting. This capability works best with text-based content and is available to users with a Microsoft 365 Copilot license.",
+              "* [Learn more about PowerPoint Live](https://techcommunity.microsoft.com/blog/microsoft365insiderblog/stay-in-sync-in-powerpoint-live/4529908)",
+              "### Visibility And Governance Leaders Can Act On",
+              "IT and compliance leaders need evidence of how Copilot is being adopted and clear oversight of how data is accessed, so they can expand AI use with confidence.",
+              "**Viva Insights and Copilot Analytics** (Updated in GCC and now available in GCC-H) Microsoft Viva Insights and Copilot Analytics provide eligible organizations in GCC and GCC High with privacy-protected, role-based analytics experiences to help them understand Microsoft Copilot adoption, usage, and impact. Viva Insights also provides data-driven behavioral insights into how employees collaborate within the GCC High environment, giving leaders information to guide their Copilot rollout.",
+              "* [Learn more about Viva Insights and Copilot Analytics](https://learn.microsoft.com/en-us/viva/insights/introduction)",
+              "**SharePoint Advanced Management Data Access Governance report enhancements** (Now available in GCC, GCC-H, and DoD) Data access governance reports help administrators discover sites that contain potentially overshared or sensitive content, so they can assess and apply appropriate security and compliance policies. The reports now includes sensitive information types and give administrators more flexibility when choosing recipients for site access reviews. These updates increase visibility into access governance activities and support more targeted reviews.",
+              "* [Learn more about Data access governance reports for SharePoint and OneDrive sites](https://learn.microsoft.com/en-us/sharepoint/data-access-governance-reports)",
+              "### Looking Ahead",
+              "Two more capabilities are on the way for government customers.",
+              "**Microsoft Copilot usage reports for Search, Connectors, and Agents** (Coming soon to GCC, GCC-H, and DoD) New Microsoft Copilot usage reports for Copilot Search, Copilot Connectors, and Copilot Agents are coming to US Government customers across GCC, GCC High, and DoD environments. These reports will provide administrators with organization-level and user-level insights to help them understand usage and adoption of these Copilot capabilities.",
+              "* [Learn more about Microsoft Copilot usage reports](https://learn.microsoft.com/en-us/microsoft-365/admin/activity-reports/microsoft-365-copilot-search-usage?view=o365-worldwide)",
+              "**Legal skills for Copilot in Word** (Coming soon to GCC, GCC-H, and DoD) New skills in Microsoft Word help users understand, summarize, edit, review, and draft legal documents. Copilot responses include numbered citations that link to the passages it referenced, proposed edits appear as tracked changes that users can accept or dismiss, and users can review contracts against their own playbook."
+            ],
+            "title": "Copilot for Government: Model Update, Personalized Responses, Stronger Meetings, Clearer Insights | Microsoft Community Hub"
+          },
+          {
+            "url": "https://learn.microsoft.com/en-us/copilot/code/overview",
+            "excerpts": [
+              "---",
+              "# Copilot Code overview",
+              "The **Code** tab in Microsoft Copilot turns what you describe into working software. You explain the outcome you want\u2014a dashboard, an internal tool, a static website, a data transform, or a script\u2014and Copilot Code builds it, shows you a live preview, and iterates with you until it works. You don't need to know how to code.",
+              "Note",
+              "Copilot Code is rolling out gradually and might not be available to everyone yet, even if they meet the requirements.",
+              "## What is Copilot Code?",
+              "Copilot Code is a separate tab in the Microsoft Copilot app, alongside Home. It's built for people who think in outcomes (\"I need a dashboard that shows weekly signups by channel\") rather than implementation details. You describe what you want in plain language, and Copilot Code writes and runs the software for you.",
+              "- **Builds real software**: Creates apps, dashboards, internal tools, static websites, data transforms, and scripts.",
+              "- **Shows a live preview**: Displays the working artifact on a canvas next to the conversation, so you see it take shape as it's built.",
+              "- **Iterates with you**: You give feedback in plain language, and Copilot Code refines the result. You can revert to an earlier version at any time.",
+              "- **Uses your work context**: With a work account and the applicable policies enabled, Copilot Code can use Microsoft 365 data\u2014documents, emails, meetings, and calendar\u2014as context for what it builds. Available context and attachment options depend on the client and whether you use Local or Cloud.",
+              "- **Connects to GitHub**: Link your GitHub account to work with existing repositories and keep projects in sync.",
+              "- **Work in projects**: Come back to your projects and have multiple sessions within them.",
+              "Copilot Code shows each step as it works, so you can follow what it's doing.",
+              "Copilot Code conversations stay in the **Code** tab. They don't appear in the Chat or Cowork tabs.",
+              "## Build locally or in the cloud",
+              "Copilot Code can run on your device (**Local**) or in a secure, isolated environment in the cloud (**Cloud**). Your account, device, and organization policies determine which options and capabilities are available.",
+              "| Account and option | What you can do | Availability and limits |",
+              "| --- | --- | --- |",
+              "| Work account, **Local** | Work with device files, use supported GitHub or Azure Repos workflows, open Terminal, and open supported app previews in a separate window. | Requires a supported desktop device and permission from your organization to run Local sessions. Work IQ and plugins are subject to applicable policies. |",
+              "| Work account, **Cloud** | Work on projects across devices, share static apps as organization-scoped links, and build and publish supported apps to Copilot Managed Runtime. | Requires eligible work-account access and a spending policy that includes Code. Start a Cloud session for the managed-app publishing workflow; this process doesn't publish an existing Local project in place. |",
+              "| Personal account, **Local** | Build projects using files on your desktop device and use supported repository workflows. | Desktop only, in preview. Cloud sessions, plugins, data connectors, and Copilot Managed Runtime publishing aren't available. |",
+              "For account and device prerequisites, see [Copilot Code requirements](code-requirements). For personal-account eligibility and setup, see [Get started with Copilot Code for personal accounts](https://support.microsoft.com/microsoft-365-copilot/get-started-with-copilot-code).",
+              "--- title: Copilot Code overview | Microsoft Learn description: Copilot Code in Microsoft Copilot turns plain-language descriptions into working apps, dashboards, and scripts. Discover how to build software without writing code. canonicalUrl: https://learn.microsoft.com/en-us/copilot/code/overview updated_at: 2026-12-15T19:07:00.0000000Z platformId: d94bfad0-8a65-772c-8881-abc4d3c4684c --- Copilot Code overview The **Code** tab in Microsoft Copilot turns what you describe into working software. You explain the outcome you want\u2014a dashboard, an internal tool, a static website, a data transform, or a script\u2014and Copilot Code builds it, shows you a live preview, and iterates with you until it works. You don't need to know how to code. Note Copilot Code is rolling out gradually and might not be available to everyone yet, even if they meet the requirements.",
+              "--- title: Copilot Code overview | Microsoft Learn description: Copilot Code in Microsoft Copilot turns plain-language descriptions into working apps, dashboards, and scripts."
+            ],
+            "title": "Copilot Code overview | Microsoft Learn"
+          },
+          {
+            "url": "https://learn.microsoft.com/en-us/copilot/code/code-faq",
+            "excerpts": [
+              "## Can I use Copilot Code on my phone or tablet?",
+              "With a work account that meets the [Copilot Code requirements](code-requirements#licensing-and-accounts), and if your organization allows Cloud sessions, you can use the Microsoft Copilot mobile app on iPhone, iPad, and Android devices to start and manage sessions, follow progress, answer questions, respond to approvals, get notifications, and preview, publish, and share apps. Local sessions and personal-account Code sessions aren't available on mobile. For more information, see [Use Copilot Code on your mobile device](code-mobile).",
+              "## Is Copilot Code available to me?",
+              "For work accounts, you need an eligible Microsoft 365 Copilot license and coverage under an enabled Copilot Credits spending policy that includes Code. Copilot Code isn't currently available to Microsoft 365 Education tenants or Government Community Cloud (GCC) tenants, even if a spending policy is configured. Local execution is controlled separately by organization policy and device support. Personal-account eligibility and rollout have separate requirements. See [Copilot Code requirements](code-requirements)."
+            ],
+            "title": "Copilot Code common questions | Microsoft Learn"
+          },
+          {
+            "url": "https://techcommunity.microsoft.com/blog/MicrosoftTeamsBlog/whats-new-in-microsoft-teams--october---december-2026/4572650",
+            "excerpts": [
+              "Icon for Microsoft rank Microsoft",
+              "Dec 04, 2026",
+              "Teams is evolving from a place where people and agents talk about work to one where they get work done together. AI shows up across the whole experience. You can turn any search into a conversation with Copilot on mobile, get AI-generated meeting recaps without saving a transcript, bring bilingual meetings together with consecutive interpretation, and bring agents into chats, channels, and meetings as digital teammates.",
+              "Facilitator now takes notes from your phone and in Teams Rooms, and private side chats and channel meetings make meetings easier to run. Teams Phone joins in too, with intelligent call delegation, voice agents (including certified third-party options), and a Queues app that now works on mobile.",
+              "Everyday collaboration is simpler, with message reminders, finer channel notification controls, a single view of activity across your other accounts and organizations, and file uploads that run in the background so you can keep working. Event teams get a private chat, OneDrive video sharing, an NDI Switchboard, and reactions and raised hands for up to 100,000 attendees.",
+              "Developers and makers get new ways to build agents and make their responses more useful, and Workflows can now use AI and Microsoft 365 Copilot, alongside new certified devices.",
+              "Security is built in throughout, from protection against impersonation and deepfakes to near real-time detection of malicious QR codes, sensitivity labels that carry over to meeting recordings and Loop notes, and admin tools like custom roles and one unified Security Detections Report. We\u2019re excited to share what\u2019s new in Microsoft Teams.",
+              "**Feature categories:** (All features listed are generally available unless otherwise noted)",
+              "* Chats, Channels, and Collaboration",
+              "* Teams Meetings",
+              "* Teams Phone",
+              "* Teams Rooms",
+              "* Teams Events",
+              "* Security",
+              "* Administration",
+              "* Platform",
+              "* Certified Devices",
+              "### **Chats, Channels, and Collaboration**",
+              "Staying on top of conversations just got easier. You can ask Copilot directly from search on iOS and Android, set reminders for important messages, fine-tune channel notifications, and see activity from your other accounts and organizations in one place, so you spend less time sorting through messages and more time on what matters. Sharing files is easier too, with background uploads that let you keep working without interruption.",
+              "**Ask Copilot directly from search on mobile (iOS and Android)**",
+              "Get answers faster by turning any search query into a conversation with Copilot. As you type in the search box, you'll see an option to Ask Copilot alongside your usual search suggestions, or you can select Ask Copilot at the top of the search results page. Your search query carries over automatically into your conversation with Copilot, so you can ask follow-up questions without having to start over.",
+              "**Stay on top of important messages with reminders**",
+              "Never lose track of important messages in chats and channels by setting reminders. Choose when you want to be reminded and manage all your reminders in one dedicated view. Reminders are private to you and link back to the original message, making it easy to revisit conversations and act on open action items.",
+              "**Fine-tune your channel notifications**",
+              "Focus on what matters with more ways to customize your channel notifications. Choose from three options for each channel: All new messages, @mentions and replies, or Mute. You can also adjust settings for unfollowed threads and tag mentions, helping you stay informed while reducing interruptions.",
+              "**Share files without putting your work on hold**",
+              "Stay productive while sharing files in chats, channels, and meetings with uploads that now run in the background. Jump to another conversation or move on to your next task while your files finish uploading. Progress indicators show the status of each upload, and your files appear in the conversation as soon as they're ready.",
+              "**See activity from your other accounts and organizations in one place**",
+              "Keep up with activity across all your Teams accounts and organizations from a single view, without switching between them. Open the Activity in other accounts and orgs panel in your main Teams window to see updates from chats and channels across your accounts and organizations, and jump directly into the conversations that need your attention.",
+              "### **Teams Meetings**",
+              "Two big innovations headline this month's additions to meetings. Consecutive interpretation brings bilingual meetings together with turn-by-turn interpreted audio everyone can hear, and you can now get an AI-generated recap without saving a transcript of the discussion. Facilitator can also take notes from your phone, and channel meetings, consent messages, and private side chats all get a boost along the way.",
+              "**Make bilingual meetings more interactive with consecutive interpretation in Interpreter**",
+              "Keep everyone in a bilingual Teams meeting part of one shared conversation with consecutive interpretation, a new interactive mode in Interpreter agent in Teams Meetings. Once an eligible organizer turns it on, this turn-by-turn experience interprets each statement after the speaker finishes it and plays the interpreted audio for all meeting participants. Consecutive interpretation is billed by usage to the eligible organizer via Copilot Credits after a spending policy is configured. The existing simultaneous interpretation mode hasn't changed; it's still a personal listening experience that includes 20 hours per month for eligible meeting attendees with a Microsoft Copilot license.",
+              "[Consecutive interpretation in Microsoft Teams Interpreter](https://youtu.be/2SJrRBetYuY?si=V2jHzKtPYcc8udbU)",
+              "**Get intelligent meeting recaps without saving a transcript**",
+              "Capture the key decisions, action items, and highlights from your meetings without keeping a transcript. With this new option, Teams can automatically create an AI-generated summary after the meeting, so you don\u2019t have to remember to start transcription or recording. It is also ideal for organizations with heightened privacy or compliance needs that do not want to save a transcript but still want the benefits of intelligent recap.",
+              "**Focus on the conversation while Facilitator in Teams mobile takes the notes, now with speaker attribution**",
+              "Turn your in-person conversations into useful notes and follow-ups while you stay focused on the people in front of you. Start note-taking from your phone with Facilitator in Teams mobile, and Facilitator will capture and transcribe the discussion, using speaker attribution to help show who said what. Facilitator then uses the conversation to create notes, summaries, and follow-up actions, so you get a fuller record of the discussion while staying present in the moment.",
+              "**Schedule and view channel meetings more easily**",
+              "Create channel meetings directly from your Teams calendar or create and manage them from classic Outlook for Windows. Channel members can more easily discover and visualize the meetings associated with their channels through a side pane. Administrative assistants and delegates can also schedule channel meetings on behalf of others while keeping each meeting linked to the appropriate team and channel.",
+              "**The consent message for your organization's meetings**"
+            ],
+            "title": "What's New in Microsoft Teams | October - December 2026 | Microsoft Community Hub"
+          },
+          {
+            "url": "https://techcommunity.microsoft.com/blog/AzureVirtualDesktopBlog/expanding-regional-host-pools-in-azure-virtual-desktop-and-the-path-forward/4574201",
+            "excerpts": [
+              "Icon for Microsoft rank Microsoft",
+              "Nov 23, 2026",
+              "Azure Virtual Desktop continues to evolve to provide customers with a more resilient and regionally aligned service architecture. With Regional host pools, host pool metadata is stored within the selected Azure region, helping provide improved resiliency and data-location alignment while maintaining the Azure Virtual Desktop experience customers use today.",
+              "Regional and Geographical host pools provide the same Azure Virtual Desktop experience. The difference is where service metadata is stored: Geographical host pools use a database that serves multiple Azure regions within a geography, while regional host pools store metadata in the selected Azure region. Regional reduces cross-region dependencies and improves regional isolation.",
+              "For new host pools, use regional deployment wherever supported. We plan to deprecate the ability to create new Geographical host pools in the future. No action is required for existing Geographical host pools today. Existing Geographical host pools will continue to be fully supported during the transition period. We will communicate the deprecation timeline and migration guidance in a separate notice.",
+              "## Available now: Regional host pools in more Azure regions",
+              "Regional host pools are becoming available across more Azure regions, giving more Azure Virtual Desktop customers the option to store their host pool metadata in the Azure region they select.",
+              "Earlier this year, [we introduced regional host pools](https://techcommunity.microsoft.com/blog/azurevirtualdesktopblog/now-in-public-preview-azure-virtual-desktop-regional-host-pools/4474598) and subsequently made them [generally available in East US 2 and Central US](https://techcommunity.microsoft.com/blog/azurevirtualdesktopblog/now-generally-available-regional-resiliency-for-azure-virtual-desktop/4540458) . Now, we are taking the next step in that journey by significantly expanding regional availability and evolving the host pool creation experience so customers can make an explicit choice about where their host pool metadata is stored.",
+              "Today we are expanding regional availability to additional Azure regions:",
+              "* Australia East",
+              "* Canada Central",
+              "* Canada East",
+              "* Central India",
+              "* East Asia",
+              "* Southeast Asia",
+              "* Japan East",
+              "* Japan West",
+              "* Korea Central",
+              "* North Europe",
+              "* West Europe",
+              "* South Africa North",
+              "This expanded footprint gives more customers the opportunity to adopt the regional architecture for new Azure Virtual Desktop deployments. We will continue adding regions over time.",
+              "## What are the benefits of regional host pools?",
+              "Key benefits include:",
+              "* **Improved resiliency -** Regional host pools help customers reduce cross-region metadata dependencies and provide greater regional isolation for the Azure Virtual Desktop service.",
+              "* **Greater control over data location -** Customers can select a supported Azure region for their host pool metadata, giving organizations greater control over where their Azure Virtual Desktop metadata is stored.",
+              "## Controlled Rollout: regional as the portal default",
+              "As part of this expansion, we will gradually update the deployment scope field default value in the Azure portal host pool creation experience for all Azure Virtual Desktop customers.",
+              "During this controlled rollout, some customers will see Regional (recommended) preselected earlier than others. We intend for this change to reach all Azure Virtual Desktop customers, so the timing of when Regional appears as the default can vary by customer.",
+              "Where Regional is available, it is the recommended and default selection for new host pools. Administrators retain visibility and control over Deployment scope and can change the selection to Geographical where that option remains supported:",
+              "This controlled new regional default applies only to new host pools created in the Azure portal. It does not modify existing host pools, and it does not change defaults for APIs, ARM or Bicep templates, Azure CLI, PowerShell, or Terraform.",
+              "## Support and transition for Geographical host pools",
+              "Existing Geographical host pools will continue to be fully supported during the transition period.",
+              "We plan to deprecate only the ability to create new Geographical host pools. We are not announcing a deprecation date, and no migration is required today.",
+              "When a timeline is established, we will communicate it separately with migration guidance and appropriate notice so customers have time to prepare.",
+              "## What this means for Windows 365",
+              "**Customers using Windows 365 do not have any actions as a result of this announcement.**",
+              "Windows 365 is a SaaS service fully managed by Microsoft, with the underlying platform fully orchestrated for customers. Windows 365 uses the regional infrastructure, but Windows 365 customers do not see or configure this selection.",
+              "Published Nov 20, 2026"
+            ],
+            "title": "Expanding regional host pools in Azure Virtual Desktop and the path forward"
+          },
+          {
+            "url": "https://devblogs.microsoft.com/foundry/hosted-agents-foundry-agent-service-ignite-2026",
+            "excerpts": [
+              "**Update:** Hosted agents on your own AKS cluster have been in public preview since December 4, 2026.",
+              "November 18th, 2026 heart 1 reaction Hosted agents in Foundry Agent Service at Ignite 2026: from pilot to production inside your enterprise boundaries [Muzz](https://devblogs.microsoft.com/foundry/author/muzzimam) , [Eamon](https://devblogs.microsoft.com/foundry/author/eamono) **Update:** Hosted agents on your own AKS cluster have been in public preview since December 4, 2026. Read the [launch post](https://devblogs.microsoft.com/foundry/hosted-agents-on-your-own-aks-public-preview/) or start with the [quickstart](https://aka.ms/foundry-byo-aks-quickstart) . ... Deploy: run agents on clusters you already operate (now in public preview) This one is live. You can now run Foundry hosted agents on AKS clusters you already operate, in public preview. The cluster needs to be AKS Standard with a dedicated Kata node pool, in the same subscription and region as your Foundry account.",
+              "Deploy: run agents on clusters you already operate (now in public preview)",
+              "You can now run Foundry hosted agents on AKS clusters you already operate, in public preview.",
+              "November 18th, 2026"
+            ],
+            "title": "Hosted agents in Foundry Agent Service at Ignite 2026: from pilot to production inside your enterprise boundaries | Microsoft Foundry Blog"
+          },
+          {
+            "url": "https://mc.merill.net/message/MC1587361",
+            "excerpts": [
+              "MC1587361 - Microsoft Copilot Code is now rolling out Message Center Summary Microsoft Copilot Code is now generally available, expanding access beyond Frontier to eligible Microsoft 365 Copilot users starting mid-December 2026. New admin controls for execution location, Sandbox, and Work IQ permissions are introduced. Administrators should review policies, user eligibility, and plugin settings to ensure smooth transition and compliance.",
+              "More information **What and why** Microsoft Copilot Code is reaching general availability, expanding access beyond Frontier to more eligible Microsoft 365 Copilot customers. Copilot Code helps users turn ideas into working solutions, including apps, dashboards, and trackers, grounded in their work context through Work IQ. As part of general availability, we're also bringing Code-specific execution location and Sandbox settings into Microsoft Copilot administrator controls, providing a more consistent way to manage how Code is used across your organization. **Rollout schedule** **Standard Release:** Phased rollout beginning in mid-December 2026. **Deferred Release:** Phased rollout beginning in mid-January 2027. Availability will expand progressively. Not all eligible customers will receive access at the start of each rollout. **Impact on your organization** **Who is affected** Users with a Microsoft 365 Copilot license who are enabled for Copilot Code through an applicable spending policy.",
+              "**What and why**",
+              "More information",
+              "[### Message ID MC1587361 View in Message Center](https://admin.microsoft.com/#/MessageCenter/:/messages/MC1587361)",
+              "**Rollout schedule**"
+            ],
+            "title": "MC1587361 - Microsoft Copilot Code is now rolling out | Microsoft 365 Message Center Archive"
+          },
+          {
+            "url": "https://techcommunity.microsoft.com/blog/microsoftintuneblog/intune%E2%80%99s-journey-to-faster-device-management/4574234",
+            "excerpts": [
+              "But responsiveness continues beyond the initial device provisioning. Previously, reaching the desktop could leave remaining assignments waiting for another routine check. Now, completing the Enrollment Status Page or Windows Autopilot device preparation prompts an immediate check for remaining required app assignments on both Windows and macOS. The result? These changes help reduce the wait between enrollment and receiving the apps and policies assigned to the device. Figure 1: Microsoft Intune enrollment and compliance timings, with the activity and supporting improvements shown for each stage.",
+              "But responsiveness continues beyond the initial device provisioning."
+            ],
+            "title": "Intune\u2019s journey to faster device management  "
+          },
+          {
+            "url": "https://ignite2026.recapped.fi/all",
+            "excerpts": [
+              "   [Full recap](https://ignite2026.recapped.fi/a/whats-new-in-microsoft-intune-at-ignite/) \u00b7 [Official announcement](https://techcommunity.microsoft.com/blog/microsoftintuneblog/what%E2%80%99s-new-in-microsoft-intune-at-ignite/4570003)",
+              "2. Generally available Day 2 \u00b7 Wed 18 Nov",
+              "   ### [Intune\u2019s journey to faster device management](https://ignite2026.recapped.fi/a/intunes-journey-to-faster-device-management/)",
+              "   Intune is cutting the wait between a change and a device picking it up. Enrollment time grouping targets apps and policies during enrollment, and finishing the Enrollment Status Page or Autopilot device preparation triggers an immediate check for remaining apps.",
+              "    [Full recap](https://ignite2026.recapped.fi/a/introducing-the-enhanced-microsoft-copilot-in-viva-engage/) \u00b7 [Official announcement](https://techcommunity.microsoft.com/blog/Viva_Engage_Blog/introducing-the-enhanced-microsoft-copilot-in-viva-engage/4574225)",
+              "11. Generally available Day 2 \u00b7 Wed 18 Nov",
+              "    ### [Introducing unified tasks and plans for Copilot and Microsoft 365](https://ignite2026.recapped.fi/a/introducing-unified-tasks-and-plans-for-copilot-and-microsoft-365/)",
+              "    Unified plans merge To Do and basic and premium Planner plans into one Azure-based service across Outlook, Teams, Planner, Loop, Copilot and Cowork. Premium features follow the user's licence, and people on different licences can still work in the same plan."
+            ],
+            "title": "All announcements \u00b7 Ignite 2026"
+          },
+          {
+            "url": "https://techcommunity.microsoft.com/blog/microsoft_365blog/whats-new-in-work-iq-at-ignite-2026-agents-that-get-work-done/4572219",
+            "excerpts": [
+              "Our Ignite releases for Work IQ increase the information agents can draw on. Business Applications in Work IQ brings ERP (preview) and CRM from Dynamics 365, and Power Platform data together with Microsoft 365 context. Now, an agent can reason across your opportunities, emails, and meetings. Teams real-time transcripts make meeting content available while the meeting is still happening. Engage (preview) brings together trusted people and organizational data to deliver useful insights about people, teams, and how work gets done. Memory in Work IQ carries what matters across sessions and products.",
+              "Our Ignite releases for Work IQ increase the information agents can draw on."
+            ],
+            "title": "What's new in Work IQ at Ignite 2026: agents that get work done | Microsoft Community Hub"
+          },
+          {
+            "url": "https://learn.microsoft.com/en-us/microsoft-copilot-studio/whats-new",
+            "excerpts": [
+              "October 2026 (Preview) Build agents powered by the new [Customer Conversation harness](agents-experience/overview-customer-conversation) to handle customer-facing conversations over speech and chat, with specialized sub-agents that can escalate unresolved issues to a human representative, similar to a contact center. Start [building from Copilot Studio or the Microsoft Contact Center Intelligence portal](agents-experience/build-new-agent-customer-conversation#create-from-copilot-studio-or-the-microsoft-contact-center-intelligence-portal)\u2014both use the same authoring experience, but only the portal lets you connect the agent to a live contact center."
+            ],
+            "title": "What's new in Copilot Studio Microsoft Learn https://learn.microsoft.com \u203a ... \u203a Microsoft Copilot Studio"
+          },
+          {
+            "url": "https://devblogs.microsoft.com/dotnet/get-ready-for-dotnet-conf-2026",
+            "excerpts": [
+              "November 3rd, 2026 heart like 3 reactions Get Ready for .NET Conf 2026! [.NET Team](https://devblogs.microsoft.com/dotnet/author/dotnet) [.NET Conf 2026](https://dot.net/conf) is just one week away! Join us November 10-13 for this free, four-day virtual conference and the official launch of .NET 11.",
+              "November 3rd, 2026",
+              "[.NET Conf 2026](https://dot.net/conf) is just one week away!"
+            ],
+            "title": "Get Ready for .NET Conf 2026! - .NET Blog"
+          }
+        ],
+        "confidence": "low"
+      }
+    ],
+    "type": "text",
+    "beta_fields": null,
+    "mcp_tool_calls": null,
+    "content_file": "deep-research-pro.md"
+  }
+}
