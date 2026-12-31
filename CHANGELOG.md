@@ -2,6 +2,19 @@
 
 All dates and times are UK time (GMT).
 
+## 31 December 2026, 09:20 GMT: run 21, Parallel deep research and monitor sweep
+
+Added (2 announcements, total now 310, all from Ignite)
+- Azure API Management (IGN26-AZ-086): Azure API Management Applications feature in public preview. Status: Public preview. Source: [Azure Integration Services Blog](https://techcommunity.microsoft.com/blog/integrationsonazureblog/whats-new-in-azure-api-management-at-microsoft-ignite-2026/4574194).
+- Azure API Management (IGN26-AZ-087): Azure API Management Unified Model API generally available. Status: GA. Source: [Azure Integration Services Blog](https://techcommunity.microsoft.com/blog/integrationsonazureblog/whats-new-in-azure-api-management-at-microsoft-ignite-2026/4574194).
+
+How the run went
+- Deep research ran at high effort (pro processor) through `parallel-cli` (`trun_249f1a154b184817999feebfdc31851c`) and completed in about 1 minute 30 seconds. The prompt excluded 148 cited source pages (13,573 characters), with Tech Community boards grouped regardless of letter case.
+- One monitor-style sweep ran through `parallel-cli search` (`search_31809446a32f83168e78d3fc4cb58fdf`), using the monitor query from `search-terms/parallel-search-terms.md` in advanced mode with 5 keyword queries. It returned 20 results: 17 matched cited source URLs and 3 were alternative pages covering announcements already in the catalogue.
+- Deep research returned no new eligible announcement. Both additions came from comparing the monitor sweep's Azure API Management excerpt with the rows already citing that post.
+- No status change to an Ignite 2026 announcement since 30 December 2026 was confirmed. The deep research report noted that Microsoft Learn describes Copilot Code as rolling out gradually, and that Foundry hosted agents on customers' own AKS remain in public preview.
+- Saved outputs under `research/parallel/2026-12-31/`; the candidates not added are listed in its `summary.md`. Updated `scripts/data.py`, `scripts/build.py`, `search-terms/parallel-search-terms.md` and `README.md`, and rebuilt the data files, `LLM.TXT` and `taxonomy/`.
+
 ## 30 December 2026, 09:23 GMT: run 20, Parallel deep research and monitor sweep
 
 Added (5 announcements, total now 308, all from Ignite)

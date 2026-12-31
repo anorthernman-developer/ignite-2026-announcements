@@ -277,8 +277,10 @@
             {
               "name": "Azure API Management",
               "capability_areas": [
+                "API access management",
                 "Agent governance",
-                "Regions"
+                "Regions",
+                "Unified Model API"
               ]
             },
             {

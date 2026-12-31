@@ -63,7 +63,7 @@ Azure compute, operations, migration, AI infrastructure, Azure Local, sovereign 
 
 - Azure AI Gateway: AI gateway
 - Azure AI infrastructure: AI infrastructure
-- Azure API Management: Agent governance, Regions
+- Azure API Management: API access management, Agent governance, Regions, Unified Model API
 - Azure App Service: App hosting
 - Azure Arc: Hybrid and multicloud management, Identity and security, Server management
 - Azure Blob Storage: Object storage

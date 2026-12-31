@@ -1,0 +1,249 @@
+{
+  "run_id": "trun_249f1a154b184817999feebfdc31851c",
+  "interaction_id": "trun_249f1a154b184817999feebfdc31851c",
+  "result_url": "https://platform.parallel.ai/play/deep-research/trun_249f1a154b184817999feebfdc31851c",
+  "status": "completed",
+  "output": {
+    "basis": [
+      {
+        "field": "answer",
+        "reasoning": "The Microsoft product recap describes the partner capabilities and dates the article while linking the roundup to Ignite; it does not individually date all partner announcements. Microsoft Learn and the Ignite post document the AKS preview and its prerequisites, and the archived administrative notice provides the reported Code rollout schedule. The Microsoft government update and Teams and other roundups support the distinctions between actual Ignite-linked additions, previously covered material, and unresolved coverage. The complete exclusion comparison and later Code announcement remain unverified.",
+        "citations": [
+          {
+            "url": "https://techcommunity.microsoft.com/blog/windows-itpro-blog/what%E2%80%99s-new-in-windows-365-november-2026-recap/4558779",
+            "excerpts": [
+              "Welcome back to _What\u2019s new in Windows 365_ , our monthly roundup of Windows 365 and Azure Virtual Desktop updates, bringing together what\u2019s new, why it matters, and resources to help you get started.",
+              "As we wrap up an exciting year, we\u2019re carrying the [momentum from Microsoft Ignite 2026](https://techcommunity.microsoft.com/blog/windows-itpro-blog/windows-365-at-ignite-2026-introducing-new-cloud-pc-capabilities-for-people-agen/4570006) into the holiday season. November\u2019s updates include advances in streaming, security, AI-powered management, and Windows 365 for Agents, alongside new ways for IT to manage Cloud PCs at scale.",
+              "### Partner news",
+              "November\u2019s partner updates extend Windows 365 and Azure Virtual Desktop across three areas: simplifying application and Cloud PC management, validating changes before rollout, and putting AI agents to work across existing business applications.",
+              "###### **Simplify application and Cloud PC management**",
+              "EfficientEther updates app readiness for Windows 365 with [Forge Anvil](https://efficientether.co.uk/blog/096-forge-anvil-package-sign-and-publish) , part of EtherApps Forge 1.3, bringing app packaging, signing, validation, and publishing into one experience. Teams can publish MSIX and Win32 apps to Microsoft Intune for delivery to Cloud PCs, with publishing to Windows 365 Cloud Apps in preview.",
+              "[Liquidware previews FleetCTRL](https://www.liquidware.com/news/liquidware-unveils-fleetctrl-preview-microsoft-ignite-2026-bringing-enterprise-orchestration) for managing Windows 365 and Azure Virtual Desktop at scale, gives IT teams one place to deploy, manage, right-size and scale Windows 365 and Azure Virtual Desktop environments. It adds image lifecycle management and batched rolling updates for Windows 365, runs in the customer's own Azure tenant or on-premises.",
+              "While [Windows 365 admin assistant](https://learn.microsoft.com/windows-365/enterprise/admin-assistant) (Public Preview) helps admins troubleshoot Cloud PCs directly in Microsoft Intune, Login VSI also brings AI-assisted management to Windows 365 with [Hydra 3.0](https://docs.loginvsi.com/hydra/3.0.0/ask-hydra-preview) (Generally Available), and introduces [Ask Hydra](https://docs.loginvsi.com/hydra/3.0.0/ask-hydra-preview) (Generally Available), which lets IT teams query their Windows 365 and Azure Virtual Desktop environments in plain language using their organization's approved AI model through Microsoft Foundry. The release also adds usage and peak concurrency reporting that includes Windows 365 Cloud PC activity, and it's available now in Microsoft Marketplace.",
+              "Nerdio adds Windows 365 license management with [Nerdio Manager for Enterprise 8.3](https://getnerdio.com/blog/modernize-avd-and-windows-365-on-your-terms-whats-new-from-nerdio-at-microsoft-ignite-2026) (Public Preview), enabling admins to manage Windows 365 Enterprise and Flex licenses and move Enterprise Cloud PCs to Windows 365 Flex in dedicated mode while preserving user profiles, apps, and OS state.",
+              "###### **Validate changes before rollout**",
+              "WorkspaceDNA (formerly Rimo3) [introduced Ring Zero and Ring AI](https://www.workspacedna.com/blog/windows-365-and-intune-at-microsoft-ignite-2026) to help IT teams validate changes on Windows 365 before they reach users. Ring Zero checks app installs and launches on a production-like Cloud PC through Intune, while Ring AI, powered by ATP360, runs on Windows 365 for Agents to test complete business workflows."
+            ],
+            "title": "What\u2019s new in Windows 365: November 2026 recap "
+          },
+          {
+            "url": "https://techcommunity.microsoft.com/blog/windows-itpro-blog/windows-365-at-ignite-2026-introducing-new-cloud-pc-capabilities-for-people-agen/4570006",
+            "excerpts": [
+              "People, teams, and organizations are increasingly leveraging AI agents for assistance with business processes. However, critical work still happens in applications\u2014often without APIs\u2014built for people with access to sensitive data that requires enterprise authentication. Giving agents the ability to use a computer for work just like people is key for extending automation across business applications and workflows. We made [Windows 365 for Agents](https://www.microsoft.com/windows-365/agents) generally available earlier this year to provide Cloud PCs for computer-using agents and have been energized to see companies such as [LoginVSI](https://www.loginvsi.com/resources/blog/announcing-login-enterprise-for-windows-365-for-agents/) , [WorkspaceDNA](https://landing-pages.workspacedna.com/en/ring-ai-windows-365-for-agents-msft) , [Eido](https://eidobuild.com/) , [Runbook](https://myrunbook.com/) , and more delivering enterprise-grade agents that can run securely in Cloud PCs."
+            ],
+            "title": "Windows 365 at Ignite 2026: Introducing new Cloud PC capabilities for people, agents and IT"
+          },
+          {
+            "url": "https://mc.merill.net/message/MC1587361",
+            "excerpts": [
+              "More information **What and why** Microsoft Copilot Code is reaching general availability, expanding access beyond Frontier to more eligible Microsoft 365 Copilot customers. Copilot Code helps users turn ideas into working solutions, including apps, dashboards, and trackers, grounded in their work context through Work IQ. As part of general availability, we're also bringing Code-specific execution location and Sandbox settings into Microsoft Copilot administrator controls, providing a more consistent way to manage how Code is used across your organization. **Rollout schedule** **Standard Release:** Phased rollout beginning in mid-December 2026. **Deferred Release:** Phased rollout beginning in mid-January 2027. Availability will expand progressively. Not all eligible customers will receive access at the start of each rollout. **Impact on your organization** **Who is affected** Users with a Microsoft 365 Copilot license who are enabled for Copilot Code through an applicable spending policy. Microsoft 365 administrators managing Copilot settings, spending policies, and organizational data access.",
+              "[### Message ID MC1587361 View in Message Center](https://admin.microsoft.com/#/MessageCenter/:/messages/MC1587361) Published Dec 10, 2026",
+              "More information",
+              "**Standard Release:** Phased rollout beginning in mid-December 2026.",
+              "[### Message ID MC1587361 View in Message Center](https://admin.microsoft.com/#/MessageCenter/:/messages/MC1587361)"
+            ],
+            "title": "MC1587361 - Microsoft Copilot Code is now rolling out | Microsoft 365 Message Center Archive"
+          },
+          {
+            "url": "https://learn.microsoft.com/en-us/copilot/code/overview",
+            "excerpts": [
+              "# Copilot Code overview",
+              "The **Code** tab in Microsoft Copilot turns what you describe into working software. You explain the outcome you want\u2014a dashboard, an internal tool, a static website, a data transform, or a script\u2014and Copilot Code builds it, shows you a live preview, and iterates with you until it works. You don't need to know how to code.",
+              "Note",
+              "Copilot Code is rolling out gradually and might not be available to everyone yet, even if they meet the requirements.",
+              "## Build locally or in the cloud",
+              "Copilot Code can run on your device (**Local**) or in a secure, isolated environment in the cloud (**Cloud**). Your account, device, and organization policies determine which options and capabilities are available.",
+              "| Account and option | What you can do | Availability and limits |",
+              "| --- | --- | --- |",
+              "| Work account, **Local** | Work with device files, use supported GitHub or Azure Repos workflows, open Terminal, and open supported app previews in a separate window. | Requires a supported desktop device and permission from your organization to run Local sessions. Work IQ and plugins are subject to applicable policies. |",
+              "| Work account, **Cloud** | Work on projects across devices, share static apps as organization-scoped links, and build and publish supported apps to Copilot Managed Runtime. | Requires eligible work-account access and a spending policy that includes Code. Start a Cloud session for the managed-app publishing workflow; this process doesn't publish an existing Local project in place. |",
+              "| Personal account, **Local** | Build projects using files on your desktop device and use supported repository workflows. | Desktop only, in preview. Cloud sessions, plugins, data connectors, and Copilot Managed Runtime publishing aren't available. |",
+              "canonicalUrl: https://learn.microsoft.com/en-us/copilot/code/overview",
+              "updated_at: 2026-12-15T19:07:00.0000000Z"
+            ],
+            "title": "Copilot Code overview | Microsoft Learn"
+          },
+          {
+            "url": "https://news.microsoft.com/events/ignite/2026/book-of-news",
+            "excerpts": [
+              "#### Easily build secure apps with Copilot Code",
+              "**Copilot Code** will empower everyone to build dashboards, trackers and apps with natural language, using the same agentic technology as GitHub Copilot. Cloud projects will run in a secure sandbox, stay within your tenant and are easy to share internally and take on the go with iOS and Android. A new local sandbox will extend those protections to people\u2019s devices, limiting what Code and everything it runs can read, write and access on the network.",
+              "IT will be able to stay in control. Supported apps will be able to be published through Copilot Managed Runtime, extending existing Microsoft 365 identity, security and governance controls, with apps visible and managed in the Microsoft 365 admin center.",
+              "Copilot Code is available in the Frontier program on Windows, web, iOS and Android, with local sandbox available on Windows and coming soon to macOS. Copilot Code will be generally available in December."
+            ],
+            "title": "Microsoft Ignite 2026 | Book of News"
+          },
+          {
+            "url": "https://devblogs.microsoft.com/foundry/hosted-agents-foundry-agent-service-ignite-2026",
+            "excerpts": [
+              "November 18th, 2026 heart 1 reaction Hosted agents in Foundry Agent Service at Ignite 2026: from pilot to production inside your enterprise boundaries [Muzz](https://devblogs.microsoft.com/foundry/author/muzzimam) , [Eamon](https://devblogs.microsoft.com/foundry/author/eamono) **Update:** Hosted agents on your own AKS cluster have been in public preview since December 4, 2026. Read the [launch post](https://devblogs.microsoft.com/foundry/hosted-agents-on-your-own-aks-public-preview/) or start with the [quickstart](https://aka.ms/foundry-byo-aks-quickstart) .",
+              "**Update:** Hosted agents on your own AKS cluster have been in public preview since December 4, 2026.",
+              "November 18th, 2026"
+            ],
+            "title": "Hosted agents in Foundry Agent Service at Ignite 2026: from pilot to production inside your enterprise boundaries | Microsoft Foundry Blog"
+          },
+          {
+            "url": "https://learn.microsoft.com/en-us/azure/foundry/agents/concepts/hosted-agent-own-aks-faq",
+            "excerpts": [
+              "Frequently asked questions about bring your own AKS (preview) - Microsoft Foundry Important Hosted agent on your own AKS cluster is currently in preview. See the [Supplemental Terms of Use for Microsoft Azure Previews](https://azure.microsoft.com/support/legal/preview-supplemental-terms/) for legal terms that apply to Azure features that are in beta, preview, or otherwise not yet released into general availability. Unless stated otherwise, the answers apply to the Microsoft Foundry bring your own Azure Kubernetes Service (AKS) preview. Product and scope What is bring your own AKS? Bring your own AKS runs Foundry hosted-agent sessions on a customer-owned AKS cluster and dedicated node pool. Foundry continues to provide the agent platform and control plane. How does it differ from fully managed hosting? Agent execution moves to customer-owned AKS. You operate AKS and its supporting infrastructure; Microsoft operates Foundry and the Foundry-managed components installed in the cluster. What work does Foundry continue to manage? Foundry manages agent resources, sessions, sandbox scheduling, agent identity, governance, semantic observability, and platform components. You don't need to assemble the complete agent platform yourself. Who should use bring your own AKS? It's intended for customers who require agent execution inside their AKS governance boundary while retaining a Foundry-managed agent platform.",
+              "### How does billing work during public preview?",
+              "Running hosted agents on your own Azure Kubernetes Service (AKS) cluster involves two separate charges:",
+              "- **Azure Kubernetes Service (AKS):** The compute, storage and networking for your cluster are billed to your Azure subscription at standard Azure rates from the day you deploy.",
+              "- **Hosted agents in Foundry Agent Service:** At the start of the public preview, this charge is not billed. Billing will begin during the public preview, not at general availability. **We'll announce pricing before Foundry charges begin.**",
+              "Frequently asked questions about bring your own AKS (preview) - Microsoft Foundry"
+            ],
+            "title": "Frequently asked questions about bring your own AKS (preview) - Microsoft Foundry | Microsoft Learn"
+          },
+          {
+            "url": "https://learn.microsoft.com/en-us/azure/foundry/agents/how-to/hosted-agent-own-aks-prerequisites",
+            "excerpts": [
+              "In this article Important Hosted agent on your own AKS cluster is currently in preview. See the [Supplemental Terms of Use for Microsoft Azure Previews](https://azure.microsoft.com/support/legal/preview-supplemental-terms/) for legal terms that apply to Azure features that are in beta, preview, or otherwise not yet released into general availability. Review the required tools, supported regions, AKS and node-pool configuration, networking, identities, permissions, storage, and Azure Container Registry before onboarding. ... AKS and node pool requirements AKS cluster requirements |Area |Requirement | |Cluster type and version |AKS Standard, Kubernetes 1.31+. AKS Automatic and Azure Arc-enabled Kubernetes aren't supported in this preview. Use the latest product-qualified GA version, currently AKS 1.36.3. | |Network plugin |Azure CNI Overlay or Azure CNI Pod Subnet. Kubenet and Azure CNI Node Subnet aren't supported. | |Network policy |Enable network policy on the AKS cluster. | |Cluster identity |Support both system-assigned and user-assigned managed identity. Service-principal-based clusters aren't supported. | |Workload federation |OpenID Connect (OIDC) issuer and Workload Identity enabled. | |System node pool |System mode. Runs critical Kubernetes and AKS system services. A VM size with at least 1 vCPU and 4 GiB memory is recommended; prefer `Standard_D4ds_v5` when available. | |Dedicated agent node pool |User mode, Azure Linux, `KataVmIsolation` , and at least one node. This sandbox pool runs Foundry-hosted agent workloads. A VM size with at least 1 vCPU and 4 GiB memory is recommended; prefer `Standard_D8as_v5` when available. Agent performance isn't guaranteed with a lower-specification VM size. |",
+              "## AKS and node pool requirements",
+              "AKS cluster requirements",
+              "|Area |Requirement |",
+              "| --- | --- |",
+              "|Cluster type and version |AKS Standard, Kubernetes 1.31+. AKS Automatic and Azure Arc-enabled Kubernetes aren't supported in this preview. Use the latest product-qualified GA version, currently AKS 1.36.3. |",
+              "|Network plugin |Azure CNI Overlay or Azure CNI Pod Subnet. Kubenet and Azure CNI Node Subnet aren't supported. |",
+              "|Network policy |Enable network policy on the AKS cluster. |",
+              "|Cluster identity |Support both system-assigned and user-assigned managed identity. Service-principal-based clusters aren't supported. |",
+              "|Workload federation |OpenID Connect (OIDC) issuer and Workload Identity enabled. |",
+              "|System node pool |System mode. Runs critical Kubernetes and AKS system services. A VM size with at least 1 vCPU and 4 GiB memory is recommended; prefer `Standard_D4ds_v5` when available. |",
+              "|Dedicated agent node pool |User mode, Azure Linux, `KataVmIsolation` , and at least one node. This sandbox pool runs Foundry-hosted agent workloads. A VM size with at least 1 vCPU and 4 GiB memory is recommended; prefer `Standard_D8as_v5` when available. Agent performance isn't guaranteed with a lower-specification VM size. |",
+              "|Node image |`AKSAzureLinux-V3katagen2-202608.14.0` or later. |",
+              "|Node label |`agents.ai.azure.com/sandbox-node=true` . Foundry uses nodes with this label to run agent workloads. |",
+              "|Provisioning readiness |Cluster and agent pool must both report `Succeeded` . |",
+              "Please note that The Foundry account, the AKS cluster, and the storage account must be in the same Azure subscription, and the AKS cluster must be in the same region as the Foundry account. Apply the selected role configuration at the scope of that subscription.",
+              "In this article"
+            ],
+            "title": "Prerequisites and AKS requirements (preview) - Microsoft Foundry | Microsoft Learn"
+          },
+          {
+            "url": "https://techcommunity.microsoft.com/blog/publicsectorblog/copilot-for-government-model-update-personalized-responses-stronger-meetings-cle/4584205",
+            "excerpts": [
+              "Dec 21, 2026",
+              "Government teams do much of their work in conversations, meetings, and documents. They need Copilot to fit into that work, and IT leaders need the information to manage it. This update covers new Microsoft Copilot capabilities for GCC, GCC-H, and DoD customers: A new model in Cowork, Copilot responses that draw on previous communications, support across Teams and PowerPoint Live meetings, and reporting on adoption and data access. We also preview two capabilities that are coming soon.",
+              "**Unified Copilot experience across Microsoft Teams Chats, Channels, Calls, and Meetings** (Now available in GCC, GCC-H, and DoD) Copilot Chat is now available across Teams chats, channels, calls, and meetings, helping users stay informed and catch up quickly. In a chat or channel, users can ask Copilot to summarize what they missed, pull out key takeaways, or list the links that were shared, and Copilot responses include sources they can check. The same Copilot experience is available wherever the conversation happens.",
+              "* [Learn more about the Unified Copilot experience across Microsoft Teams Chats, Channels, Calls, and Meetings](https://support.microsoft.com/en-us/teams/copilot/how-to-use-microsoft-365-copilot-in-teams-chats-and-channels)",
+              "**Intelligent meeting recap in Microsoft Teams** (Now available in DoD) Intelligent meeting recap uses AI to provide a quick summary of a meeting, highlighting key discussion points, identifying follow-up actions, and offering quick access to significant points such as name mentions, when a screen was shared, individualized speaker markers, topics, and chapters. Recap helps people focus on the discussion instead of taking notes and saves time on follow-ups.",
+              "* [Learn more about Intelligent meeting recap in Microsoft Teams](https://learn.microsoft.com/en-us/microsoftteams/intelligent-recap-calls-meetings)",
+              "**Facilitator** (Now rolling out in GCC) Facilitator is an AI-powered agent in Teams meetings that helps keep discussions focused, organized, and action-oriented. It generates real-time notes that everyone in the meeting can co-author, summarizes key decisions and open questions, answers questions in the meeting chat, and shows an agenda timer to help the discussion stay on time. Facilitator is now rolling out to GCC customers.",
+              "* [Learn more about Facilitator](https://support.microsoft.com/en-us/teams/copilot/facilitator-in-microsoft-teams-meetings)",
+              "**Explain slide selection during PowerPoint Live** (Now available in GCC, GCC-H, and DoD) During a PowerPoint Live presentation in Teams, attendees can select text on a slide, such as an unfamiliar term or acronym, and ask Copilot to explain it. The explanation appears in the Copilot pane, so people can get context without interrupting the presenter or the meeting. This capability works best with text-based content and is available to users with a Microsoft 365 Copilot license.",
+              "* [Learn more about PowerPoint Live](https://techcommunity.microsoft.com/blog/microsoft365insiderblog/stay-in-sync-in-powerpoint-live/4529908)",
+              "### Visibility And Governance Leaders Can Act On",
+              "IT and compliance leaders need evidence of how Copilot is being adopted and clear oversight of how data is accessed, so they can expand AI use with confidence.",
+              "**Viva Insights and Copilot Analytics** (Updated in GCC and now available in GCC-H) Microsoft Viva Insights and Copilot Analytics provide eligible organizations in GCC and GCC High with privacy-protected, role-based analytics experiences to help them understand Microsoft Copilot adoption, usage, and impact. Viva Insights also provides data-driven behavioral insights into how employees collaborate within the GCC High environment, giving leaders information to guide their Copilot rollout."
+            ],
+            "title": "Copilot for Government: Model Update, Personalized Responses, Stronger Meetings, Clearer Insights | Microsoft Community Hub"
+          },
+          {
+            "url": "https://techcommunity.microsoft.com/blog/microsoft-entra-blog/whats-new-in-microsoft-entra-december-2026/4556459",
+            "excerpts": [
+              "Use AI to proactively reduce identity risk with Microsoft Perception Knowing where identity protections fall short is one challenge. Closing those gaps across an organization without disrupting users is another. [Microsoft Perception](https://techcommunity.microsoft.com/blog/perception-blog/whats-new-with-microsoft-perception-at-ignite-2026/4571834) brings together red, blue, and green team agents that work through playbooks toward specific security outcomes, while your team stays in control of critical decisions. At Ignite, we announced the Public Preview of the [**_Identity Risk Reduction Agent_**](https://learn.microsoft.com/security/agentic-security/identity-risk-reduction-agent) , a green team agent that brings Microsoft Entra identity expertise into Perception. The Identity Risk Reduction Agent reasons across how users sign in, the Conditional Access policies that protect them, and identity risk observed by Microsoft Security. It identifies gaps, determines which users are affected, and recommends targeted protections with the evidence administrators need to make a decision.",
+              "Use AI to proactively reduce identity risk with Microsoft Perception"
+            ],
+            "title": "What's new in Microsoft Entra: December 2026 | Microsoft Community Hub"
+          },
+          {
+            "url": "https://techcommunity.microsoft.com/blog/microsoft-copilot-blog/secure-and-govern-microsoft-copilot-and-cowork-ignite-2026-updates/4580096",
+            "excerpts": [
+              "At Ignite 2026, we announced: Microsoft Agent 365 tool governance for Copilot Cowork Microsoft Purview enhanced accuracy for built-in sensitive information types (SITs) Purview Auto-labeling scalability improvements Purview Data Loss Prevention (DLP) for Copilot grounding based on SITs Purview DLP for Copilot prompts, extended to attached files and links Purview Data Lifecycle Management retention and deletion for Copilot memory Microsoft Copilot compliant web search Microsoft SharePoint Admin Agent, Content Governance Hub, and Catalog management updates",
+              "At Ignite 2026, we announced:"
+            ],
+            "title": "Secure and govern Microsoft Copilot and Cowork: Ignite 2026 updates | Microsoft Community Hub"
+          },
+          {
+            "url": "https://techcommunity.microsoft.com/blog/microsoftteamsblog/whats-new-in-microsoft-teams--october---december-2026/4572650",
+            "excerpts": [
+              "**Feature categories:** (All features listed are generally available unless otherwise noted)",
+              "* Chats, Channels, and Collaboration",
+              "* Teams Meetings",
+              "* Teams Phone",
+              "* Teams Rooms",
+              "* Teams Events",
+              "* Security",
+              "* Administration",
+              "* Platform"
+            ],
+            "title": "What's New in Microsoft Teams | October - December 2026 | Microsoft Community Hub"
+          },
+          {
+            "url": "https://devblogs.microsoft.com/microsoft365dev/ignite-2026-recap-building-ai-agents-that-work-with-your-team",
+            "excerpts": [
+              "Beyond text: interactive experiences in Teams Another demo showed a team preparing for a product launch. An agent assessed launch readiness across markets and flagged that Munich had only 57% of its required stock . The team modeled a transfer of inventory from Seattle. The agent then drafted a launch plan for them to review privately before sharing it with the rest of the team. The experience uses [HTML widgets](https://learn.microsoft.com/en-us/microsoftteams/platform/html-widgets/send-html-widgets) , now in public preview, which bring charts, maps, tables and interactive controls into Teams conversations. The agent supplies the data and business logic; the widget lets people work with it.",
+              "The experience uses [HTML widgets](https://learn.microsoft.com/en-us/microsoftteams/platform/html-widgets/send-html-widgets) , now in public preview, which bring charts, maps, tables and interactive controls into Teams conversations."
+            ],
+            "title": "Ignite 2026 recap: building AI agents that work with your team\u00a0 - Microsoft 365 Developer Blog"
+          },
+          {
+            "url": "https://devblogs.microsoft.com/microsoft365dev/new-capabilities-for-building-digital-teammates-in-microsoft-teams",
+            "excerpts": [
+              "Six updates improve how teams work with agents, while a seventh makes agents easier to build and test:",
+              "* **Agentic Users** _(in public preview)_ : agents that act as themselves can join the team under their own identity, with an accountable owner and administrator controls.",
+              "* **Threaded replies** _(in public preview)_ : each task in a one-to-one agent chat gets its own thread, so developers can keep its context separate.",
+              "* **Agent plans and steps** _(in public preview)_ : people see what the agent is doing, and when it needs them, without extra messages.",
+              "* **Streaming in group chats and channels** _(available now)_ : answers appear as they\u2019re written, in the conversations where teams work.",
+              "* **Extended Markdown** _(available now)_ : tables, code and checklists, with citations, so answers are easy to scan and check.",
+              "* **HTML widgets** _(in public preview)_ : interactive views inside a response, so people can explore options and act without leaving the conversation.",
+              "* **Socket mode** _(in public preview)_ : developers run and test an agent in Teams without a public endpoint or tunnel."
+            ],
+            "title": "New Capabilities for Building Digital Teammates in Microsoft Teams - Microsoft 365 Developer Blog"
+          },
+          {
+            "url": "https://www.microsoft.com/en-us/copilot/blog/copilot-studio/new-and-improved-mcp-apps-msagent-cli-and-other-powerful-agent-capabilities-in-microsoft-copilot-studio",
+            "excerpts": [
+              "But supporting a business process also means being able to participate in it. With **[agent accounts](https://learn.microsoft.com/en-us/microsoft-copilot-studio/agents-experience/authoring-agent-account)** now in [Frontier preview](https://microsoft.com/en-us/copilot/resources/frontier-program) , any eligible organization can now give supported agents their own Microsoft 365 identity and participate in collaborative work across Microsoft Teams and Outlook. Revisit [our Ignite session on agents for shared processes](https://ignite.microsoft.com/en-US/sessions/1787856612754001EwNc-1791588132209001CdtH?source=sessions) to explore some of the scenarios this opens up.",
+              "But supporting a business process also means being able to participate in it."
+            ],
+            "title": "Agent memory, MCP apps, and more | What's new in Copilot Studio | Microsoft Copilot Blog"
+          },
+          {
+            "url": "https://www.microsoft.com/en-us/copilot/blog/copilot-studio/build-and-manage-business-processes-with-microsoft-copilot-studio",
+            "excerpts": [
+              "**But the bigger shift comes when an agent stops working for one person and starts working for the whole team.** When that happens, there are new expectations. These agents need to keep running when someone is unavailable, produce consistent outcomes, and operate within the guardrails that they are given. Meeting those expectations starts with giving agents an identity and the ability to carry work forward independently. New dedicated [agent accounts](https://microsoft.com/en-us/copilot/blog/copilot-studio/delegate-shared-business-processes-to-agents-that-are-more-persistent-and-proactive-with-microsoft-copilot-studio/) , entering public preview in December 2026, provide managed credentials and access to approved resources for Copilot Studio agents.",
+              "**But the bigger shift comes when an agent stops working for one person and starts working for the whole team.** When that happens, there are new expectations."
+            ],
+            "title": "Build and manage business processes with Microsoft Copilot Studio | Microsoft Copilot Blog"
+          },
+          {
+            "url": "https://azure.microsoft.com/en-us/blog/azure-storage-innovations-built-to-evolve-for-ai-cloud-native-and-mission-critical-applications",
+            "excerpts": [
+              "Let\u2019s start with resilience. Azure Disks adds four new capabilities that make recovery faster, simpler, and safer for mission-critical workloads. [**Multiple storage fault domains**](https://aka.ms/MultiFDsWithinAZone) within an availability zone, now in preview, let latency-sensitive applications keep their VMs in one zone while spreading VMs and disks across separate fault domains, so a single hardware failure no longer affects every VM. Instant [**access through VM restore points**](https://learn.microsoft.com/en-us/azure/virtual-machines/virtual-machines-create-restore-points) , now generally available lets Premium SSD v2 and Ultra Disk restores begin immediately while snapshot data copies in the background, so applications such as Epic can rebuild an environment instantly. Multi-disk crash-consistent snapshots, now in preview, capture all Premium SSD v2 and Ultra Disk disks attached to a VM together without guest-agent orchestration. [**Immutable snapshots**](https://aka.ms/ImmutableDiskSnapshots) , also in preview, let you set a retention period that protects recovery points from accidental edits or deletion. Next is scale. Many customers want to bring large NAS environments to Azure without redesigning them. [**Azure Files Scale Performance**](https://aka.ms/AzureFilesScalePerformanceBlog) , in preview on SSD, raises each share to as much as 1 PiB (4x), 1 million IOPS (10x), and 20 GiB/s (2x), giving genomics, seismic processing, HPC, and AI inferencing workloads room to grow on a single namespace. [**NFS on Standard HDD**](https://aka.ms/AzureFilesNFSHDD) Preview, brings low-cost storage for general purpose shares, and metadata caching for SMB shares, now GA, speeds logons and file opens for large virtual desktop populations. [**Revert snapshot, Storage Mover replication across regions, and NFS vaulted backup**](https://techcommunity.microsoft.com/blog/azurestorageblog/enhanced-data-protection-for-azure-files/4563333) , all in preview, simplify recovery.",
+              "Let\u2019s start with resilience."
+            ],
+            "title": "Azure Storage innovations: Built to evolve for AI, cloud-native, and mission-critical applications | Microsoft Azure Blog"
+          },
+          {
+            "url": "https://techcommunity.microsoft.com/blog/AzureCompute/what%E2%80%99s-new-in-azure-boost-%E2%80%94-ignite-2026/4582230",
+            "excerpts": [
+              "At Ignite 2026, Microsoft showed how Azure Boost continues to advance. Azure Boost now ships on every new VM series and delivers up to 400 Gbps of networking on generally available VMs. In preview, it brings Guest RDMA to general-purpose VMs and up to 400,000 new connections per second (CPS) to network-optimized VMs. Microsoft also showcased next-generation storage performance, including up to 20 GB/s of remote storage, and protected I/O for confidential computing.",
+              "At Ignite 2026, Microsoft showed how Azure Boost continues to advance."
+            ],
+            "title": "What\u2019s New in Azure Boost \u2014 Ignite 2026 | Microsoft Community Hub"
+          },
+          {
+            "url": "https://devblogs.microsoft.com/azure-sql/year-in-review-microsoft-sql-updates-in-2026",
+            "excerpts": [
+              "I already did two big roundups this fall: the [PASS Summit West roundup](https://devblogs.microsoft.com/azure-sql/whats-new-across-microsoft-sql-in-2026-so-far-the-pass-summit-west-roundup/) and [what\u2019s new at Microsoft Ignite 2026](https://devblogs.microsoft.com/azure-sql/whats-new-across-microsoft-sql-at-microsoft-ignite-2026/) . This post puts both into one place, organized by what you\u2019re trying to do rather than by event. When a feature changed stage during the year (preview at PASS, GA at Ignite), I list it once with where it landed.",
+              "I already did two big roundups this fall: the [PASS Summit West roundup](https://devblogs.microsoft.com/azure-sql/whats-new-across-microsoft-sql-in-2026-so-far-the-pass-summit-west-roundup/) and [what\u2019s new at Microsoft Ignite 2026](https://devblogs.microsoft.com/azure-sql/whats-new-across-microsoft-sql-at-microsoft-ignite-2026/) ."
+            ],
+            "title": "Year in Review: Microsoft SQL updates in 2026 - Azure SQL Dev Corner"
+          },
+          {
+            "url": "https://community.fabric.microsoft.com/blog/fbc_fabricupdatesblogs/2026-in-review-the-microsoft-fabric-and-power-bi-stories-that-defined-the-year/5468308",
+            "excerpts": [
+              "[From query acceleration to cache cooldown: Everything new in Fabric Data Warehouse at Build 2026](https://community.fabric.microsoft.com/blog/fbc_fabricupdatesblogs/from-query-acceleration-to-cache-cooldown-everything-new-in-fabric-data-warehous/5191621) highlighted the wave of Data Warehouse capabilities delivered around Build, while [Fabric Data Warehouse at Ignite: Built for AI-era analytics](https://community.fabric.microsoft.com/blog/fbc_fabricupdatesblogs/fabric-data-warehouse-at-ignite-built-for-ai-era-analytics/5414274) brought together the innovations announced later in the year and showed how the workload continued to evolve for AI-era analytics. Together, the two posts provide a look at the breadth of Data Warehouse improvements shipped over the course of 2026. Data Factory Data Factory continued to expand beyond traditional data integration in 2026, with advances spanning migration and modernization, dataflows, pipeline activities and orchestration, business workflows, and deeper monitoring and observability. Together, these investments made it easier for organizations to modernize existing data estates while building and operating more sophisticated end-to-end workflows in Fabric. [Dataflows: Thank you for eight years of Gen1\u2014and why Gen2 is the future](https://community.fabric.microsoft.com/blog/fbc_pbiupdatesblog/dataflows-thank-you-for-eight-years-of-gen1%E2%80%94and-why-gen2-is-the-future/5173910) helped customers understand the transition to a more modern and efficient Dataflow architecture. [Benchmarking Dataflow Gen2: Faster data transformation at lower cost](https://community.fabric.microsoft.com/blog/fbc_fabricupdatesblogs/benchmarking-dataflow-gen2-faster-data-transformation-at-lower-cost/5189072) addressed two frequent customer considerations\u2014performance and cost\u2014with an early published benchmark. The [Dataflow Gen2 cost and performance: capability benchmarks and CU costs](https://learn.microsoft.com/fabric/data-factory/dataflow-gen2-cost-performance-benchmarks) guidance provides the deeper technical analysis behind that story. [FabCon/SQLCon Barcelona 2026: What\u2019s new in Fabric Data Factory](https://community.fabric.microsoft.com/blog/fbc_fabricupdatesblogs/fabconsqlcon-barcelona-2026-what%E2%80%99s-new-in-fabric-data-factory/5369551) offered a broader snapshot of the Data Factory investments released around FabCon Europe. ... Databases [Build and operate intelligent apps with Microsoft Fabric: New capabilities at Ignite 2026](https://community.fabric.microsoft.com/blog/fbc_fabricupdatesblogs/build-and-operate-intelligent-apps-with-microsoft-fabric-new-capabilities-at-ign/5423020) brought together three milestones: Fabric HorizonDB entering preview, Fabric apps becoming generally available, and Database Hub in Fabric reaching general availability. Together, these capabilities advanced the vision of building and operating intelligent applications directly on trusted data while giving teams a central way to understand and manage their database estate. ... [Power BI\u2019s next chapter: The evolution of business intelligence](https://community.fabric.microsoft.com/blog/fbc_pbiupdatesblog/power-bi%E2%80%99s-next-chapter-the-evolution-of-business-intelligence/5369131) captured another major step: bringing app-building capabilities into Power BI Desktop. [Power BI at Ignite: Building on the momentum](https://community.fabric.microsoft.com/blog/fbc_pbiupdatesblog/power-bi-at-ignite-building-on-the-momentum/5422974) continued the story with the Desktop for Apps preview.",
+              "[From query acceleration to cache cooldown: Everything new in Fabric Data Warehouse at Build 2026](https://community.fabric.microsoft.com/blog/fbc_fabricupdatesblogs/from-query-acceleration-to-cache-cooldown-everything-new-in-fabric-data-warehous/5191621) highlighted the wave of Data Warehouse capabilities delivered around Build, while [Fabric Data Warehouse at Ignite: Built for AI-era analytics](https://community.fabric.microsoft.com/blog/fbc_fabricupdatesblogs/fabric-data-warehouse-at-ignite-built-for-ai-era-analytics/5414274) brought together the innovations announced later in the year and showed how the workload continued to evolve for AI-era analytics."
+            ],
+            "title": "2026 in review: The Microsoft Fabric and Power BI stories that defined the year | Microsoft Fabric Community"
+          }
+        ],
+        "confidence": "low"
+      }
+    ],
+    "type": "text",
+    "beta_fields": null,
+    "mcp_tool_calls": null,
+    "content_file": "deep-research-pro.md"
+  }
+}
