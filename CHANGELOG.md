@@ -2,7 +2,7 @@
 
 All dates and times are UK time (GMT).
 
-## 1 January 2027, 09:45 GMT: run 22, Parallel deep research and monitor sweep
+## 1 January 2027, 09:26 GMT: run 22, Parallel deep research and monitor sweep
 
 Added (4 announcements, total now 314, all from Ignite)
 - Microsoft Perception (IGN26-SEC-043): Posture Prioritization Agent and Plan for posture remediation playbook generally available. Status: GA. Source: [Microsoft Security Exposure Management Blog](https://techcommunity.microsoft.com/blog/securityexposuremanagement/introducing-new-exposure-management-capabilities-in-microsoft-perception/4569977).

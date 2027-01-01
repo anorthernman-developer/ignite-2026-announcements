@@ -428,7 +428,6 @@ Use these as Parallel web_search queries (3 to 6 words each) or as Monitor keywo
 - Comparing individual capabilities in monitor excerpts against existing rows found 2 missing Azure API Management announcements in an already cited post (4574194). Changes: updated the latest prompt reference to today's prompt, added 2 API Management search terms and added an objective for checking capabilities on pages already cited.
 - Added terms: Azure API Management Unified Model API, Azure API Management Applications feature public preview.
 
-
 1 January 2027 (run 22)
 - Adding `--after-date 2026-11-17` to the monitor sweep and pointing the 3 keyword queries at gap areas (Teams, Power Automate, Exchange, Viva, Security Copilot, industries, year in review) surfaced 1 uncited Microsoft Perception post with 2 missing capabilities.
 - Asking deep research to list capabilities quoted from already excluded roundups, and to flag candidates for row-by-row checks rather than count them as new, produced 2 uncited posts (Azure Monitor agent observability and Azure database security) with 2 missing announcements. See research/parallel/2027-01-01/prompt.txt.

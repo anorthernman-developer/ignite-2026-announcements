@@ -1,6 +1,6 @@
 # Microsoft Ignite 2026 announcements (LLM.TXT)
 # Event: 17-20 November 2026, San Francisco and online
-# Built: 2027-01-01 09:45 GMT. Announcements: 314. Repo: https://github.com/anorthernman-developer/ignite-2026-announcements
+# Built: 2027-01-01 09:26 GMT. Announcements: 314. Repo: https://github.com/anorthernman-developer/ignite-2026-announcements
 # Primary sources: https://news.microsoft.com/events/ignite/2026/live-news/ and https://news.microsoft.com/events/ignite/2026/book-of-news/
 # Line format: [STATUS] Title | availability | one-line summary | source URL | id
 # Status values: GA, Public preview, Private or limited preview, Preview (stage not stated), Frontier, Coming soon, Mixed, Licensing change, Retirement, Announced, Milestone
