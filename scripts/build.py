@@ -7,8 +7,8 @@ from openpyxl import Workbook
 from openpyxl.styles import Font, PatternFill, Alignment
 from openpyxl.worksheet.table import Table, TableStyleInfo
 
-RUN_DATE = "2026-12-31"
-RUN_TIME = "09:20 GMT"
+RUN_DATE = "2027-01-01"
+RUN_TIME = "09:45 GMT"
 REPO = "https://github.com/anorthernman-developer/ignite-2026-announcements"
 FAM_CODE = {data.F_COP:"COP",data.F_AG:"AGT",data.F_IQ:"IQ",data.F_AI:"AI",data.F_AZ:"AZ",data.F_DATA:"DATA",data.F_DEV:"DEV",
             data.F_SEC:"SEC",data.F_WIN:"WIN",data.F_EDGE:"EDGE",data.F_BIZ:"BIZ",data.F_PART:"PART",data.F_LIC:"LIC",data.F_IND:"IND"}

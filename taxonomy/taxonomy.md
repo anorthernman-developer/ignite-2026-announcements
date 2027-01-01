@@ -87,7 +87,7 @@ Azure compute, operations, migration, AI infrastructure, Azure Local, sovereign 
 - Azure Logic Apps: Automation, Integration and connectors
 - Azure Machine Configuration: Governance
 - Azure Managed Lustre: HPC and AI file system
-- Azure Monitor: AI-assisted operations, Agent observability, Cost efficiency, Monitoring coverage, Observability
+- Azure Monitor: AI-assisted operations, Agent observability, Cost efficiency, Distributed tracing, Monitoring coverage, Observability
 - Azure NetApp Files: File storage
 - Azure Networking: Network infrastructure
 - Azure Policy: Governance
@@ -114,7 +114,7 @@ Microsoft Fabric, Power BI and Azure databases (HorizonDB, SQL, Cosmos DB, Docum
 - Azure Database for PostgreSQL: Databases, Engine and compute, Storage and resilience
 - Azure Databricks: Business context and agent governance, Copilot integration
 - Azure DocumentDB: Databases, Scale and security, Search
-- Azure HorizonDB: Databases
+- Azure HorizonDB: Database security, Databases
 - Azure Managed Redis: Databases
 - Azure SQL: Databases
 - Data API builder and SqlPackage: Developer tools

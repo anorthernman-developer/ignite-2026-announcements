@@ -448,6 +448,7 @@
                 "AI-assisted operations",
                 "Agent observability",
                 "Cost efficiency",
+                "Distributed tracing",
                 "Monitoring coverage",
                 "Observability"
               ]
@@ -600,6 +601,7 @@
             {
               "name": "Azure HorizonDB",
               "capability_areas": [
+                "Database security",
                 "Databases"
               ]
             },

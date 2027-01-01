@@ -4,7 +4,7 @@ A public, sourced record of the product and service news from Microsoft Ignite 2
 
 Primary source: the [Ignite 2026 live news blog](https://news.microsoft.com/events/ignite/2026/live-news/), then the [Book of News](https://news.microsoft.com/events/ignite/2026/book-of-news/) and the official Microsoft blogs they link to. Every row cites an official page. Nothing is added without one.
 
-Last build: 31 December 2026, 09:20 GMT. Announcements captured: 310 (291 from Ignite itself, 19 adjacent licensing, partner, November Copilot, Fabric feature summary, December security roundup and Copilot connectors update items, marked as such).
+Last build: 1 January 2027, 09:45 GMT. Announcements captured: 314 (295 from Ignite itself, 19 adjacent licensing, partner, November Copilot, Fabric feature summary, December security roundup and Copilot connectors update items, marked as such).
 
 ## Start here
 
@@ -34,7 +34,8 @@ Last build: 31 December 2026, 09:20 GMT. Announcements captured: 310 (291 from I
 | [metadata/schema.json](metadata/schema.json) | JSON Schema used to validate each row |
 | [search-terms/parallel-search-terms.md](search-terms/parallel-search-terms.md) | Monitor queries, a deep research prompt and keyword lists by category |
 | [research/parallel/2026-11-18/](research/parallel/2026-11-18/README.md) | Raw output of the 3 Parallel test runs and the deep research run, with the review notes |
-| [research/parallel/2026-12-31/](research/parallel/2026-12-31/summary.md) | Latest run (run 21): deep research, monitor sweep and summary |
+| [research/parallel/2027-01-01/](research/parallel/2027-01-01/summary.md) | Latest run (run 22): deep research, monitor sweep and summary |
+| [research/parallel/2026-12-31/](research/parallel/2026-12-31/summary.md) | Run 21: deep research, monitor sweep and summary |
 | [research/parallel/2026-12-17/](research/parallel/2026-12-17/summary.md) | Run 13: deep research, monitor, status and follow-up sweeps, verification fetches and summary |
 | [research/parallel/2026-12-16/](research/parallel/2026-12-16/summary.md) | Run 12: deep research, monitor, status and follow-up sweeps, verification fetches and summary |
 | [research/parallel/2026-12-07/](research/parallel/2026-12-07/summary.md) | Run 8: deep research, monitor and status sweeps, verification fetches and summary |
